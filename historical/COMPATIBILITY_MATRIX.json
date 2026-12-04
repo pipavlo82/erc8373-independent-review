@@ -1,0 +1,47 @@
+{
+  "old_v1": "487d13f49012f0d5a6be75949c9c4b05088b5262",
+  "reviewed": "e4507e22fad73d57d9ac2ec7e7dca99812a1e96d",
+  "proposed_v2": "No normative implementation at this head; NOT_ESTABLISHED",
+  "rows": [
+    {
+      "feature": "no holder member",
+      "old": "C",
+      "new": "C"
+    },
+    {
+      "feature": "applicable integer H",
+      "old": "opaque ignored",
+      "new": "min(C,H)"
+    },
+    {
+      "feature": "H before own anchor",
+      "old": "opaque ignored",
+      "new": "ignored"
+    },
+    {
+      "feature": "late anchored H",
+      "old": "opaque ignored",
+      "new": "not applicable to earlier artifact"
+    },
+    {
+      "feature": "string H",
+      "old": "allowed opaque string",
+      "new": "normative malformed; checker still admits"
+    },
+    {
+      "feature": "identity bytes",
+      "old": "unchanged",
+      "new": "unchanged but interpretation may change"
+    },
+    {
+      "feature": "reported C",
+      "old": "not included by old admit",
+      "new": "included, no external commitment"
+    },
+    {
+      "feature": "Solidity",
+      "old": "C only",
+      "new": "unchanged C only"
+    }
+  ]
+}

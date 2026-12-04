@@ -1,0 +1,25 @@
+{
+  "source_pins": [
+    {
+      "path": "ERCS/erc-8373.md",
+      "sha256": "67df933c53b040bc6f3d0869e1af4b69d894a208f4045e812670adbf70493f8d"
+    },
+    {
+      "path": "assets/erc-8373/cutoff_enforce.py",
+      "sha256": "dce210a537dd32b740d642e8b3e5d34ed375fc98969fc0f4d9bb5ee82abdc110"
+    },
+    {
+      "path": "assets/erc-8373/member_format_check.py",
+      "sha256": "381f889791bfe44c2b633dba118793c9dd3321e6012a5eac54c4b5f9355216f4"
+    },
+    {
+      "path": "assets/erc-8373/pq-key-binding-v1.holder-cutoff-vectors.json",
+      "sha256": "5003ae7dda0f3a5de2f19be2e0ca28c00b53e564817040a846ea54be80b7b975"
+    }
+  ],
+  "original_zip_sha256": "1c1c3c9f302318fe1b415df3ec15740547f8cdb95d5b304c4c5d9b028e0eba58",
+  "manifest_count": 3138,
+  "research_members_scanned": 67,
+  "secret_pattern_hits": [],
+  "license_review": "Ethereum exact public source CC0; forge-std LICENSE-MIT and LICENSE-APACHE retained. Public API provenance; generated local research, no private correspondence. Pattern scan is not an exhaustive secret guarantee."
+}
