@@ -1,0 +1,68 @@
+{
+  "verdict": "VERIFIED_SCOPED",
+  "scope": "Detached OpenTimestamps proof for the frozen 2026-12-04 Bitcoin log",
+  "forum_post": {
+    "url": "https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098/505",
+    "post_id": 78078,
+    "post_number": 505,
+    "author": "Alextitonis",
+    "username": "alextitonis",
+    "created_at": "2026-12-06T19:42:41.687Z",
+    "response_sha256": "dc51bd940818c6647f8d25c1b841fead232a2752b6c2a0f166851156092fa789"
+  },
+  "artifacts": {
+    "log": {
+      "name": "2026-12-04.txt",
+      "size": 259,
+      "sha256": "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e"
+    },
+    "ots": {
+      "name": "2026-12-04.txt.ots",
+      "size": 2648,
+      "sha256": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+      "base64_block_sha256": "29c0f1c223b1d6957ba7e08243ca4e7af62d99fa0b1d7507cf61a9e65109cb84"
+    },
+    "detached_file_digest_matches_log": true
+  },
+  "reference_implementation": {
+    "opentimestamps_client": "0.8.0",
+    "opentimestamps_core": "0.5.0",
+    "operation_edges_recomputed": true
+  },
+  "calendar_paths": {
+    "branches": 4,
+    "terminal_attestations": 6,
+    "bitcoin_attestations": 2,
+    "pending_attestations": 4,
+    "pending_uris": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "interpretation": "Two of the four calendar branches continue to Bitcoin attestations; those branches also retain pending calendar attestations in the parsed tree."
+  },
+  "bitcoin": {
+    "height": 979011,
+    "reference_verification_against_both_headers": true,
+    "derived_block_hash": "000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403",
+    "derived_block_hash_length": 64,
+    "merkle_root": "7d3619f7603c32d6a05af53edcb47a9a3941e142b9681fdfca19c07f25c5d5fa",
+    "ots_internal_merkle_root": "fad5c5257fc019cadf1f68b942e141399a7ab4dc3ef55aa0d6323c60f719367d",
+    "providers_agree": true,
+    "request_pin_literal": "00000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403",
+    "request_pin_length": 63,
+    "request_pin_matches_derived_hash": false,
+    "pin_finding": "The supplied request pin is one leading zero short of the 64-hex-character block hash returned by both saved providers and recomputed from the header; it was not normalized."
+  },
+  "binding": {
+    "timestamped_object": "SHA-256(log bytes)",
+    "daily_root_present_in_log": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+    "ots_to_bitcoin_merkle_root": true,
+    "bitcoin_header_hash_recomputed": true,
+    "consensus_finality": "NOT_ESTABLISHED",
+    "transaction_inclusion_beyond_the_OTS_path": "NOT_ESTABLISHED",
+    "production_completeness": "NOT_ESTABLISHED",
+    "historical_ownership_authority": "NOT_ESTABLISHED"
+  }
+}
