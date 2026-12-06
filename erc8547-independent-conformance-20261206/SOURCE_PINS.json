@@ -1,0 +1,62 @@
+{
+  "review": "ERC-8547 independent normative conformance corpus",
+  "topic": {
+    "url": "https://ethereum-magicians.org/t/erc-8547-post-quantum-agent-attestations/30655",
+    "topic_id": 30655,
+    "latest_alex_acceptance_post": 78089,
+    "latest_pavlo_scope_post": 78092,
+    "capture": "raw/topic-30655.json",
+    "capture_sha256": "72e96e337954d8117c04f6016d17b1e9239ebbcc2297999f77a1dbc4efb20607",
+    "acceptance_summary": "Alex states that f02f728 adds optional postQuantum.binding, current-only authority for registration-only keys, six-output report commitments, source-relative completeness fields and optional EMPTY_ROOT."
+  },
+  "erc8547": {
+    "pr": "https://github.com/ethereum/ERCs/pull/2319",
+    "base_sha": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+    "head_requested": "f02f728",
+    "head_sha": "f02f728049cc1ff2458564741e8c243630d6a1db",
+    "merge_base_sha": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+    "state": "open",
+    "ahead_by": 15,
+    "behind_by": 0,
+    "three_dot_files": ["ERCS/erc-8547.md", "assets/eip-8547/test-vectors.json"],
+    "raw_spec": {
+      "path": "raw/erc-8547-f02f728.md",
+      "url": "https://raw.githubusercontent.com/alextitonis/ERCs/f02f728049cc1ff2458564741e8c243630d6a1db/ERCS/erc-8547.md",
+      "sha256": "d98e8dd7862e570f8df87d13aec9dd4a0d20366f63ea242245bd37e4ecae4697",
+      "bytes": 21870
+    },
+    "raw_vectors": {
+      "path": "raw/erc-8547-vectors-f02f728.json",
+      "url": "https://raw.githubusercontent.com/alextitonis/ERCs/f02f728049cc1ff2458564741e8c243630d6a1db/assets/eip-8547/test-vectors.json",
+      "sha256": "ff07b17836bb8404fc4bbb66c34c8223839ef5a69bf37472e24033b522fff760",
+      "bytes": 12568
+    },
+    "normative_passages": [
+      "Hashing: EMPTY_ROOT = keccak256(0x02)",
+      "Registration file extension: optional binding; registration-only key establishes current authority only",
+      "Report: six results are true/false/unknown; responseURI SHOULD point to report and responseHash SHOULD commit to report bytes",
+      "Completeness: source/from/to/wallets/rules/exclusions/evidence/missing; unavailable or unchecked is unknown",
+      "Ownership epochs: transfer is not revocation; missing history is unknown"
+    ]
+  },
+  "erc8373": {
+    "source_sha": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+    "url": "https://raw.githubusercontent.com/ethereum/ERCs/82c4965764958e97a2d8bcd67e347d8c964bd4f3/ERCS/erc-8373.md",
+    "path": "raw/erc-8373-master.md",
+    "sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+    "bytes": 59171,
+    "relevant": ["pq_key_binding.v1 fixed C", "pq_key_binding.v2 holder_cutoff and as-of resolution", "anchored binding, rotation and revocation evidence"]
+  },
+  "erc8004": {
+    "source_sha": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+    "url": "https://raw.githubusercontent.com/ethereum/ERCs/82c4965764958e97a2d8bcd67e347d8c964bd4f3/ERCS/erc-8004.md",
+    "path": "raw/erc-8004-master.md",
+    "sha256": "249dc3d96ad7bbe4afd25cacd14be942eb87751abcf1608bab19a610f3c3f8a9",
+    "bytes": 24470,
+    "relevant": ["ERC-721 owner and agentWallet", "Validation Registry requestHash, response, responseURI, responseHash and tag"]
+  },
+  "previous_evidence_preserved": {
+    "phase3_ots_zip_sha256": "cb90b11109f6a48028e91760f38268266504d04028c80c83e4067e1fa87abdb2",
+    "architecture_review_dir": "../architecture-review-20261206"
+  }
+}

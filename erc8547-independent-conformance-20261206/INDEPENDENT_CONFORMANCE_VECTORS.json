@@ -1,0 +1,150 @@
+{
+  "schema": "erc8547.independent-conformance.v1",
+  "derivation": "Expected outcomes were derived from the pinned normative passages before comparing the supplied ERC-8547 vector file.",
+  "vectors": [
+    {
+      "id": "authority-registration-current-only",
+      "kind": "authority",
+      "input": {"registration_key": "K1", "binding": null, "previous_key": false, "owner_history_complete": false, "action_time": 100, "anchor_time": 100, "current": true},
+      "expected": {"currentAuthority": "true", "actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown"}
+    },
+    {
+      "id": "authority-previous-key-current-file",
+      "kind": "authority",
+      "input": {"registration_key": "K2", "binding": null, "previous_key": true, "owner_history_complete": false, "action_time": 100, "anchor_time": 100, "current": false},
+      "expected": {"currentAuthority": "false", "actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown"}
+    },
+    {
+      "id": "authority-anchored-binding-valid",
+      "kind": "authority",
+      "input": {"registration_key": "K1", "binding": {"key": "K1", "anchored": true, "revoked": false, "owner_at_binding": "O1"}, "previous_key": false, "owner_history_complete": false, "action_time": 100, "anchor_time": 100, "current": true},
+      "expected": {"currentAuthority": "true", "actionTimeAuthority": "true", "anchorTimeAuthority": "true"}
+    },
+    {
+      "id": "authority-binding-revoked",
+      "kind": "authority",
+      "input": {"registration_key": "K1", "binding": {"key": "K1", "anchored": true, "revoked": true, "owner_at_binding": "O1"}, "previous_key": false, "owner_history_complete": true, "action_time": 100, "anchor_time": 120, "current": false},
+      "expected": {"currentAuthority": "false", "actionTimeAuthority": "false", "anchorTimeAuthority": "false"}
+    },
+    {
+      "id": "authority-transfer-not-revocation",
+      "kind": "authority",
+      "input": {"registration_key": "K1", "binding": {"key": "K1", "anchored": true, "revoked": false, "owner_at_binding": "O1"}, "previous_key": false, "owner_history_complete": true, "action_time": 100, "anchor_time": 100, "current": false, "owner_at_action": "O1", "owner_now": "O2"},
+      "expected": {"currentAuthority": "false", "actionTimeAuthority": "true", "anchorTimeAuthority": "true"}
+    },
+    {
+      "id": "authority-agentwallet-does-not-bind",
+      "kind": "authority",
+      "input": {"registration_key": "K1", "binding": null, "previous_key": false, "owner_history_complete": true, "agentWallet": "0xwallet", "action_time": 100, "anchor_time": 100, "current": true},
+      "expected": {"currentAuthority": "true", "actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown"}
+    },
+    {
+      "id": "authority-incomplete-owner-history",
+      "kind": "authority",
+      "input": {"registration_key": "K1", "binding": {"key": "K1", "anchored": true, "revoked": false, "owner_at_binding": "O1"}, "previous_key": false, "owner_history_complete": false, "action_time": 90, "anchor_time": 100, "current": true},
+      "expected": {"currentAuthority": "true", "actionTimeAuthority": "unknown", "anchorTimeAuthority": "true"}
+    },
+    {
+      "id": "profile-v1-holder-opaque",
+      "kind": "profile",
+      "input": {"profile": "pq_key_binding.v1", "consumer_cutoff": 100, "holder_cutoff": 50, "artifact_anchor": 100, "binding_anchored": true},
+      "expected": {"effective_cutoff": 100, "decision": "refuse"}
+    },
+    {
+      "id": "profile-v2-holder-tightens",
+      "kind": "profile",
+      "input": {"profile": "pq_key_binding.v2", "consumer_cutoff": 100, "holder_cutoff": 50, "holder_anchor": 10, "artifact_anchor": 60, "binding_anchored": true},
+      "expected": {"effective_cutoff": 50, "decision": "refuse"}
+    },
+    {
+      "id": "profile-v2-holder-late-not-applicable",
+      "kind": "profile",
+      "input": {"profile": "pq_key_binding.v2", "consumer_cutoff": 100, "holder_cutoff": 50, "holder_anchor": 70, "artifact_anchor": 60, "binding_anchored": true},
+      "expected": {"effective_cutoff": 100, "decision": "admit"}
+    },
+    {
+      "id": "completeness-available-complete",
+      "kind": "completeness",
+      "input": {"source": "eip155:4663:erc20-transfers", "from": 10, "to": 20, "wallets": ["W1"], "rules": ["Transfer"], "exclusions": [], "evidence": "available", "missing": []},
+      "expected": {"result": "true"}
+    },
+    {
+      "id": "completeness-available-missing",
+      "kind": "completeness",
+      "input": {"source": "eip155:4663:erc20-transfers", "from": 10, "to": 20, "wallets": ["W1"], "rules": ["Transfer"], "exclusions": [], "evidence": "available", "missing": ["tx:0x01"]},
+      "expected": {"result": "false"}
+    },
+    {
+      "id": "completeness-partial",
+      "kind": "completeness",
+      "input": {"source": "eip155:4663:transactions", "from": 10, "to": 20, "wallets": ["W1"], "rules": ["tx"], "exclusions": [], "evidence": "partial", "missing": []},
+      "expected": {"result": "unknown"}
+    },
+    {
+      "id": "completeness-unavailable",
+      "kind": "completeness",
+      "input": {"source": "eip155:4663:transactions", "from": 10, "to": 20, "wallets": ["W1"], "rules": ["tx"], "exclusions": [], "evidence": "unavailable", "missing": []},
+      "expected": {"result": "unknown"}
+    },
+    {
+      "id": "completeness-unchecked",
+      "kind": "completeness",
+      "input": {"source": null, "from": null, "to": null, "wallets": [], "rules": [], "exclusions": [], "evidence": "unchecked", "missing": []},
+      "expected": {"result": "unknown"}
+    },
+    {
+      "id": "completeness-exclusion-declared",
+      "kind": "completeness",
+      "input": {"source": "eip155:4663:trades", "from": 10, "to": 20, "wallets": ["W1"], "rules": ["swap"], "exclusions": ["self-transfer"], "evidence": "available", "missing": []},
+      "expected": {"result": "true"}
+    },
+    {
+      "id": "empty-signed-only",
+      "kind": "empty",
+      "input": {"signed": true, "source_checked": false, "evidence": "unchecked", "entries": 0, "empty_root": true},
+      "expected": {"integrity": "true", "completeness": "unknown", "authority": "unknown"}
+    },
+    {
+      "id": "empty-source-absence",
+      "kind": "empty",
+      "input": {"signed": true, "source_checked": true, "evidence": "available", "entries": 0, "empty_root": true},
+      "expected": {"integrity": "true", "completeness": "true", "authority": "unknown"}
+    },
+    {
+      "id": "empty-source-unavailable",
+      "kind": "empty",
+      "input": {"signed": true, "source_checked": true, "evidence": "unavailable", "entries": 0, "empty_root": true},
+      "expected": {"integrity": "true", "completeness": "unknown", "authority": "unknown"}
+    },
+    {
+      "id": "empty-missing-attestation",
+      "kind": "empty",
+      "input": {"signed": false, "source_checked": true, "evidence": "available", "entries": 0, "empty_root": true},
+      "expected": {"integrity": "unknown", "completeness": "unknown", "authority": "unknown"}
+    },
+    {
+      "id": "report-six-independent",
+      "kind": "report",
+      "input": {"results": {"integrity": "true", "completeness": "unknown", "historicalAttribution": "unknown", "actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "currentAuthority": "true"}, "requestHash_bound": true, "responseHash_bound": true, "canonical": true},
+      "expected": {"status": "NORMATIVE_CONFORMANT"}
+    },
+    {
+      "id": "report-scalar-only-insufficient",
+      "kind": "report",
+      "input": {"results": {"integrity": "true", "completeness": "true", "historicalAttribution": "true", "actionTimeAuthority": "true", "anchorTimeAuthority": "true", "currentAuthority": "true"}, "requestHash_bound": true, "responseHash_bound": false, "canonical": false},
+      "expected": {"status": "IMPLEMENTATION_DIVERGENCE"}
+    },
+    {
+      "id": "authority-output-false-is-not-unknown",
+      "kind": "report",
+      "input": {"results": {"integrity": "false", "completeness": "false", "historicalAttribution": "false", "actionTimeAuthority": "false", "anchorTimeAuthority": "false", "currentAuthority": "false"}, "requestHash_bound": true, "responseHash_bound": true, "canonical": true},
+      "expected": {"status": "NORMATIVE_CONFORMANT"}
+    },
+    {
+      "id": "report-invalid-result-token",
+      "kind": "report",
+      "input": {"results": {"integrity": "verified", "completeness": "unknown", "historicalAttribution": "unknown", "actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "currentAuthority": "unknown"}, "requestHash_bound": true, "responseHash_bound": true, "canonical": true},
+      "expected": {"status": "IMPLEMENTATION_DIVERGENCE"}
+    }
+  ]
+}
