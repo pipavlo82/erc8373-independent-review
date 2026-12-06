@@ -1,0 +1,23 @@
+{
+  "review_head": "3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+  "reference_registry_commit": "b9e466c250744a7e06b13dff9d3c2844ed64f825",
+  "pr2314_head": "9880bf4e14c03f02990620b8fbc3e06ee9b0b094",
+  "method": "Independent Python model derives results from the stated registry and payload-binding rules before comparing supplied expected fields.",
+  "architectures": {
+    "control": {"kind":"existing corpus column","registry":"reference ValidationRegistryUpgradeable","key":"requestHash","payload_check":false,"supplied_vector_matches":"7/7"},
+    "payloadBinding": {"kind":"existing corpus column / PR2314 approach (a)","registry":"reference ValidationRegistryUpgradeable","key":"requestHash","payload_check":"agentId; optional chainId and validatorAddress; refuse on mismatch or missing agentId","supplied_vector_matches":"7/7"},
+    "keyedRegistry": {"kind":"existing corpus column / corpus-only approach (b)","registry":"local KeyedValidationRegistry model","key":"(agentId, requestHash)","payload_check":false,"supplied_vector_matches":"7/7","nonclaim":"The Solidity helper is explicitly not the ERC interface, audited contract, or deployment."},
+    "combined": {"kind":"proposed isolated local reference model","registry":"(agentId, requestHash)","key":"(agentId, requestHash)","payload_check":"required for every validator in this profile; agentId, chainId and validatorAddress are required payload fields","model_result":"7/7 vector scenarios satisfy the combined model","deployed_guarantee":"NOT_ESTABLISHED"}
+  },
+  "per_vector": [
+    {"id":"01-copied-hash-same-validator","existing_columns":"7/7 each","combined":"B's same-hash key is separate but its document names A; validator refuses agent-mismatch. A's keyed request is answered 100."},
+    {"id":"02-copier-chosen-validator","existing_columns":"7/7 each","combined":"A's request is recordable and answered; B's request to its own validator is refused by the combined payload check under the profile."},
+    {"id":"03-distinct-hash-recovers","existing_columns":"7/7 each","combined":"A's distinct hash is answered; B's copied document is refused agent-mismatch."},
+    {"id":"04-open-registration","existing_columns":"7/7 each","combined":"Fresh agent B's copied request is separate but refused; A's request is answered. Unregistered caller remains unauthorized."},
+    {"id":"05-missing-agent-id","existing_columns":"7/7 each","combined":"Request remains pending; validator refuses no-agent-id and does not write response 0."},
+    {"id":"06-mismatched-chain-id","existing_columns":"7/7 each","combined":"Request remains pending; validator refuses chain-mismatch."},
+    {"id":"07-mismatched-validator","existing_columns":"7/7 each","combined":"Request remains pending; validator refuses validator-mismatch."}
+  ],
+  "positive_controls":"All six independent controls in POSITIVE_CONTROLS.json pass.",
+  "scope": "Model-level conformance only; no live chain, deployment, bytecode, validator identity, payload schema standardization, or universal adversarial-validator guarantee is established."
+}

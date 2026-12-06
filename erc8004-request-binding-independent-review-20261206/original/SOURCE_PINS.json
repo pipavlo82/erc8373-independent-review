@@ -1,0 +1,69 @@
+{
+  "review":"ERC-8004 request-binding independent conformance review",
+  "public_only":true,
+  "workspace":"D:/PAVLO HQ/Workspaces/erc8004-request-binding-independent-review-20261206",
+  "frozen_repository":{
+    "url":"https://github.com/achemperety/exactzk-zk-inference-escrow",
+    "head":"3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+    "branch":"main",
+    "current_remote_head":"3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+    "commit_subject":"ERC-8004 request binding: a shared conformance corpus"
+  },
+  "reference_registry":{
+    "url":"https://github.com/erc-8004/erc-8004-contracts",
+    "abbreviation_in_corpus":"b9e466c",
+    "full_commit":"b9e466c250744a7e06b13dff9d3c2844ed64f825",
+    "submodule_path":"lib/erc-8004-contracts",
+    "files":[
+      {"path":"contracts/ValidationRegistryUpgradeable.sol","git_blob":"7a28ef3372664e78618796692e92c3cc9e9ec7c8","sha256":"26b1ebb8718abfeba1f12d51201f2adcf6c02f5bde79902532bd2d8fc3657882","bytes":7349},
+      {"path":"contracts/IdentityRegistryUpgradeable.sol","git_blob":"134b93126ae856548b5f3b09935c7b25336f01f3","sha256":"18c8ca8c88493b46e54d000c96eaf7470d1f9dbfe55493fd7fa923bae543ff75","bytes":9347}
+    ]
+  },
+  "normative_sources":{
+    "ercs_url":"https://github.com/ethereum/ERCs",
+    "frozen_spec_commit":"503591a6e80e6e1affdd6403341e25269141f046",
+    "frozen_spec_path":"ERCS/erc-8004.md",
+    "frozen_spec_git_blob":"7653a80922c0bf0243669f30e7a2d4aabfe006aa",
+    "frozen_spec_sha256":"249dc3d96ad7bbe4afd25cacd14be942eb87751abcf1608bab19a610f3c3f8a9",
+    "pr2314":{
+      "url":"https://github.com/ethereum/ERCs/pull/2314",
+      "state_observed":"OPEN",
+      "head":"9880bf4e14c03f02990620b8fbc3e06ee9b0b094",
+      "parent":"fb579ff3c954072309a3bccf4dcd211e3217207e",
+      "branch":"erc-8004-request-hash-binding",
+      "git_blob":"6740774d6ae8faa6868b17127e31f20e05ca5682",
+      "sha256":"ebbf630cabcfffa8e226c93d1e7a258e5faffa88179551b6ff34a98bcebd14dc",
+      "bytes":25951,
+      "scope":"documentation-only; no interface change"
+    },
+    "repository_current_master":"82c4965764958e97a2d8bcd67e347d8c964bd4f3"
+  },
+  "frozen_corpus":{
+    "path":"docs/test-vectors/erc8004-request-binding",
+    "source_commit":"3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+    "test_vectors_manifest":"provenance/TEST_VECTORS.sha256",
+    "files":[
+      {"path":"01-copied-hash-same-validator.json","git_blob":"ee605066a3903413c5147f1e867aee6d8e89fd98","sha256":"c3c24389fa112cc91dcad0bec68735bd79c91a58c730c259e1d063cca0085b1a","bytes":5817},
+      {"path":"02-copier-chosen-validator.json","git_blob":"fc0b3691696a6555b2cd088bb25fe1e7b608595e","sha256":"035f5c8f41e45f07d04c787c79d4511c6ef92e91326ef2cfdfd97671dfb125cf","bytes":6127},
+      {"path":"03-distinct-hash-recovers.json","git_blob":"398f0ecdece235355afebf15ef06292d6a83218b","sha256":"41ac6684d469f1fbaad53f708aacfec34408f0f8e96f9ba4db4bcb2d14c2c010","bytes":6070},
+      {"path":"04-open-registration.json","git_blob":"aaecead9cb909b33a5d2134deac585b79e7526dd","sha256":"e4ea9b3d88b061c3a136b3c420835565ac1ab4709d92d549a4886533e19664bc","bytes":5963},
+      {"path":"05-missing-agent-id.json","git_blob":"410be46fb6e0debd26de4eef63868d1e14731e1c","sha256":"a10f4749d61e8c2d4b715c79765fe0e2b73b57e4959f5503d4554338399ad026","bytes":4183},
+      {"path":"06-mismatched-chain-id.json","git_blob":"b7b77703dd95388db3091bde31154240bcb9a08c","sha256":"dc488d72f7ff6ea3ccfd6524300c9b231e164e4d4d96c126a9dae706cbed918d","bytes":4125},
+      {"path":"07-mismatched-validator.json","git_blob":"811c5b80f2cd06e7819d6c36ca3774cac75689c9","sha256":"0b164497f20e6d1cb4951a63364efbc5c1b4e4983fe7656fbc227f4fa868fb71","bytes":4381}
+    ]
+  },
+  "reviewed_local_files":{
+    "vector_readme":{"git_blob":"d29c59545b8eadd93c42f421d3ac3b1110db9b54","sha256":"f3c529ead13c7e88d121b78af4c38427a8d129eabaf29a65c24042ed4b45d5dc","bytes":11851},
+    "harness":{"path":"test/erc8004-request-binding/RequestBindingVectors.t.sol","git_blob":"4e5912a4cfbfa7206d46a473f3adc1b66e8c4ad8","sha256":"57db9bd56c160de854dba51cf1a542893226497289cbc37356514c69520918a1","bytes":21072},
+    "payload_binding":{"git_blob":"1a121e1174cb3055f586d9cf6835aecda61fc8c7","sha256":"7ba2ad14c85b67a5ed00265021328fb9cc1fb54d2ba0be6eba16f7831b4cc246","bytes":1770},
+    "keyed_registry":{"git_blob":"dee4335de106f0d33bad0e92752566385e5a278a","sha256":"a4825ab75b80c711719722f19fd506c74723ded92318b81268bc940d3b33614c","bytes":6094},
+    "request_hash_note":{"git_blob":"94bb13dcee0efb96fe3036adccda0cab7ef50974","sha256":"e7e6de0de1a482bd57c9b05ed2f4406bbe89b1b3e8f4e3a233ab0c9ed6ed7271","bytes":3135},
+    "finding_reproduction":{"git_blob":"53c1ec88d7dc171541925c2bbfbe030684e73958","sha256":"4b2b95b114f40ee71e8b0487b88df2dd0ed6971266b2268309e99b3cb91e2d8e","bytes":7753}
+  },
+  "execution":{
+    "forge":"NOT_RUN: executable unavailable",
+    "independent_python_model":"PASS: 7/7 in each existing column; 7/7 combined; 6/6 positive controls",
+    "live_system":"NOT_RUN by scope"
+  },
+  "attribution":"Upstream repository/PR text and supplied vectors remain upstream-authored. replay_models.py and the combined profile are local independent work; no authorship is transferred."
+}

@@ -1,0 +1,56 @@
+{
+  "repository": {
+    "url": "https://github.com/achemperety/exactzk-zk-inference-escrow",
+    "commit": "3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+    "reference_registry": "b9e466c250744a7e06b13dff9d3c2844ed64f825"
+  },
+  "foundry": {
+    "release": "v1.10.1",
+    "commit": "7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378",
+    "windows_asset": {"name":"foundry_v1.10.1_win32_amd64.zip","sha256":"997c006ff3ba51f685886c1cb4d4a81eae3643b531ede0a1b84b312507f46d8e","bytes":129719657},
+    "linux_asset": {"name":"foundry_v1.10.1_linux_amd64.tar.gz","sha256":"577ba5548f74748c7e75bd324a98084b8812b1a34001b5c9527c832975ad06bc","bytes":131411237},
+    "windows_forge_binary_sha256":"12fd3d15f5b807c3077688c0e1b28b2d2c7f8debd240f3ca9f7336806066af29",
+    "linux_forge_binary_sha256":"69cd4a23d3d04692d0b101df0b7a9a9d7bc29339bdf24f8fdcad9afd0e1656ac",
+    "solc":"0.8.28"
+  },
+  "foundry_config": {
+    "source_file":"source/foundry.toml",
+    "solc":"0.8.28",
+    "evm_version":"osaka",
+    "optimizer":true,
+    "optimizer_runs":1000000,
+    "via_ir":true,
+    "bytecode_hash":"none",
+    "cbor_metadata":false
+  },
+  "dependencies": {
+    "lib/commerce-payments":"6b0a5ef3f0df973857f558e2d6b5dd645b5e97f9",
+    "lib/erc-8004-contracts":"b9e466c250744a7e06b13dff9d3c2844ed64f825",
+    "lib/forge-std":"bf647bd6046f2f7da30d0c2bf435e5c76a780c1b",
+    "lib/openzeppelin-contracts":"cab19933c33c2ad1d4c7a84864a3601dddfd16f3",
+    "lib/openzeppelin-contracts-upgradeable":"e725abddf1e01cf05ace496e950fc8e243cc7cab",
+    "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts":"c64a1edb67b6e3f4a15cca8909c9482ad33a02b0"
+  },
+  "source_sha256": {
+    "source/RequestBindingVectors.t.sol":"0119d5f59799436ecc29fa8d967c1239f70dec3c663a32eccb411104de90c7f5",
+    "source/KeyedValidationRegistry.sol":"72f1708bb3d6e4b53c5cd9be27321e0f6e8dabe790c70b261f4414e4b5823229",
+    "source/PayloadBindingCheck.sol":"bf593c7b29e440ec16c16dc6f3ac25f4c45a559f49d3ee537509f26ec65408b2",
+    "source/ReferenceDeploy.sol":"2fd8fd66b60abb3c62cf876ae84df2d7f0e78355df7d97cbbcceaaff5d119609",
+    "source/AgenticCommerce.sol":"6f3e81a199855ab83437879833735db6e5aa0ba1102a3483c9a040f1e76b31dd",
+    "source/IACPHook.sol":"dcd571e363d885333bac6203924c7a802081d5d5f775ccf7abc36b54bf3acc07"
+  },
+  "vector_sha256_git_object_bytes": {
+    "01-copied-hash-same-validator.json":"c3c24389fa112cc91dcad0bec68735bd79c91a58c730c259e1d063cca0085b1a",
+    "02-copier-chosen-validator.json":"035f5c8f41e45f07d04c787c79d4511c6ef92e91326ef2cfdfd97671dfb125cf",
+    "03-distinct-hash-recovers.json":"41ac6684d469f1fbaad53f708aacfec34408f0f8e96f9ba4db4bcb2d14c2c010",
+    "04-open-registration.json":"e4ea9b3d88b061c3a136b3c420835565ac1ab4709d92d549a4886533e19664bc",
+    "05-missing-agent-id.json":"a10f4749d61e8c2d4b715c79765fe0e2b73b57e4959f5503d4554338399ad026",
+    "06-mismatched-chain-id.json":"dc488d72f7ff6ea3ccfd6524300c9b231e164e4d4d96c126a9dae706cbed918d",
+    "07-mismatched-validator.json":"0b164497f20e6d1cb4951a63364efbc5c1b4e4983fe7656fbc227f4fa868fb71"
+  },
+  "preserved_prior_zip": {
+    "path":"D:/PAVLO HQ/Workspaces/erc8004-request-binding-independent-review-20261206/ERC8004_REQUEST_BINDING_INDEPENDENT_REVIEW_EVIDENCE_20261206.zip",
+    "sha256":"dcbbf982104a60783e3c302c12f53a2b61ac70fd5391e130484827f5bd1c2d6e",
+    "bytes":35668
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "package":"ERC8004_REQUEST_BINDING_INDEPENDENT_REVIEW_20261206",
+  "review_head":"3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+  "reference_registry":"b9e466c250744a7e06b13dff9d3c2844ed64f825",
+  "pr2314":"9880bf4e14c03f02990620b8fbc3e06ee9b0b094",
+  "verdict":"MODEL_CONFORMANT / IMPLEMENTATION_NOT_ESTABLISHED",
+  "files":[
+    "COVERAGE_GAPS.md","FOUR_ARCHITECTURE_COMPARISON.json","NORMATIVE_OBLIGATION_MATRIX.json","POSITIVE_CONTROLS.json","PR2314_DIFF.patch","PROPOSED_COMBINED_PROFILE.md","REPRODUCE.md","REVIEW_REPORT_EN.md","SOURCE_PINS.json","PACKAGE_MANIFEST.json","replay_models.py","replay_results.json","SHA256SUMS",
+    "corpus/README.md","corpus/01-copied-hash-same-validator.json","corpus/02-copier-chosen-validator.json","corpus/03-distinct-hash-recovers.json","corpus/04-open-registration.json","corpus/05-missing-agent-id.json","corpus/06-mismatched-chain-id.json","corpus/07-mismatched-validator.json"
+  ],
+  "excluded":"The full source checkout, .git metadata, refs checkout, submodule working trees, credentials, private research and live-system data are excluded.",
+  "corpus_preserved":"The seven copied JSON files match the frozen Git-object SHA-256 values in SOURCE_PINS.json and provenance/TEST_VECTORS.sha256.",
+  "checks":"Clean extraction, exact manifest coverage, CRC read and SHA-256 recomputation are required before delivery."
+}

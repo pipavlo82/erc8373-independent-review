@@ -1,0 +1,49 @@
+{
+  "scope": "Seven-vector ERC-8004 request-binding corpus at frozen repository commit",
+  "comparison_method": "Solidity harness assertions and independent Python-derived outcomes are compared through the published expected-result oracle; the Solidity harness does not emit per-column result objects.",
+  "repository_commit": "3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+  "solidity_runner": {
+    "platform": "Ubuntu WSL2",
+    "foundry": "1.10.1",
+    "foundry_commit": "7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378",
+    "solc": "0.8.28",
+    "suite_tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "vector_functions": 7,
+    "architecture_columns_per_vector": 3,
+    "vector_column_executions": 21,
+    "vector_column_assertions": "PASS through the original harness"
+  },
+  "python_runner": {
+    "implementation": "independent Python reference model",
+    "derived_before_expected_comparison": true,
+    "control": {"vectors": 7, "matched": 7},
+    "payloadBinding": {"vectors": 7, "matched": 7},
+    "keyedRegistry": {"vectors": 7, "matched": 7},
+    "divergences": 0
+  },
+  "vectors": [
+    {"id":"01-copied-hash-same-validator","solidity_test":"test_01_copied_hash_same_validator","solidity":"PASS","control":"PASS","payloadBinding":"PASS","keyedRegistry":"PASS","comparison":"PASS_BY_COMMON_EXPECTED_ORACLE"},
+    {"id":"02-copier-chosen-validator","solidity_test":"test_02_copier_chosen_validator","solidity":"PASS","control":"PASS","payloadBinding":"PASS","keyedRegistry":"PASS","comparison":"PASS_BY_COMMON_EXPECTED_ORACLE"},
+    {"id":"03-distinct-hash-recovers","solidity_test":"test_03_distinct_hash_recovers","solidity":"PASS","control":"PASS","payloadBinding":"PASS","keyedRegistry":"PASS","comparison":"PASS_BY_COMMON_EXPECTED_ORACLE"},
+    {"id":"04-open-registration","solidity_test":"test_04_open_registration","solidity":"PASS","control":"PASS","payloadBinding":"PASS","keyedRegistry":"PASS","comparison":"PASS_BY_COMMON_EXPECTED_ORACLE"},
+    {"id":"05-missing-agent-id","solidity_test":"test_05_missing_agent_id","solidity":"PASS","control":"PASS","payloadBinding":"PASS","keyedRegistry":"PASS","comparison":"PASS_BY_COMMON_EXPECTED_ORACLE"},
+    {"id":"06-mismatched-chain-id","solidity_test":"test_06_mismatched_chain_id","solidity":"PASS","control":"PASS","payloadBinding":"PASS","keyedRegistry":"PASS","comparison":"PASS_BY_COMMON_EXPECTED_ORACLE"},
+    {"id":"07-mismatched-validator","solidity_test":"test_07_mismatched_validator","solidity":"PASS","control":"PASS","payloadBinding":"PASS","keyedRegistry":"PASS","comparison":"PASS_BY_COMMON_EXPECTED_ORACLE"}
+  ],
+  "combined_architecture": {
+    "status": "MODEL_CONFORMANT",
+    "implementation_evidence": "NOT_ESTABLISHED",
+    "solidity_column_present": false,
+    "python_vectors": 7,
+    "python_matched": 7
+  },
+  "nonclaims": [
+    "No direct Solidity trace-object equality was available because the original harness only asserts against supplied expected fields.",
+    "No combined-architecture Solidity implementation was tested.",
+    "No live deployment, blockchain transaction, universal validator compliance, canonical payload schema, URI/content authenticity, or historical-state completeness is established."
+  ]
+}

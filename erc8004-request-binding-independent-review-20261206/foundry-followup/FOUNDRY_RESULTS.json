@@ -1,0 +1,55 @@
+{
+  "exact_command": "forge test --match-path 'test/erc8004-request-binding/*' -vv",
+  "project": {
+    "type": "isolated dependency-closed Foundry project",
+    "source_commit": "3814e28f9b3038896ead3af796a6d5f66f1c9a49",
+    "corpus_unchanged": true,
+    "harness_unchanged": true
+  },
+  "linux_wsl": {
+    "foundry_version": "1.10.1",
+    "foundry_commit": "7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378",
+    "solc": "0.8.28",
+    "tests_total": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "logs/forge-linux-original-vv-clean.txt"
+  },
+  "linux_wsl_offline_replay": {
+    "command": "forge test --offline --match-path 'test/erc8004-request-binding/*' -vv",
+    "tests_total": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "logs/forge-linux-offline-vv.txt"
+  },
+  "windows": {
+    "foundry_version": "1.10.1",
+    "foundry_commit": "7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378",
+    "solc": "0.8.28",
+    "vector_tests_passed": 7,
+    "folder_guard_passed": false,
+    "tests_total": 8,
+    "failed": 1,
+    "failure": "missing vector file 01-copied-hash-same-validator",
+    "classification": "WINDOWS_PATH_SEPARATOR_PORTABILITY_DIAGNOSTIC",
+    "semantic_vector_failure": false,
+    "log": "logs/forge-windows-minimal-vv-pass2.txt"
+  },
+  "initial_full_clone_bootstrap": {
+    "status": "BLOCKED_BEFORE_COMPILE",
+    "cause": "Foundry auto-recursed into unrelated nested commerce-payments submodules; nested clone hit '$GIT_DIR too big'.",
+    "classification": "ENVIRONMENT_BOOTSTRAP_BLOCKER",
+    "log": "logs/forge-windows-auto-submodule-blocker.txt"
+  },
+  "interpretation": {
+    "three_original_columns": "SOLIDITY_CONFIRMED_AT_FROZEN_PIN",
+    "combined_architecture": "MODEL_CONFORMANT_ONLY",
+    "authenticated_historical_state_completeness": "NOT_ESTABLISHED"
+  }
+}
