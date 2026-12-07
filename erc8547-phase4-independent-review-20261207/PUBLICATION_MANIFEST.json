@@ -1,0 +1,14 @@
+{
+  "directory":"erc8547-phase4-independent-review-20261207",
+  "payloads":4,
+  "files":[
+    "ERC8547_ERC8373_PHASE4_INDEPENDENT_ADVERSARIAL_EVIDENCE.zip",
+    "ERC8547_ERC8373_PHASE4_CONSISTENCY_CORRECTION_FINAL.zip",
+    "REVIEW_REPORT_EN_CORRECTED.md",
+    "README.md"
+  ],
+  "manifest":"SHA256SUMS",
+  "pycache_excluded":true,
+  "authoritative_correction":"ERC8547_ERC8373_PHASE4_CONSISTENCY_CORRECTION_FINAL.zip and REVIEW_REPORT_EN_CORRECTED.md",
+  "production":"HOLD"
+}
