@@ -1,0 +1,66 @@
+{
+  "publication": "ERC-8547 real-world evidence audit",
+  "repository": "https://github.com/pipavlo82/erc8373-independent-review",
+  "directory": "erc8547-real-world-evidence-audit-ce98c4e-20261207",
+  "source_archive": {
+    "name": "ERC8547_REAL_WORLD_EVIDENCE_AUDIT_CE98C4E_TYPED_JSON_REPAIR_PUBLIC_SHARING.zip",
+    "sha256": "5aaeca5baace4b726e78781ebc2f43efdfbfeab0d1d021e6a9b65aa36808a2fa",
+    "size_bytes": 489650,
+    "origin": "final scrubbed sharing archive"
+  },
+  "credit": "Alex Titonis — original ERC-8547 evidence and normative interval correction",
+  "verdict": "ITERATE / Production HOLD",
+  "claims_recorded": {
+    "publisher_verifier": "107/107",
+    "independent_verifier": "164/164",
+    "independent_cryptographic_implementations": "24/24 signatures",
+    "historical_negative_mutations": "25/25 detected",
+    "typed_json_counterexamples_repaired": 2,
+    "publisher_verifier_acceptances": 8,
+    "missing_ots_dependency_run": "105 checks, exit 0",
+    "historical_authority": "NOT_ESTABLISHED",
+    "authenticated_completeness": "NOT_ESTABLISHED",
+    "consensus_finality": "NOT_ESTABLISHED",
+    "current_deployment_conformance": "NOT_ESTABLISHED"
+  },
+  "files": [
+    "README.md",
+    "ERC8547_REAL_WORLD_EVIDENCE_AUDIT_CE98C4E_TYPED_JSON_REPAIR_PUBLIC_SHARING.zip",
+    "REVIEW_REPORT_EN.md",
+    "PREPUBLICATION_AUDIT_EN.md",
+    "PREPUBLICATION_AUDIT_RESULTS.json",
+    "PRIVACY_REDACTION_LEDGER.json",
+    "ASSERTION_MATRIX.json",
+    "MUTATION_LEDGER.json",
+    "REPRODUCE.md",
+    "SOURCE_PINS.json",
+    "independent_verify.py",
+    "typed-json-repair/PARENT_PRESERVATION.json",
+    "typed-json-repair/REPAIR_ADDENDUM_EN.md",
+    "typed-json-repair/VERIFIER_SOURCE_DIFF.patch",
+    "typed-json-repair/independent_verify.py",
+    "typed-json-repair/numeric_controls.py",
+    "typed-json-repair/replay_mutations.py",
+    "typed-json-repair/run_repair.py",
+    "typed-json-repair/replay/REPAIR_REPLAY_RESULTS.json",
+    "typed-json-repair/replay/numeric-controls.command.json",
+    "typed-json-repair/replay/numeric-controls.stderr",
+    "typed-json-repair/replay/numeric-controls.stdout",
+    "typed-json-repair/replay/repaired-baseline.command.json",
+    "typed-json-repair/replay/repaired-baseline.stderr",
+    "typed-json-repair/replay/repaired-baseline.stdout",
+    "typed-json-repair/replay/repaired-historical-mutations.command.json",
+    "typed-json-repair/replay/repaired-historical-mutations.stderr",
+    "typed-json-repair/replay/repaired-historical-mutations.stdout",
+    "PUBLICATION_MANIFEST.json"
+  ],
+  "sha256sums": {
+    "coverage": "all listed files except SHA256SUMS itself",
+    "manifest_file": "SHA256SUMS"
+  },
+  "nonclaims": [
+    "No historical authority, authenticated completeness, consensus finality, or current deployment conformance is established.",
+    "No production readiness or full ERC-8547 conformance is claimed.",
+    "No blockchain transaction, deployment, forum comment, formal approval, or upstream modification was performed."
+  ]
+}

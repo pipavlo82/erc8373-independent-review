@@ -1,0 +1,682 @@
+{
+  "anchor_call": {
+    "block": 132432703,
+    "calldata": "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+    "chainId": 4663,
+    "contract": "0xD73082220034a009f51408d902bb0De7416644E1",
+    "day": 20791,
+    "function": "rootOf(uint32)",
+    "result": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+    "selector": "0x64257a8f"
+  },
+  "anchor_transaction": "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+  "bitcoin_block_hash": "000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403",
+  "bitcoin_height": 979011,
+  "chain_id": 4663,
+  "erc8373_context": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+  "historical_draft": "f8eb9bd0d43b8a56b39540de5308965097fbc690",
+  "historical_reversed_interval_classification": "SURVIVED / UNTESTED LOCAL POLICY",
+  "normative_pr": "https://github.com/ethereum/ERCs/pull/2319",
+  "phase4_additive_corpus_correction_publication": "6cba71d1c25bebce8164554ea6bdd36bb718e7f6",
+  "phase4_publication": "0c054d7ff1b3891ad02dd4c04298e0179008c92b",
+  "publisher_evidence_path": "evidence/2026-12-04",
+  "publisher_release": {
+    "draft_commit": "40812cd1497dd38cfb8f30c98505e1dcbe382612",
+    "draft_git_blob": "4560a992c02dbd0fda253d5de139ac734fd77ae1",
+    "draft_sha256": "d90d8312d24e0f4d816d87be68dddacc1fc128f1fa6fbf925611766ec261d767",
+    "pr_observed_base": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+    "pr_observed_head": "40812cd1497dd38cfb8f30c98505e1dcbe382612",
+    "pr_observed_merged": false,
+    "pr_observed_status": "open",
+    "previous_draft_sha256": "2bc4614c9120d2d102e9cc34d350c8da19c3d3507f122914575b857385e651c3",
+    "publisher_commit": "ce98c4e03fd70c9670ce5eefd3b5b66ea922926e",
+    "publisher_git_blobs": {
+      "README.md": "eefe66321e056f4aeb5085c6dc6f5012bc05c6b2",
+      "SHA256SUMS": "45273fa88b369e7fff09eacd192c2e48df801b65",
+      "anchor/block.json": "6f08346c98d27ce8ea5eaff852080519dd8d20ac",
+      "anchor/receipt.json": "5ef1c77dcf9db308999cd4f47ce0a0c1ba9649f2",
+      "anchor/rootOf-call.json": "2eb35175782fb5deab87f9b598a32fea47ae7681",
+      "anchor/tx.json": "86556cf29b5cedfca275cbabf10a8b131fa4102e",
+      "attestations.json": "68c18d7f6000a122e3e88f095b9a10b1e0fb0592",
+      "bitcoin/2026-12-04.txt": "141101098037cf0aee96fc08e30dfcbd558e6923",
+      "bitcoin/2026-12-04.txt.ots": "fd18e019ddbe32875698c5464a6c9adfe0320606",
+      "bitcoin/block-979011.header.hex": "c67f0c0346d9264750ddb23af2423131014e86e3",
+      "bitcoin/block-979011.json": "c2f737ffc6e991d80db96142db1be08aba20131f",
+      "day-tree.json": "d09665278f4bc5b7bd1515ede82f6c842e36bebf",
+      "verify.py": "625e915ab869d4a59c3680919f9ed8700c111659"
+    },
+    "publisher_manifest": {
+      "README.md": "429ab10759d9fedb83d75e2d3323354d7744acaf3bdc53ba9d544cbd18f82fc5",
+      "anchor/block.json": "178706de15366dec36138045face34f31585a2b681869cdd280b4246a71d2f26",
+      "anchor/receipt.json": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+      "anchor/rootOf-call.json": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+      "anchor/tx.json": "15014deb24e9c3ce04132d4719fc8d246432998b756084f019403fa0ec2f9685",
+      "attestations.json": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+      "bitcoin/2026-12-04.txt": "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e",
+      "bitcoin/2026-12-04.txt.ots": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+      "bitcoin/block-979011.header.hex": "f887369aa4331a410041b16218f0272daaddfc37c27dea25a02548762ac225b9",
+      "bitcoin/block-979011.json": "e9ded14a1faff2f398d854701ff97e1e5612fcacc1cbcb52e7d9b23f98390599",
+      "day-tree.json": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+      "verify.py": "1ae223c94eb794b8377988d4801ff923281479f4da94da266088c621d948fda9"
+    },
+    "publisher_manifest_sha256": "cd1549c8bb5b6232c01f2dbf9ff43172973d942cc574f351531cd01e6b2c6894"
+  },
+  "publisher_repository": "https://github.com/alextitonis/flyai-sdk",
+  "python_container_id": "sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+  "recorded_request_index": [
+    {
+      "method": "GET",
+      "record": "public/blockscout-contract.request.json",
+      "request": null,
+      "response_sha256": "16382f17d77f2495220ff02817ba1ad57dd03f103de9f911846902f608511ff0",
+      "status": 403,
+      "url": "https://robinhoodchain.blockscout.com/api/v2/smart-contracts/0xD73082220034a009f51408d902bb0De7416644E1",
+      "utc": "2026-12-07T17:59:04.854623+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-header.request.json",
+      "request": null,
+      "response_sha256": "f887369aa4331a410041b16218f0272daaddfc37c27dea25a02548762ac225b9",
+      "status": 200,
+      "url": "https://blockstream.info/api/block/000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403/header",
+      "utc": "2026-12-07T17:59:03.822353+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-height.request.json",
+      "request": null,
+      "response_sha256": "832ff5ea7740dfdd769d4b30fe9643bfa9b51dba22e6bf3a1bc737bdf4289283",
+      "status": 200,
+      "url": "https://blockstream.info/api/block-height/979011",
+      "utc": "2026-12-07T17:59:03.784304+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-meta.request.json",
+      "request": null,
+      "response_sha256": "3511656f8aeffcbafb7296505095309e410138cc0f545fc859a34d59e6f31693",
+      "status": 200,
+      "url": "https://blockstream.info/api/block/000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403",
+      "utc": "2026-12-07T17:59:03.929166+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-next-header.request.json",
+      "request": null,
+      "response_sha256": "87a89603024dff375f86e8fe98575cfaa29a0ee4cc7579c8dfff66066f505196",
+      "status": 200,
+      "url": "https://blockstream.info/api/block/000000000000000000004e403883602bd98e0303cda7413692f8b3b2f8fa98c9/header",
+      "utc": "2026-12-07T18:02:44.506030+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-next.request.json",
+      "request": null,
+      "response_sha256": "d178bc3b68d1baa11ec50ee6cfb202da060a323dbc108a66aae8c36a84e6d514",
+      "status": 200,
+      "url": "https://blockstream.info/api/block-height/979012",
+      "utc": "2026-12-07T17:59:04.139016+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-parent-header.request.json",
+      "request": null,
+      "response_sha256": "6854c80b7eaf720aededeb5de154cbd0bc74b5883ce6c683a72d176ab0db675e",
+      "status": 200,
+      "url": "https://blockstream.info/api/block/00000000000000000001b524914cc4a7a3ec033bb06db1bc31bca035cb33416c/header",
+      "utc": "2026-12-07T18:02:44.497607+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-parent.request.json",
+      "request": null,
+      "response_sha256": "1633167c2e428510a4b868cd721ef509cb0a0bdf39e6d2e5abb842e204e82e5c",
+      "status": 200,
+      "url": "https://blockstream.info/api/block-height/979010",
+      "utc": "2026-12-07T17:59:04.123833+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-status.request.json",
+      "request": null,
+      "response_sha256": "4becedba81f628a031ca26f236e46d36e244d0eb99945275fae51b65bb3b7987",
+      "status": 200,
+      "url": "https://blockstream.info/api/block/000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403/status",
+      "utc": "2026-12-07T17:59:03.908345+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/blockstream-tip.request.json",
+      "request": null,
+      "response_sha256": "3158c4f749384e8ca0345b23fab4fe85d8e8209e706ae8de5fb21a04de69b265",
+      "status": 200,
+      "url": "https://blockstream.info/api/blocks/tip/height",
+      "utc": "2026-12-07T17:59:04.022028+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/drpc-block.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockByHash",
+        "params": [
+          "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+          true
+        ]
+      },
+      "response_sha256": "fecfaafabce631906ecbd355195eeea7bfbe3783e9243631a4234b5faed996d8",
+      "status": 200,
+      "url": "https://robinhood.drpc.org",
+      "utc": "2026-12-07T17:59:03.651351+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/drpc-call-block.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x7e4c33f",
+          false
+        ]
+      },
+      "response_sha256": "ca13e2740e9dbb0a5444c81a25e7a391c0ef10b00c494bea3af07e88faea2fd3",
+      "status": 200,
+      "url": "https://robinhood.drpc.org",
+      "utc": "2026-12-07T17:59:03.763865+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/drpc-call.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "data": "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            "to": "0xD73082220034a009f51408d902bb0De7416644E1"
+          },
+          "0x7e4c33f"
+        ]
+      },
+      "response_sha256": "e9e8776ebb898c52d72f68a47ad6841af993d890dfab397802999f9a0accc8b1",
+      "status": 200,
+      "url": "https://robinhood.drpc.org",
+      "utc": "2026-12-07T17:59:03.746293+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/drpc-chain.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_chainId",
+        "params": []
+      },
+      "response_sha256": "edff27af8298a21232625978a0b0ec6101b24a0d677606fc82725a017159f54e",
+      "status": 200,
+      "url": "https://robinhood.drpc.org",
+      "utc": "2026-12-07T17:59:03.588393+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/drpc-receipt.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484"
+        ]
+      },
+      "response_sha256": "fa7344210c138c496bd2cc41c1e6b24cd559f80cc627254b56e598a733c567dc",
+      "status": 200,
+      "url": "https://robinhood.drpc.org",
+      "utc": "2026-12-07T17:59:03.612911+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/drpc-receipts.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockReceipts",
+        "params": [
+          "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62"
+        ]
+      },
+      "response_sha256": "7864a4b82cede09edeecf8d78828a88afa7d9a271d544cc1d2543c68ce5e0cb8",
+      "status": 200,
+      "url": "https://robinhood.drpc.org",
+      "utc": "2026-12-07T17:59:03.667270+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/drpc-transaction.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484"
+        ]
+      },
+      "response_sha256": "8fd1f9b5194d8b26b529350c5b4e30ba92a0118b80c6a6cee310c8152b8af9c9",
+      "status": 200,
+      "url": "https://robinhood.drpc.org",
+      "utc": "2026-12-07T17:59:03.588393+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-header.request.json",
+      "request": null,
+      "response_sha256": "f887369aa4331a410041b16218f0272daaddfc37c27dea25a02548762ac225b9",
+      "status": 200,
+      "url": "https://mempool.space/api/block/000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403/header",
+      "utc": "2026-12-07T17:59:04.299045+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-height.request.json",
+      "request": null,
+      "response_sha256": "832ff5ea7740dfdd769d4b30fe9643bfa9b51dba22e6bf3a1bc737bdf4289283",
+      "status": 200,
+      "url": "https://mempool.space/api/block-height/979011",
+      "utc": "2026-12-07T17:59:04.145109+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-meta.request.json",
+      "request": null,
+      "response_sha256": "3511656f8aeffcbafb7296505095309e410138cc0f545fc859a34d59e6f31693",
+      "status": 200,
+      "url": "https://mempool.space/api/block/000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403",
+      "utc": "2026-12-07T17:59:04.313602+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-next-header.request.json",
+      "request": null,
+      "response_sha256": "87a89603024dff375f86e8fe98575cfaa29a0ee4cc7579c8dfff66066f505196",
+      "status": 200,
+      "url": "https://mempool.space/api/block/000000000000000000004e403883602bd98e0303cda7413692f8b3b2f8fa98c9/header",
+      "utc": "2026-12-07T18:02:43.774874+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-next.request.json",
+      "request": null,
+      "response_sha256": "d178bc3b68d1baa11ec50ee6cfb202da060a323dbc108a66aae8c36a84e6d514",
+      "status": 200,
+      "url": "https://mempool.space/api/block-height/979012",
+      "utc": "2026-12-07T17:59:04.854623+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-parent-header.request.json",
+      "request": null,
+      "response_sha256": "6854c80b7eaf720aededeb5de154cbd0bc74b5883ce6c683a72d176ab0db675e",
+      "status": 200,
+      "url": "https://mempool.space/api/block/00000000000000000001b524914cc4a7a3ec033bb06db1bc31bca035cb33416c/header",
+      "utc": "2026-12-07T18:02:43.774874+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-parent.request.json",
+      "request": null,
+      "response_sha256": "1633167c2e428510a4b868cd721ef509cb0a0bdf39e6d2e5abb842e204e82e5c",
+      "status": 200,
+      "url": "https://mempool.space/api/block-height/979010",
+      "utc": "2026-12-07T17:59:04.854103+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-status.request.json",
+      "request": null,
+      "response_sha256": "4becedba81f628a031ca26f236e46d36e244d0eb99945275fae51b65bb3b7987",
+      "status": 200,
+      "url": "https://mempool.space/api/block/000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403/status",
+      "utc": "2026-12-07T17:59:04.299045+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/mempool-tip.request.json",
+      "request": null,
+      "response_sha256": "3158c4f749384e8ca0345b23fab4fe85d8e8209e706ae8de5fb21a04de69b265",
+      "status": 200,
+      "url": "https://mempool.space/api/blocks/tip/height",
+      "utc": "2026-12-07T17:59:04.847292+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/pinax-call.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "data": "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            "to": "0xD73082220034a009f51408d902bb0De7416644E1"
+          },
+          "0x7e4c33f"
+        ]
+      },
+      "response_sha256": "66ea0a36e53365fc70f57a7667eef9981afbe546828273061d97b2624a1b2459",
+      "status": 200,
+      "url": "https://robinhood.rpc.pinax.network",
+      "utc": "2026-12-07T18:02:43.774874+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/pinax-chain.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_chainId",
+        "params": []
+      },
+      "response_sha256": "1fb0f19b45a4203bd13cb5be1e8ad3aa569f42905377cd4643fc8bc07ecd3aa3",
+      "status": 200,
+      "url": "https://robinhood.rpc.pinax.network",
+      "utc": "2026-12-07T18:02:43.774874+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/publicnode-block.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockByHash",
+        "params": [
+          "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+          true
+        ]
+      },
+      "response_sha256": "362922526fdcf71bc300f1ab53210bbc834d524a59e55d7c071efb7b52f48eaf",
+      "status": 200,
+      "url": "https://robinhood-rpc.publicnode.com",
+      "utc": "2026-12-07T17:59:03.505749+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/publicnode-call-block.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x7e4c33f",
+          false
+        ]
+      },
+      "response_sha256": "a3398cc966305fcda8056a8e6af134d90d4bf6bfc8e7f5d700e2c109c4b6e2b2",
+      "status": 200,
+      "url": "https://robinhood-rpc.publicnode.com",
+      "utc": "2026-12-07T17:59:03.578168+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/publicnode-call.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "data": "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            "to": "0xD73082220034a009f51408d902bb0De7416644E1"
+          },
+          "0x7e4c33f"
+        ]
+      },
+      "response_sha256": "9a9c4cad7278f824736e3f2579d619b818ecf0c17cab024fb739e1cb63fe82e8",
+      "status": 403,
+      "url": "https://robinhood-rpc.publicnode.com",
+      "utc": "2026-12-07T17:59:03.524624+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/publicnode-chain.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_chainId",
+        "params": []
+      },
+      "response_sha256": "8a636e2ce41392db084397f2a93e28afef9eeb06478c3adb5d9860270c673a2e",
+      "status": 200,
+      "url": "https://robinhood-rpc.publicnode.com",
+      "utc": "2026-12-07T17:59:03.391346+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/publicnode-receipt.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484"
+        ]
+      },
+      "response_sha256": "969b79390c95d68a287b94e2e5d592879e9a1ec8f02d4ceca39682842b43eeac",
+      "status": 200,
+      "url": "https://robinhood-rpc.publicnode.com",
+      "utc": "2026-12-07T17:59:03.503385+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/publicnode-receipts.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockReceipts",
+        "params": [
+          "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62"
+        ]
+      },
+      "response_sha256": "a60e2249db607e6c0fd5de7ed4c2e8e1affa10b88dfadb6e8cfb46d5eb47e46b",
+      "status": 200,
+      "url": "https://robinhood-rpc.publicnode.com",
+      "utc": "2026-12-07T17:59:03.508759+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/publicnode-transaction.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484"
+        ]
+      },
+      "response_sha256": "b46d2ca0023cf92ce91afae6919f88492b271c7616e160e2e7b8b6deed88d662",
+      "status": 200,
+      "url": "https://robinhood-rpc.publicnode.com",
+      "utc": "2026-12-07T17:59:03.391346+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/publisher-pinned-commit.request.json",
+      "request": null,
+      "response_sha256": "99daf5824bf529b7c5f2a6d97b5e63556eae3e96a4a43619a7874c8f67d79e96",
+      "status": 200,
+      "url": "https://api.github.com/repos/alextitonis/flyai-sdk/commits/ce98c4e03fd70c9670ce5eefd3b5b66ea922926e",
+      "utc": "2026-12-07T18:06:21.789527+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/robinhood-block.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockByHash",
+        "params": [
+          "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+          true
+        ]
+      },
+      "response_sha256": "362922526fdcf71bc300f1ab53210bbc834d524a59e55d7c071efb7b52f48eaf",
+      "status": 200,
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "utc": "2026-12-07T17:59:02.867661+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/robinhood-call-block.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x7e4c33f",
+          false
+        ]
+      },
+      "response_sha256": "a3398cc966305fcda8056a8e6af134d90d4bf6bfc8e7f5d700e2c109c4b6e2b2",
+      "status": 200,
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "utc": "2026-12-07T17:59:03.370401+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/robinhood-call.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "data": "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            "to": "0xD73082220034a009f51408d902bb0De7416644E1"
+          },
+          "0x7e4c33f"
+        ]
+      },
+      "response_sha256": "d892f8713d9bc8364f0f47f52f86f108b67fda9265b05645d5587dce4cc39ce6",
+      "status": 200,
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "utc": "2026-12-07T17:59:03.302046+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/robinhood-chain.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_chainId",
+        "params": []
+      },
+      "response_sha256": "75ea0f516604d743a7a785da0919b7b26debc20e260ff9d0a045c6cfa40f876f",
+      "status": 200,
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "utc": "2026-12-07T17:59:02.866090+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/robinhood-receipt.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484"
+        ]
+      },
+      "response_sha256": "a19727aa8db6c72e685b4324aa90f6c32edf14f96dec603cfa5f419a46aba241",
+      "status": 200,
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "utc": "2026-12-07T17:59:02.867138+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/robinhood-receipts.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getBlockReceipts",
+        "params": [
+          "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62"
+        ]
+      },
+      "response_sha256": "382ac96cb82a9fd6e35ca522435b04b25baed68737d6ef1fae64bc7003079bfd",
+      "status": 200,
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "utc": "2026-12-07T17:59:02.958054+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/robinhood-transaction.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484"
+        ]
+      },
+      "response_sha256": "f471ac15801c4e52e60f4c0c77af937d895a8ad69b12827ee564def5bc06b763",
+      "status": 200,
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "utc": "2026-12-07T17:59:02.866611+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/spec-pinned-commit.request.json",
+      "request": null,
+      "response_sha256": "6d983143e49bbd56cd78508616544446c2c01479bf9baf88a69cfdd486d467d6",
+      "status": 200,
+      "url": "https://api.github.com/repos/ethereum/ERCs/commits/40812cd1497dd38cfb8f30c98505e1dcbe382612",
+      "utc": "2026-12-07T18:06:21.332602+00:00"
+    },
+    {
+      "method": "GET",
+      "record": "public/spec-pr-metadata.request.json",
+      "request": null,
+      "response_sha256": "b5070d1a9aa903d8ea83675d727cd0371d6c47896d7ab86e73f9c622de68ba86",
+      "status": 200,
+      "url": "https://api.github.com/repos/ethereum/ERCs/pulls/2319",
+      "utc": "2026-12-07T18:06:22.074570+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/thirdweb-call.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "data": "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            "to": "0xD73082220034a009f51408d902bb0De7416644E1"
+          },
+          "0x7e4c33f"
+        ]
+      },
+      "response_sha256": "d2af108013b86646e7d44fdb6c103fc3fe41e799964f32ee339fa066facbadb8",
+      "status": 200,
+      "url": "https://4663.rpc.thirdweb.com",
+      "utc": "2026-12-07T18:02:43.774874+00:00"
+    },
+    {
+      "method": "POST",
+      "record": "public/thirdweb-chain.request.json",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_chainId",
+        "params": []
+      },
+      "response_sha256": "a7c388f1ca5ac184c6d2e4053d4366f41a23679f5f63cf8d7adb35c05d970e9b",
+      "status": 200,
+      "url": "https://4663.rpc.thirdweb.com",
+      "utc": "2026-12-07T18:02:43.774874+00:00"
+    }
+  ]
+}

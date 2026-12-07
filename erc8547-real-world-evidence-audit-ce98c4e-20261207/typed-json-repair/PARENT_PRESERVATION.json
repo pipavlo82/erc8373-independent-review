@@ -1,0 +1,24 @@
+{
+  "frozen_archive_hashes": [
+    {
+      "file": "ERC8547_REAL_WORLD_EVIDENCE_AUDIT_CE98C4E.zip",
+      "sha256": "36ef950af588c1a2c58f4c117921754d20f0916b0f23fc2578f5dd8816808fca",
+      "size_bytes": 403366
+    },
+    {
+      "file": "ERC8547_REAL_WORLD_EVIDENCE_AUDIT_CE98C4E_FINAL.zip",
+      "sha256": "0bfb40b985a8cbbac7ca8bfa1ad01dd36b289d10d5d03068137827cae8d4f425",
+      "size_bytes": 404161
+    },
+    {
+      "file": "ERC8547_REAL_WORLD_EVIDENCE_AUDIT_CE98C4E_PUBLIC_SHARING.zip",
+      "sha256": "d46b33f9e0990e82e8865ade711a431b9061d6f75751bb0efff3381f73cfbead",
+      "size_bytes": 414717
+    }
+  ],
+  "original_verifier_sha256": "53785277bb08e2e0aa6c5c9c7e6ffbfd8a974934dc8c12f17383eeb0d06b0177",
+  "publisher_blob_pin": "ce98c4e03fd70c9670ce5eefd3b5b66ea922926e",
+  "repaired_verifier_sha256": "7417ead5330835fdf618149a0e4e35ef99c0c9f7ff59e7ed11f9817648590043",
+  "scrubbed_parent_manifest_sha256": "ac7d77d78e3884a73f89844a08468ced98b09edbb65626c8dccf4323ded9d1a5",
+  "scrubbed_parent_payloads_unchanged": 169
+}

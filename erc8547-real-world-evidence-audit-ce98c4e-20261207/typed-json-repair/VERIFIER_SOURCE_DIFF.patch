@@ -1,0 +1,33 @@
+--- a/independent_verify.py
++++ b/typed-json-repair/independent_verify.py
+@@ -52,6 +52,21 @@
+     return loads((root / name).read_bytes())
+ 
+ 
++def json_values_equal(expected, observed):
++    """Compare decoded JSON values without numeric type coercion."""
++    if type(expected) is not type(observed):
++        return False
++    if isinstance(expected, dict):
++        return expected.keys() == observed.keys() and all(
++            json_values_equal(value, observed[key]) for key, value in expected.items()
++        )
++    if isinstance(expected, list):
++        return len(expected) == len(observed) and all(
++            json_values_equal(left, right) for left, right in zip(expected, observed)
++        )
++    return expected == observed
++
++
+ class Ledger:
+     def __init__(self):
+         self.rows = {}
+@@ -59,7 +74,7 @@
+     def same(self, name, expected, observed):
+         if name in self.rows:
+             raise ValueError(f"duplicate assertion {name}")
+-        self.rows[name] = {"expected": expected, "observed": observed, "pass": type(expected) is type(observed) and expected == observed}
++        self.rows[name] = {"expected": expected, "observed": observed, "pass": json_values_equal(expected, observed)}
+ 
+ 
+ def expected_ids():

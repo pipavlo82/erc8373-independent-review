@@ -1,0 +1,123 @@
+{
+  "baseline": {
+    "byte_identical": true,
+    "executed": 164,
+    "stdout_sha256": "5ffeea2f81a6e7b42540c0ef4096727efefe2748156c68aca029fa7dfeda0760"
+  },
+  "historical_mutations": {
+    "crashes": 0,
+    "detected": 25,
+    "normalized_field": "publisher OTS traceback anonymous scratch directory",
+    "row_values_match": true,
+    "survivor": "unordered_signed_record_rows"
+  },
+  "numeric": {
+    "paired_controls": 4,
+    "physical_controls": [
+      {
+        "id": "event_removed_numeric_zero",
+        "mutant_sha256": "cfc50172825bfd78f4c79beccc2e3cae4810b33aa47e3c51ee9d053bb2a2c7ab",
+        "original_assertion": {
+          "expected": [
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x3",
+            "0x6b141afa",
+            "0x2",
+            false
+          ],
+          "observed": [
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x3",
+            "0x6b141afa",
+            "0x2",
+            0
+          ],
+          "pass": true
+        },
+        "original_exit": 0,
+        "repaired_assertion": {
+          "expected": [
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x3",
+            "0x6b141afa",
+            "0x2",
+            false
+          ],
+          "observed": [
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x3",
+            "0x6b141afa",
+            "0x2",
+            0
+          ],
+          "pass": false
+        },
+        "repaired_exit": 1,
+        "source_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+        "witness": "event.position"
+      },
+      {
+        "id": "call_chain_id_float",
+        "mutant_sha256": "fe00d745e424e7e69d80d1320220c1609085e315ee0c8aae8fed37d2a00dd7e8",
+        "original_assertion": {
+          "expected": [
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            4663,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432703
+          ],
+          "observed": [
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            4663.0,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432703
+          ],
+          "pass": true
+        },
+        "original_exit": 0,
+        "repaired_assertion": {
+          "expected": [
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            4663,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432703
+          ],
+          "observed": [
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            4663.0,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432703
+          ],
+          "pass": false
+        },
+        "repaired_exit": 1,
+        "source_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+        "witness": "state.call_binding"
+      }
+    ]
+  },
+  "source": {
+    "original_sha256": "53785277bb08e2e0aa6c5c9c7e6ffbfd8a974934dc8c12f17383eeb0d06b0177",
+    "repaired_sha256": "7417ead5330835fdf618149a0e4e35ef99c0c9f7ff59e7ed11f9817648590043"
+  }
+}

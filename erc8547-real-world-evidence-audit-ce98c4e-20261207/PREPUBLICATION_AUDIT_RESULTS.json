@@ -1,0 +1,659 @@
+{
+  "assertion_counts": {
+    "bitcoin_and_ots": 7,
+    "fly_checks": 144,
+    "inventory_and_outer_tree": 3,
+    "l2_offline": 10
+  },
+  "classification_counts": {
+    "CHAIN_EVIDENCE_BINDING": 5,
+    "CRYPTOGRAPHIC_RECONSTRUCTION": 1,
+    "REPRESENTATION": 2
+  },
+  "dependency_skip": {
+    "exact_blobs_replay_exit": 0,
+    "fail": 0,
+    "last_line": "all ok",
+    "ok": 105,
+    "original_exit": 0,
+    "skip": 1
+  },
+  "exact_executed_ids": [
+    "event.position",
+    "event.root_count",
+    "event.topic_emitter_day",
+    "fly.126.entry_root",
+    "fly.126.leaf",
+    "fly.126.message",
+    "fly.126.proof_path",
+    "fly.126.proof_root",
+    "fly.126.signature",
+    "fly.137.entry_root",
+    "fly.137.leaf",
+    "fly.137.message",
+    "fly.137.proof_path",
+    "fly.137.proof_root",
+    "fly.137.signature",
+    "fly.2.entry_root",
+    "fly.2.leaf",
+    "fly.2.message",
+    "fly.2.proof_path",
+    "fly.2.proof_root",
+    "fly.2.signature",
+    "fly.34.entry_root",
+    "fly.34.leaf",
+    "fly.34.message",
+    "fly.34.proof_path",
+    "fly.34.proof_root",
+    "fly.34.signature",
+    "fly.392.entry_root",
+    "fly.392.leaf",
+    "fly.392.message",
+    "fly.392.proof_path",
+    "fly.392.proof_root",
+    "fly.392.signature",
+    "fly.472.entry_root",
+    "fly.472.leaf",
+    "fly.472.message",
+    "fly.472.proof_path",
+    "fly.472.proof_root",
+    "fly.472.signature",
+    "fly.483.entry_root",
+    "fly.483.leaf",
+    "fly.483.message",
+    "fly.483.proof_path",
+    "fly.483.proof_root",
+    "fly.483.signature",
+    "fly.496.entry_root",
+    "fly.496.leaf",
+    "fly.496.message",
+    "fly.496.proof_path",
+    "fly.496.proof_root",
+    "fly.496.signature",
+    "fly.502.entry_root",
+    "fly.502.leaf",
+    "fly.502.message",
+    "fly.502.proof_path",
+    "fly.502.proof_root",
+    "fly.502.signature",
+    "fly.565.entry_root",
+    "fly.565.leaf",
+    "fly.565.message",
+    "fly.565.proof_path",
+    "fly.565.proof_root",
+    "fly.565.signature",
+    "fly.615.entry_root",
+    "fly.615.leaf",
+    "fly.615.message",
+    "fly.615.proof_path",
+    "fly.615.proof_root",
+    "fly.615.signature",
+    "fly.716.entry_root",
+    "fly.716.leaf",
+    "fly.716.message",
+    "fly.716.proof_path",
+    "fly.716.proof_root",
+    "fly.716.signature",
+    "fly.720.entry_root",
+    "fly.720.leaf",
+    "fly.720.message",
+    "fly.720.proof_path",
+    "fly.720.proof_root",
+    "fly.720.signature",
+    "fly.805.entry_root",
+    "fly.805.leaf",
+    "fly.805.message",
+    "fly.805.proof_path",
+    "fly.805.proof_root",
+    "fly.805.signature",
+    "fly.820.entry_root",
+    "fly.820.leaf",
+    "fly.820.message",
+    "fly.820.proof_path",
+    "fly.820.proof_root",
+    "fly.820.signature",
+    "fly.839.entry_root",
+    "fly.839.leaf",
+    "fly.839.message",
+    "fly.839.proof_path",
+    "fly.839.proof_root",
+    "fly.839.signature",
+    "fly.849.entry_root",
+    "fly.849.leaf",
+    "fly.849.message",
+    "fly.849.proof_path",
+    "fly.849.proof_root",
+    "fly.849.signature",
+    "fly.85.entry_root",
+    "fly.85.leaf",
+    "fly.85.message",
+    "fly.85.proof_path",
+    "fly.85.proof_root",
+    "fly.85.signature",
+    "fly.911.entry_root",
+    "fly.911.leaf",
+    "fly.911.message",
+    "fly.911.proof_path",
+    "fly.911.proof_root",
+    "fly.911.signature",
+    "fly.95.entry_root",
+    "fly.95.leaf",
+    "fly.95.message",
+    "fly.95.proof_path",
+    "fly.95.proof_root",
+    "fly.95.signature",
+    "fly.96.entry_root",
+    "fly.96.leaf",
+    "fly.96.message",
+    "fly.96.proof_path",
+    "fly.96.proof_root",
+    "fly.96.signature",
+    "fly.963.entry_root",
+    "fly.963.leaf",
+    "fly.963.message",
+    "fly.963.proof_path",
+    "fly.963.proof_root",
+    "fly.963.signature",
+    "fly.968.entry_root",
+    "fly.968.leaf",
+    "fly.968.message",
+    "fly.968.proof_path",
+    "fly.968.proof_root",
+    "fly.968.signature",
+    "fly.988.entry_root",
+    "fly.988.leaf",
+    "fly.988.message",
+    "fly.988.proof_path",
+    "fly.988.proof_root",
+    "fly.988.signature",
+    "header.identity",
+    "header.metadata",
+    "header.pow",
+    "ots.attestations",
+    "ots.document",
+    "ots.roots",
+    "receipt.binding",
+    "receipt.payload",
+    "records.ids",
+    "state.call_binding",
+    "state.result",
+    "statement.binding",
+    "transaction.call",
+    "transaction.hash",
+    "transaction.sender",
+    "tree.order",
+    "tree.root"
+  ],
+  "frozen_payloads": 165,
+  "frozen_privacy": {
+    "credential_pattern_members": [],
+    "host_path_members": [
+      "logs/initial-assertion-audit.stderr",
+      "logs/initial-clean-replay.stderr",
+      "logs/mutation-command.json",
+      "logs/offline-commands.json",
+      "logs/public-offline-command.json"
+    ],
+    "public_hosts": [
+      "4663.rpc.thirdweb.com",
+      "api.github.com",
+      "blockstream.info",
+      "mempool.space",
+      "robinhood-rpc.publicnode.com",
+      "robinhood.drpc.org",
+      "robinhood.rpc.pinax.network",
+      "robinhoodchain.blockscout.com",
+      "rpc.mainnet.chain.robinhood.com"
+    ],
+    "public_request_count": 47,
+    "unrelated_material_name_hits": []
+  },
+  "frozen_sha256": "0bfb40b985a8cbbac7ca8bfa1ad01dd36b289d10d5d03068137827cae8d4f425",
+  "id_fault_controls": {
+    "duplicate": {
+      "duplicates": [
+        "fly.2.entry_root"
+      ],
+      "missing": [],
+      "unexpected": []
+    },
+    "removed": {
+      "duplicates": [],
+      "missing": [
+        "fly.2.entry_root"
+      ],
+      "unexpected": []
+    },
+    "unexpected": {
+      "duplicates": [],
+      "missing": [],
+      "unexpected": [
+        "unexpected.assertion"
+      ]
+    }
+  },
+  "negative_mutation_ids": [
+    "advertised_root",
+    "algorithm_label",
+    "call_height",
+    "call_target",
+    "coordinated_event_and_state",
+    "coordinated_key_signature",
+    "cross_record_message",
+    "cross_record_signature",
+    "event_data",
+    "event_day",
+    "event_log_index",
+    "key_bit",
+    "leaf_version",
+    "line_edit",
+    "ots_bitcoin_merkle",
+    "ots_stamped_digest",
+    "ots_trailing_byte",
+    "proof_path_cross_swap",
+    "proof_row_position_swap",
+    "sibling_bit",
+    "sibling_direction",
+    "signature_bit",
+    "stamped_document",
+    "stored_message_edit",
+    "transaction_type2_nonce"
+  ],
+  "post_campaign_type_probes": {
+    "call-chain-id-float": {
+      "expected": [
+        "0xd73082220034a009f51408d902bb0de7416644e1",
+        4663,
+        "rootOf(uint32)",
+        "0x64257a8f",
+        20791,
+        "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+        132432703
+      ],
+      "observed": [
+        "0xd73082220034a009f51408d902bb0de7416644e1",
+        4663.0,
+        "rootOf(uint32)",
+        "0x64257a8f",
+        20791,
+        "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+        132432703
+      ],
+      "pass": true
+    },
+    "event-removed-numeric-zero": {
+      "expected": [
+        "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+        "0x7ca7208",
+        "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+        "0x3",
+        "0x6b141afa",
+        "0x2",
+        false
+      ],
+      "observed": [
+        "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+        "0x7ca7208",
+        "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+        "0x3",
+        "0x6b141afa",
+        "0x2",
+        0
+      ],
+      "pass": true
+    }
+  },
+  "preserved_survivors": [
+    "unordered_signed_record_rows",
+    "reversed_interval_check",
+    "Phase 1 UNEXPLAINED_SURVIVOR"
+  ],
+  "publisher_false_acceptances": {
+    "call_height": {
+      "category": "CHAIN_EVIDENCE_BINDING",
+      "changed_files": [
+        {
+          "edit": ".block",
+          "file": "anchor/rootOf-call.json",
+          "mutant_sha256": "6423049306773d657cd22941d693c4ae86a895b2b146c291c2d04def43e95829",
+          "mutant_size": 321,
+          "original_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "original_size": 354
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:177-181",
+      "observed_failed": [
+        "state.call_binding"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:98-99",
+      "required_failed": [
+        "state.call_binding"
+      ]
+    },
+    "call_target": {
+      "category": "CHAIN_EVIDENCE_BINDING",
+      "changed_files": [
+        {
+          "edit": ".contract",
+          "file": "anchor/rootOf-call.json",
+          "mutant_sha256": "3125dcd3366b9df8f621fb3575b2483b6b88c73c4d4e4f9e6d7d307e1b17108f",
+          "mutant_size": 321,
+          "original_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "original_size": 354
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:177-181",
+      "observed_failed": [
+        "state.call_binding"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:98-99",
+      "required_failed": [
+        "state.call_binding"
+      ]
+    },
+    "event_data": {
+      "category": "CHAIN_EVIDENCE_BINDING",
+      "changed_files": [
+        {
+          "edit": ".logs[0].data root",
+          "file": "anchor/receipt.json",
+          "mutant_sha256": "953555af73aaee09fdc4e81c48b14676e6f791988db124d183307eb8b280b797",
+          "mutant_size": 1672,
+          "original_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "original_size": 1825
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:170-172",
+      "observed_failed": [
+        "event.root_count"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:86-99",
+      "required_failed": [
+        "event.root_count"
+      ]
+    },
+    "event_day": {
+      "category": "CHAIN_EVIDENCE_BINDING",
+      "changed_files": [
+        {
+          "edit": ".logs[0].topics[1] day",
+          "file": "anchor/receipt.json",
+          "mutant_sha256": "7df199cd215f3354561ca7af99bc93c99e632d99b1f5b6e16025308b7a05a437",
+          "mutant_size": 1672,
+          "original_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "original_size": 1825
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:164-171",
+      "observed_failed": [
+        "event.topic_emitter_day",
+        "receipt.payload"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:86-99",
+      "required_failed": [
+        "event.topic_emitter_day"
+      ]
+    },
+    "event_log_index": {
+      "category": "CHAIN_EVIDENCE_BINDING",
+      "changed_files": [
+        {
+          "edit": ".logs[0].logIndex",
+          "file": "anchor/receipt.json",
+          "mutant_sha256": "a5c81330e606cbcb6382c65fd4516b0323a232a196bd9d9424ed7d2e711b5c7d",
+          "mutant_size": 1672,
+          "original_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "original_size": 1825
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:173-176",
+      "observed_failed": [
+        "event.position"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:86-99",
+      "required_failed": [
+        "event.position"
+      ]
+    },
+    "leaf_version": {
+      "category": "REPRESENTATION",
+      "changed_files": [
+        {
+          "edit": ".leaf_format",
+          "file": "day-tree.json",
+          "mutant_sha256": "3099ef3a1f58b315581f49466fcc6c979a01ef470423c1a5eaa65eebf0fc8def",
+          "mutant_size": 12731,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:101-102",
+      "observed_failed": [
+        "tree.order"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:73-84",
+      "required_failed": [
+        "tree.order"
+      ]
+    },
+    "proof_row_position_swap": {
+      "category": "REPRESENTATION",
+      "changed_files": [
+        {
+          "edit": "swap complete leaf/proof rows [0] <-> [1]",
+          "file": "day-tree.json",
+          "mutant_sha256": "0a7195e9ea26019654c77377c038b4f87e19af2ba5aa30a70c02fd50d61561cb",
+          "mutant_size": 12731,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:101-102",
+      "observed_failed": [
+        "tree.order"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:73-84",
+      "required_failed": [
+        "tree.order"
+      ]
+    },
+    "transaction_type2_nonce": {
+      "category": "CRYPTOGRAPHIC_RECONSTRUCTION",
+      "changed_files": [
+        {
+          "edit": ".nonce",
+          "file": "anchor/tx.json",
+          "mutant_sha256": "f717e2f59ad8da1f2cb10a31a6e1eaa66d6b799c4e6f41646a8f4fc43543e968",
+          "mutant_size": 902,
+          "original_sha256": "15014deb24e9c3ce04132d4719fc8d246432998b756084f019403fa0ec2f9685",
+          "original_size": 987
+        }
+      ],
+      "independent_exit": 1,
+      "independent_source": "independent_verify.py:152-159",
+      "observed_failed": [
+        "receipt.binding",
+        "transaction.hash",
+        "transaction.sender"
+      ],
+      "publisher": {
+        "fail": 0,
+        "last_line": "all ok",
+        "ok": 107,
+        "skip": 0
+      },
+      "publisher_exit": 0,
+      "publisher_source": "source/verify.py:91-99",
+      "required_failed": [
+        "transaction.hash",
+        "transaction.sender"
+      ]
+    }
+  },
+  "publisher_ids": [
+    "fly 2: canonical message",
+    "fly 2: trade lines hash to the signed root",
+    "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 34: canonical message",
+    "fly 34: trade lines hash to the signed root",
+    "fly 34: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 85: canonical message",
+    "fly 85: trade lines hash to the signed root",
+    "fly 85: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 95: canonical message",
+    "fly 95: trade lines hash to the signed root",
+    "fly 95: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 96: canonical message",
+    "fly 96: trade lines hash to the signed root",
+    "fly 96: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 126: canonical message",
+    "fly 126: trade lines hash to the signed root",
+    "fly 126: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 137: canonical message",
+    "fly 137: trade lines hash to the signed root",
+    "fly 137: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 392: canonical message",
+    "fly 392: trade lines hash to the signed root",
+    "fly 392: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 472: canonical message",
+    "fly 472: trade lines hash to the signed root",
+    "fly 472: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 483: canonical message",
+    "fly 483: trade lines hash to the signed root",
+    "fly 483: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 496: canonical message",
+    "fly 496: trade lines hash to the signed root",
+    "fly 496: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 502: canonical message",
+    "fly 502: trade lines hash to the signed root",
+    "fly 502: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 565: canonical message",
+    "fly 565: trade lines hash to the signed root",
+    "fly 565: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 615: canonical message",
+    "fly 615: trade lines hash to the signed root",
+    "fly 615: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 716: canonical message",
+    "fly 716: trade lines hash to the signed root",
+    "fly 716: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 720: canonical message",
+    "fly 720: trade lines hash to the signed root",
+    "fly 720: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 805: canonical message",
+    "fly 805: trade lines hash to the signed root",
+    "fly 805: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 820: canonical message",
+    "fly 820: trade lines hash to the signed root",
+    "fly 820: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 839: canonical message",
+    "fly 839: trade lines hash to the signed root",
+    "fly 839: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 849: canonical message",
+    "fly 849: trade lines hash to the signed root",
+    "fly 849: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 911: canonical message",
+    "fly 911: trade lines hash to the signed root",
+    "fly 911: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 963: canonical message",
+    "fly 963: trade lines hash to the signed root",
+    "fly 963: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 968: canonical message",
+    "fly 968: trade lines hash to the signed root",
+    "fly 968: ML-DSA-65 signature (FIPS 204, empty context)",
+    "fly 988: canonical message",
+    "fly 988: trade lines hash to the signed root",
+    "fly 988: ML-DSA-65 signature (FIPS 204, empty context)",
+    "day tree: leaves recomputed from the messages match the published ones",
+    "day tree: root 0xecf21339c70a... recomputed",
+    "day tree: proof for fly 2",
+    "day tree: proof for fly 34",
+    "day tree: proof for fly 85",
+    "day tree: proof for fly 95",
+    "day tree: proof for fly 96",
+    "day tree: proof for fly 126",
+    "day tree: proof for fly 137",
+    "day tree: proof for fly 392",
+    "day tree: proof for fly 472",
+    "day tree: proof for fly 483",
+    "day tree: proof for fly 496",
+    "day tree: proof for fly 502",
+    "day tree: proof for fly 565",
+    "day tree: proof for fly 615",
+    "day tree: proof for fly 716",
+    "day tree: proof for fly 720",
+    "day tree: proof for fly 805",
+    "day tree: proof for fly 820",
+    "day tree: proof for fly 839",
+    "day tree: proof for fly 849",
+    "day tree: proof for fly 911",
+    "day tree: proof for fly 963",
+    "day tree: proof for fly 968",
+    "day tree: proof for fly 988",
+    "anchor: tx calls FlyLogRoots.post",
+    "anchor: post(day, root, count) carries this day, this root and 24 flies",
+    "anchor: the transaction succeeded, in the block given",
+    "anchor: rootOf(20791) at the pinned block returns the root",
+    "bitcoin: the stamped file names this root and the contract",
+    "bitcoin: block 979011's header hashes to its block hash",
+    "bitcoin: the header's merkle root is the one recorded",
+    "bitcoin: the .ots proof is for SHA-256 of the stamped file",
+    "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+  ],
+  "second_crypto_replay_rows": 24
+}

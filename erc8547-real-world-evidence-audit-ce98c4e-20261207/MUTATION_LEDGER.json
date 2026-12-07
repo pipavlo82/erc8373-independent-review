@@ -1,0 +1,2737 @@
+{
+  "historical_survivors_unchanged": [
+    "reversed_interval_check",
+    "Phase 1 UNEXPLAINED_SURVIVOR"
+  ],
+  "mutants": [
+    {
+      "changes": [
+        {
+          "edit": "[0].trades[0] append space",
+          "file": "attestations.json",
+          "mutant_sha256": "bbd892aeda7096d8f37890639b699c6b30ab72bd6a1f14a2000f6978f175e060",
+          "mutant_size": 276335,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "line_edit",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "event.root_count": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a498030000000000000000000000000000000000000000000000000000000000000018",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b62140000000000000000000000000000000000000000000000000000000000000018",
+          "pass": false
+        },
+        "fly.126.proof_path": {
+          "expected": [
+            {
+              "hash": "0xfed8eeb8945283eb3c1a6860a6338bd47fcbb26801b997ab8d08727dcb91c75f",
+              "left": true
+            },
+            {
+              "hash": "0x8c5e36b1d17581fa714cb492f3385cbbbe8365d39ec9ebe7e495773598616aed",
+              "left": false
+            },
+            {
+              "hash": "0x601e1d71ed34c51d5e7ee81025e4e3a7a96085074282e1b2fa7355e69dfaa49a",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xfed8eeb8945283eb3c1a6860a6338bd47fcbb26801b997ab8d08727dcb91c75f",
+              "left": true
+            },
+            {
+              "hash": "0x8c5e36b1d17581fa714cb492f3385cbbbe8365d39ec9ebe7e495773598616aed",
+              "left": false
+            },
+            {
+              "hash": "0x0ac05b85d7ffc7bc72f26c293d53329629d0d5d3b5c5671d7dd72e57c026b97e",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.126.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.137.proof_path": {
+          "expected": [
+            {
+              "hash": "0x409a34b15ade0612d571a28a00d8c212e15c03025c109cb98ac5d0fbc5bb9f17",
+              "left": false
+            },
+            {
+              "hash": "0x5223cb155217d513efb0c913dad7946ee0ab64016de4da7bed9c4ea9ab0ee1dd",
+              "left": true
+            },
+            {
+              "hash": "0x601e1d71ed34c51d5e7ee81025e4e3a7a96085074282e1b2fa7355e69dfaa49a",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x409a34b15ade0612d571a28a00d8c212e15c03025c109cb98ac5d0fbc5bb9f17",
+              "left": false
+            },
+            {
+              "hash": "0x5223cb155217d513efb0c913dad7946ee0ab64016de4da7bed9c4ea9ab0ee1dd",
+              "left": true
+            },
+            {
+              "hash": "0x0ac05b85d7ffc7bc72f26c293d53329629d0d5d3b5c5671d7dd72e57c026b97e",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.137.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.2.entry_root": {
+          "expected": "0x739c1d8a03e8cc43c2f0d28788080b79c890fc7bb33b6904ad56d5bb7c217f51",
+          "observed": "0xb6abe1d891932d94aaad7f33a05258d2f1063b1f1e4a32415ac7e21cebb245cd",
+          "pass": false
+        },
+        "fly.2.leaf": {
+          "expected": "0xa711a475622f22d0177c3262dcc5c917e77bf665389fff22a47e9a0f1350616f",
+          "observed": "0xdfca1cfc98e1c64f558d0b2403facdfa85414cdacce35ceb5456fea243f3dfe8",
+          "pass": false
+        },
+        "fly.2.message": {
+          "expected": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":2,\"day\":\"2026-12-04\",\"trades\":1,\"root\":\"0x739c1d8a03e8cc43c2f0d28788080b79c890fc7bb33b6904ad56d5bb7c217f51\"}"
+          ],
+          "observed": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":2,\"day\":\"2026-12-04\",\"trades\":1,\"root\":\"0xb6abe1d891932d94aaad7f33a05258d2f1063b1f1e4a32415ac7e21cebb245cd\"}"
+          ],
+          "pass": false
+        },
+        "fly.2.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        },
+        "fly.34.proof_path": {
+          "expected": [
+            {
+              "hash": "0xa711a475622f22d0177c3262dcc5c917e77bf665389fff22a47e9a0f1350616f",
+              "left": true
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xdfca1cfc98e1c64f558d0b2403facdfa85414cdacce35ceb5456fea243f3dfe8",
+              "left": true
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.34.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.392.proof_path": {
+          "expected": [
+            {
+              "hash": "0xa742c7772ad6eb2e2c41b78d08f14632038f17458cddf24a46b69d98456d0dec",
+              "left": true
+            },
+            {
+              "hash": "0x5223cb155217d513efb0c913dad7946ee0ab64016de4da7bed9c4ea9ab0ee1dd",
+              "left": true
+            },
+            {
+              "hash": "0x601e1d71ed34c51d5e7ee81025e4e3a7a96085074282e1b2fa7355e69dfaa49a",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xa742c7772ad6eb2e2c41b78d08f14632038f17458cddf24a46b69d98456d0dec",
+              "left": true
+            },
+            {
+              "hash": "0x5223cb155217d513efb0c913dad7946ee0ab64016de4da7bed9c4ea9ab0ee1dd",
+              "left": true
+            },
+            {
+              "hash": "0x0ac05b85d7ffc7bc72f26c293d53329629d0d5d3b5c5671d7dd72e57c026b97e",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.392.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.472.proof_path": {
+          "expected": [
+            {
+              "hash": "0x3dca8b2401dadbffb98f2cbef72951b88efcbd8bc761360be4e62ca552ad26b0",
+              "left": false
+            },
+            {
+              "hash": "0x1bb5fb9df8efcb75ac395c881f1c098b280d6b4a863de1cb1d170d669629013c",
+              "left": false
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x3dca8b2401dadbffb98f2cbef72951b88efcbd8bc761360be4e62ca552ad26b0",
+              "left": false
+            },
+            {
+              "hash": "0x1bb5fb9df8efcb75ac395c881f1c098b280d6b4a863de1cb1d170d669629013c",
+              "left": false
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.472.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.483.proof_path": {
+          "expected": [
+            {
+              "hash": "0x18b047d15378ee551b02d4e91918eea10716b643eb1d6177e16e11400e2bf9d2",
+              "left": true
+            },
+            {
+              "hash": "0x1bb5fb9df8efcb75ac395c881f1c098b280d6b4a863de1cb1d170d669629013c",
+              "left": false
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x18b047d15378ee551b02d4e91918eea10716b643eb1d6177e16e11400e2bf9d2",
+              "left": true
+            },
+            {
+              "hash": "0x1bb5fb9df8efcb75ac395c881f1c098b280d6b4a863de1cb1d170d669629013c",
+              "left": false
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.483.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.496.proof_path": {
+          "expected": [
+            {
+              "hash": "0xbb2297a27730b24c460a5da5871ddf18a05e442ddf3baa0bb34563e07b618a1f",
+              "left": false
+            },
+            {
+              "hash": "0xeb273b7548960e7e65b1683b1e76a58408794c8be92eff332ccb4340aab432a7",
+              "left": true
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xbb2297a27730b24c460a5da5871ddf18a05e442ddf3baa0bb34563e07b618a1f",
+              "left": false
+            },
+            {
+              "hash": "0xeb273b7548960e7e65b1683b1e76a58408794c8be92eff332ccb4340aab432a7",
+              "left": true
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.496.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.502.proof_path": {
+          "expected": [
+            {
+              "hash": "0xf487c11cbd157b3b4c7ced2114cae9c0aaa16ebf0fcc30406f6b4d8e82280d37",
+              "left": true
+            },
+            {
+              "hash": "0xeb273b7548960e7e65b1683b1e76a58408794c8be92eff332ccb4340aab432a7",
+              "left": true
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xf487c11cbd157b3b4c7ced2114cae9c0aaa16ebf0fcc30406f6b4d8e82280d37",
+              "left": true
+            },
+            {
+              "hash": "0xeb273b7548960e7e65b1683b1e76a58408794c8be92eff332ccb4340aab432a7",
+              "left": true
+            },
+            {
+              "hash": "0xf76fee86d06e4b0e095f88cfa226adaf1b87b209de42ecd2854623235ea16166",
+              "left": false
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.502.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.565.proof_path": {
+          "expected": [
+            {
+              "hash": "0xd69d6a310a807cec95c32989ab468c6be4c3acfb47acd8402cfc32bd9b6a9ce8",
+              "left": false
+            },
+            {
+              "hash": "0x2fe3f105b5256c8feecde55f779f15149f5817ef3004737d8b7d58c6a85495d3",
+              "left": false
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xd69d6a310a807cec95c32989ab468c6be4c3acfb47acd8402cfc32bd9b6a9ce8",
+              "left": false
+            },
+            {
+              "hash": "0x2fe3f105b5256c8feecde55f779f15149f5817ef3004737d8b7d58c6a85495d3",
+              "left": false
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.565.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.615.proof_path": {
+          "expected": [
+            {
+              "hash": "0x3a12ba15571e0fe6ab329099eaed1a4e748a382094846f2b412ee6f09efc37c0",
+              "left": true
+            },
+            {
+              "hash": "0x2fe3f105b5256c8feecde55f779f15149f5817ef3004737d8b7d58c6a85495d3",
+              "left": false
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x3a12ba15571e0fe6ab329099eaed1a4e748a382094846f2b412ee6f09efc37c0",
+              "left": true
+            },
+            {
+              "hash": "0x2fe3f105b5256c8feecde55f779f15149f5817ef3004737d8b7d58c6a85495d3",
+              "left": false
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.615.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.716.proof_path": {
+          "expected": [
+            {
+              "hash": "0x0a10abbba1aa55b71481110432db47a5e9f9c4a30c2b97078ca4af601a349756",
+              "left": false
+            },
+            {
+              "hash": "0xc14283c72b9342d2237b05bbd5b7ae923d42b2c75f2c8be1dfd0ad45e5725a9d",
+              "left": true
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x0a10abbba1aa55b71481110432db47a5e9f9c4a30c2b97078ca4af601a349756",
+              "left": false
+            },
+            {
+              "hash": "0xc14283c72b9342d2237b05bbd5b7ae923d42b2c75f2c8be1dfd0ad45e5725a9d",
+              "left": true
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.716.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.720.proof_path": {
+          "expected": [
+            {
+              "hash": "0x38e70438052104a4a00ed0f5cdb556c65359f4d109f8a6b09a6b25f2274e6298",
+              "left": true
+            },
+            {
+              "hash": "0xc14283c72b9342d2237b05bbd5b7ae923d42b2c75f2c8be1dfd0ad45e5725a9d",
+              "left": true
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x0f025058a01f64e7dd68feaae6733465f5897af8cd040936fdc5ae9a49f366f4",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x38e70438052104a4a00ed0f5cdb556c65359f4d109f8a6b09a6b25f2274e6298",
+              "left": true
+            },
+            {
+              "hash": "0xc14283c72b9342d2237b05bbd5b7ae923d42b2c75f2c8be1dfd0ad45e5725a9d",
+              "left": true
+            },
+            {
+              "hash": "0x0646c08f80e09d628165a2378525a6371a7545370c07cda519f97ef017cd20e5",
+              "left": true
+            },
+            {
+              "hash": "0x7a6390c35a03f022b0489c0b18e466eb0c0238a8e7c78ee65a590daaa8fa67a7",
+              "left": true
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.720.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.805.proof_path": {
+          "expected": [
+            {
+              "hash": "0xf76d2d28334d66cd498eae30ab8b5aa119c4c8a6c2e8caeffddf4d91026616cf",
+              "left": false
+            },
+            {
+              "hash": "0xa6495e9557d5ce8c57df6d3a1d0fef621fdaa1b2f8d129df2838f93550246850",
+              "left": false
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xf76d2d28334d66cd498eae30ab8b5aa119c4c8a6c2e8caeffddf4d91026616cf",
+              "left": false
+            },
+            {
+              "hash": "0xa6495e9557d5ce8c57df6d3a1d0fef621fdaa1b2f8d129df2838f93550246850",
+              "left": false
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.805.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.820.proof_path": {
+          "expected": [
+            {
+              "hash": "0x78c75d58d8526c8577de9c344c38e082aad2bf6feb2e5367fcb91e59e975f822",
+              "left": true
+            },
+            {
+              "hash": "0xa6495e9557d5ce8c57df6d3a1d0fef621fdaa1b2f8d129df2838f93550246850",
+              "left": false
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x78c75d58d8526c8577de9c344c38e082aad2bf6feb2e5367fcb91e59e975f822",
+              "left": true
+            },
+            {
+              "hash": "0xa6495e9557d5ce8c57df6d3a1d0fef621fdaa1b2f8d129df2838f93550246850",
+              "left": false
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.820.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.839.proof_path": {
+          "expected": [
+            {
+              "hash": "0x71b400e2f17bf3bf4d97316725356d95db8719fa256a37375c2c73ede0bf6532",
+              "left": false
+            },
+            {
+              "hash": "0xbe020f023293cc3e8552c6dc21312057e325ce0b0e9c44309d51a9f189aed12c",
+              "left": true
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x71b400e2f17bf3bf4d97316725356d95db8719fa256a37375c2c73ede0bf6532",
+              "left": false
+            },
+            {
+              "hash": "0xbe020f023293cc3e8552c6dc21312057e325ce0b0e9c44309d51a9f189aed12c",
+              "left": true
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.839.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.849.proof_path": {
+          "expected": [
+            {
+              "hash": "0x2dff181f9df546d03d11dcebb6d14da0a6e9cac04c3f46abe13beb9b63d6981b",
+              "left": true
+            },
+            {
+              "hash": "0xbe020f023293cc3e8552c6dc21312057e325ce0b0e9c44309d51a9f189aed12c",
+              "left": true
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x2dff181f9df546d03d11dcebb6d14da0a6e9cac04c3f46abe13beb9b63d6981b",
+              "left": true
+            },
+            {
+              "hash": "0xbe020f023293cc3e8552c6dc21312057e325ce0b0e9c44309d51a9f189aed12c",
+              "left": true
+            },
+            {
+              "hash": "0xaaa4d942029989c8c3ab9054259a83cb9d1adcaa14f1fdad55b8602fe158707c",
+              "left": false
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.849.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.85.proof_path": {
+          "expected": [
+            {
+              "hash": "0x542aa2521c1663098f8df655bb929daff582f6d80b84f68129fc8612611d19e3",
+              "left": false
+            },
+            {
+              "hash": "0x1c6d6469f7dfb7ffe04db0cc0fa3fdb98699340e8999083de54cd98de5eb20db",
+              "left": true
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x542aa2521c1663098f8df655bb929daff582f6d80b84f68129fc8612611d19e3",
+              "left": false
+            },
+            {
+              "hash": "0xcf56715d7fa33fc5a8dd8883f71c3fe862182617326080a350c5016e4a730e5d",
+              "left": true
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.85.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.911.proof_path": {
+          "expected": [
+            {
+              "hash": "0x84eca57b9145af7c46fda3f80880a2adff023afb80171fbce893107f0cb4fc5d",
+              "left": false
+            },
+            {
+              "hash": "0x0a73acfbe59240a13cb8bdbb9f43079d26a43185abe65dca0ef776be4f15a6a8",
+              "left": false
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x84eca57b9145af7c46fda3f80880a2adff023afb80171fbce893107f0cb4fc5d",
+              "left": false
+            },
+            {
+              "hash": "0x0a73acfbe59240a13cb8bdbb9f43079d26a43185abe65dca0ef776be4f15a6a8",
+              "left": false
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.911.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.95.proof_path": {
+          "expected": [
+            {
+              "hash": "0x79bbe4a60be3e2dbb4ef94aa2d2d036459f369782b54f994224c7ee3f298034b",
+              "left": true
+            },
+            {
+              "hash": "0x1c6d6469f7dfb7ffe04db0cc0fa3fdb98699340e8999083de54cd98de5eb20db",
+              "left": true
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x79bbe4a60be3e2dbb4ef94aa2d2d036459f369782b54f994224c7ee3f298034b",
+              "left": true
+            },
+            {
+              "hash": "0xcf56715d7fa33fc5a8dd8883f71c3fe862182617326080a350c5016e4a730e5d",
+              "left": true
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.95.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.96.proof_path": {
+          "expected": [
+            {
+              "hash": "0xc29705df87dbcda74c7505cd4a92fa8c0278ceb6e976db887cc9667c7c74f3b6",
+              "left": false
+            },
+            {
+              "hash": "0x8c5e36b1d17581fa714cb492f3385cbbbe8365d39ec9ebe7e495773598616aed",
+              "left": false
+            },
+            {
+              "hash": "0x601e1d71ed34c51d5e7ee81025e4e3a7a96085074282e1b2fa7355e69dfaa49a",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xc29705df87dbcda74c7505cd4a92fa8c0278ceb6e976db887cc9667c7c74f3b6",
+              "left": false
+            },
+            {
+              "hash": "0x8c5e36b1d17581fa714cb492f3385cbbbe8365d39ec9ebe7e495773598616aed",
+              "left": false
+            },
+            {
+              "hash": "0x0ac05b85d7ffc7bc72f26c293d53329629d0d5d3b5c5671d7dd72e57c026b97e",
+              "left": true
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.96.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.963.proof_path": {
+          "expected": [
+            {
+              "hash": "0x765544126a6d746fc126c487a9bba649eae795854d41008cdbfef7f5bc03e50e",
+              "left": true
+            },
+            {
+              "hash": "0x0a73acfbe59240a13cb8bdbb9f43079d26a43185abe65dca0ef776be4f15a6a8",
+              "left": false
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x765544126a6d746fc126c487a9bba649eae795854d41008cdbfef7f5bc03e50e",
+              "left": true
+            },
+            {
+              "hash": "0x0a73acfbe59240a13cb8bdbb9f43079d26a43185abe65dca0ef776be4f15a6a8",
+              "left": false
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.963.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.968.proof_path": {
+          "expected": [
+            {
+              "hash": "0xaf191ffdd42e813495bfa36754813e56e16142945b467d66a8922709c4099bab",
+              "left": false
+            },
+            {
+              "hash": "0xe5509744bfda9ea4d52b87a9c11ac51eb90cd47a75fc291e233b34ad7fdfb4dd",
+              "left": true
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xaf191ffdd42e813495bfa36754813e56e16142945b467d66a8922709c4099bab",
+              "left": false
+            },
+            {
+              "hash": "0xe5509744bfda9ea4d52b87a9c11ac51eb90cd47a75fc291e233b34ad7fdfb4dd",
+              "left": true
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.968.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "fly.988.proof_path": {
+          "expected": [
+            {
+              "hash": "0x14f0f14a7af11189e3d07f8c6634ec32b482a8afae6cd5988b494c939c294624",
+              "left": true
+            },
+            {
+              "hash": "0xe5509744bfda9ea4d52b87a9c11ac51eb90cd47a75fc291e233b34ad7fdfb4dd",
+              "left": true
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x1f989833172cc085330c2347676ba71b294b837f06a32af3b1b7365a49771c18",
+              "left": true
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0x14f0f14a7af11189e3d07f8c6634ec32b482a8afae6cd5988b494c939c294624",
+              "left": true
+            },
+            {
+              "hash": "0xe5509744bfda9ea4d52b87a9c11ac51eb90cd47a75fc291e233b34ad7fdfb4dd",
+              "left": true
+            },
+            {
+              "hash": "0x230c9d05a6f304da78a3c9e9fc63e4c2c69b6f73e189ab81a1cad4dbe158ddcd",
+              "left": true
+            },
+            {
+              "hash": "0x6e258f50403a3d0846f519961f4384d511930ee72b1864e2a29f9cb14398d573",
+              "left": true
+            }
+          ],
+          "pass": false
+        },
+        "fly.988.proof_root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "state.result": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        },
+        "statement.binding": {
+          "expected": [
+            "fly.ai Trader Fly signed trade logs (ML-DSA-65), FlyLogRoots",
+            "day 2026-12-04 (unix day 20791)",
+            "root 0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+            "leaves 24",
+            "anchor chain 4663 contract 0xd73082220034a009f51408d902bb0de7416644e1 rootOf(20791)"
+          ],
+          "observed": [
+            "fly.ai Trader Fly signed trade logs (ML-DSA-65), FlyLogRoots",
+            "day 2026-12-04 (unix day 20791)",
+            "root 0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+            "leaves 24",
+            "anchor chain 4663 contract 0xd73082220034a009f51408d902bb0de7416644e1 rootOf(20791)"
+          ],
+          "pass": false
+        },
+        "transaction.call": {
+          "expected": [
+            "0x1237",
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            "0x0",
+            "0x2",
+            "0xebd86a41000000000000000000000000000000000000000000000000000000000000513767ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a498030000000000000000000000000000000000000000000000000000000000000018"
+          ],
+          "observed": [
+            "0x1237",
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            "0x0",
+            "0x2",
+            "0xebd86a410000000000000000000000000000000000000000000000000000000000005137ecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b62140000000000000000000000000000000000000000000000000000000000000018"
+          ],
+          "pass": false
+        },
+        "tree.root": {
+          "expected": "0x67ad70749ce0bec27960539e483101ff4221317dbddf3e58fef5956c72a49803",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "event.root_count",
+          "fly.126.proof_path",
+          "fly.126.proof_root",
+          "fly.137.proof_path",
+          "fly.137.proof_root",
+          "fly.2.entry_root",
+          "fly.2.leaf",
+          "fly.2.message",
+          "fly.2.signature",
+          "fly.34.proof_path",
+          "fly.34.proof_root",
+          "fly.392.proof_path",
+          "fly.392.proof_root",
+          "fly.472.proof_path",
+          "fly.472.proof_root",
+          "fly.483.proof_path",
+          "fly.483.proof_root",
+          "fly.496.proof_path",
+          "fly.496.proof_root",
+          "fly.502.proof_path",
+          "fly.502.proof_root",
+          "fly.565.proof_path",
+          "fly.565.proof_root",
+          "fly.615.proof_path",
+          "fly.615.proof_root",
+          "fly.716.proof_path",
+          "fly.716.proof_root",
+          "fly.720.proof_path",
+          "fly.720.proof_root",
+          "fly.805.proof_path",
+          "fly.805.proof_root",
+          "fly.820.proof_path",
+          "fly.820.proof_root",
+          "fly.839.proof_path",
+          "fly.839.proof_root",
+          "fly.849.proof_path",
+          "fly.849.proof_root",
+          "fly.85.proof_path",
+          "fly.85.proof_root",
+          "fly.911.proof_path",
+          "fly.911.proof_root",
+          "fly.95.proof_path",
+          "fly.95.proof_root",
+          "fly.96.proof_path",
+          "fly.96.proof_root",
+          "fly.963.proof_path",
+          "fly.963.proof_root",
+          "fly.968.proof_path",
+          "fly.968.proof_root",
+          "fly.988.proof_path",
+          "fly.988.proof_root",
+          "state.result",
+          "statement.binding",
+          "transaction.call",
+          "tree.root"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.entry_root",
+        "fly.2.signature"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "[0].message append space",
+          "file": "attestations.json",
+          "mutant_sha256": "cba82dcd3339fc8c95cc5b41e2811eaddb8d83d58cdf6f87d46e9528031c121f",
+          "mutant_size": 276335,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "stored_message_edit",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.message": {
+          "expected": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":2,\"day\":\"2026-12-04\",\"trades\":1,\"root\":\"0xb6abe1d891932d94aaad7f33a05258d2f1063b1f1e4a32415ac7e21cebb245cd\"}"
+          ],
+          "observed": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":2,\"day\":\"2026-12-04\",\"trades\":1,\"root\":\"0xb6abe1d891932d94aaad7f33a05258d2f1063b1f1e4a32415ac7e21cebb245cd\"} "
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.message"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.message"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "[0].signature last hex digit",
+          "file": "attestations.json",
+          "mutant_sha256": "446c035100c7296b7a30e35eab30645351fcca42ba40a9a078f88662ddc39a41",
+          "mutant_size": 276334,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "signature_bit",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.signature"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.signature"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "[0].public_key last hex digit",
+          "file": "attestations.json",
+          "mutant_sha256": "7dbf714ec6c6a5140a9e3b3e09c21b4d9a9fc702f667b2d053f8629216093deb",
+          "mutant_size": 276334,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "key_bit",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.signature"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.signature"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "[0].alg",
+          "file": "attestations.json",
+          "mutant_sha256": "6f01d238b89518674dd16b69816c27f7dcc61846cfb95af64c438a294e53ff3c",
+          "mutant_size": 276334,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "algorithm_label",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.signature"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.signature"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "swap signatures [0] <-> [1]",
+          "file": "attestations.json",
+          "mutant_sha256": "ea8d75402204e30a4b1dc420f1a4f4021f96aa3f727fc27db2c06889d60120d6",
+          "mutant_size": 276334,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "cross_record_signature",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        },
+        "fly.34.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.signature",
+          "fly.34.signature"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.signature",
+        "fly.34.signature"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "swap key and signature pairs [0] <-> [1]",
+          "file": "attestations.json",
+          "mutant_sha256": "ce16ab6ef5f8e89d84cb9199631eb41f1c86cb089a1db95aae3c3c7dc989be83",
+          "mutant_size": 276334,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "coordinated_key_signature",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        },
+        "fly.34.signature": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.signature",
+          "fly.34.signature"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.signature",
+        "fly.34.signature"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "swap messages [0] <-> [1]",
+          "file": "attestations.json",
+          "mutant_sha256": "46377bd616f7b01c540415dc4e2ddab97c4dc9c3b89e49b7b7374f3779abf9c3",
+          "mutant_size": 276334,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "cross_record_message",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.message": {
+          "expected": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":2,\"day\":\"2026-12-04\",\"trades\":1,\"root\":\"0xb6abe1d891932d94aaad7f33a05258d2f1063b1f1e4a32415ac7e21cebb245cd\"}"
+          ],
+          "observed": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":34,\"day\":\"2026-12-04\",\"trades\":19,\"root\":\"0x1f275092cec302bc56045b254cb84f002322de9191352f5e10a23b90bc177672\"}"
+          ],
+          "pass": false
+        },
+        "fly.34.message": {
+          "expected": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":34,\"day\":\"2026-12-04\",\"trades\":19,\"root\":\"0x1f275092cec302bc56045b254cb84f002322de9191352f5e10a23b90bc177672\"}"
+          ],
+          "observed": [
+            "2026-12-04",
+            "{\"v\":1,\"kind\":\"fly.ai trade log\",\"fly\":2,\"day\":\"2026-12-04\",\"trades\":1,\"root\":\"0xb6abe1d891932d94aaad7f33a05258d2f1063b1f1e4a32415ac7e21cebb245cd\"}"
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.message",
+          "fly.34.message"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.message",
+        "fly.34.message"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".leaves[0].proof[0].hash last hex digit",
+          "file": "day-tree.json",
+          "mutant_sha256": "7d0fc096f1d3d62776762485a065ee09fa3330b3897fe0fa404fb5984b4f69e5",
+          "mutant_size": 12731,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "sibling_bit",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.proof_path": {
+          "expected": [
+            {
+              "hash": "0xe53dac7573a8adbba199029841cc0e8f52f4e728eda2514af5e7e66a51f2ae68",
+              "left": false
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xe53dac7573a8adbba199029841cc0e8f52f4e728eda2514af5e7e66a51f2ae60",
+              "left": false
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.2.proof_root": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "observed": "0x47e07aa3a2cc2c791db517fe3d1c3174265459143765ad2879a0730201ab3abf",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.proof_path",
+          "fly.2.proof_root"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.proof_path",
+        "fly.2.proof_root"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".leaves[0].proof[0].left",
+          "file": "day-tree.json",
+          "mutant_sha256": "30df5a7f10c20ee957f3cd938ee53870ced3036089ea5109a21b0a942fceabcd",
+          "mutant_size": 12730,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "sibling_direction",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.proof_path": {
+          "expected": [
+            {
+              "hash": "0xe53dac7573a8adbba199029841cc0e8f52f4e728eda2514af5e7e66a51f2ae68",
+              "left": false
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xe53dac7573a8adbba199029841cc0e8f52f4e728eda2514af5e7e66a51f2ae68",
+              "left": true
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.2.proof_root": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "observed": "0x169b7a6833b45cc64527e1a8a6a1ba72c129a1d8a873130efac1cfbca8bea197",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.proof_path",
+          "fly.2.proof_root"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.proof_path",
+        "fly.2.proof_root"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "swap complete leaf/proof rows [0] <-> [1]",
+          "file": "day-tree.json",
+          "mutant_sha256": "0a7195e9ea26019654c77377c038b4f87e19af2ba5aa30a70c02fd50d61561cb",
+          "mutant_size": 12731,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "proof_row_position_swap",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "tree.order": {
+          "expected": [
+            "pq-leaf-v1",
+            2,
+            34,
+            85,
+            95,
+            96,
+            126,
+            137,
+            392,
+            472,
+            483,
+            496,
+            502,
+            565,
+            615,
+            716,
+            720,
+            805,
+            820,
+            839,
+            849,
+            911,
+            963,
+            968,
+            988
+          ],
+          "observed": [
+            "pq-leaf-v1",
+            34,
+            2,
+            85,
+            95,
+            96,
+            126,
+            137,
+            392,
+            472,
+            483,
+            496,
+            502,
+            565,
+            615,
+            716,
+            720,
+            805,
+            820,
+            839,
+            849,
+            911,
+            963,
+            968,
+            988
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "tree.order"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "tree.order"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "swap proofs of flies 2 and 34",
+          "file": "day-tree.json",
+          "mutant_sha256": "2c3ca69e6394ec12e50e1b03dd604a47bba981a1a18d636e01867d8c3089f6ed",
+          "mutant_size": 12731,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "proof_path_cross_swap",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "fly.2.proof_path": {
+          "expected": [
+            {
+              "hash": "0xe53dac7573a8adbba199029841cc0e8f52f4e728eda2514af5e7e66a51f2ae68",
+              "left": false
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xdfca1cfc98e1c64f558d0b2403facdfa85414cdacce35ceb5456fea243f3dfe8",
+              "left": true
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.2.proof_root": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "observed": "0x392d356482b7952a518b195397198db9cd724547599acba7a8d839e4dd9fd88e",
+          "pass": false
+        },
+        "fly.34.proof_path": {
+          "expected": [
+            {
+              "hash": "0xdfca1cfc98e1c64f558d0b2403facdfa85414cdacce35ceb5456fea243f3dfe8",
+              "left": true
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "observed": [
+            {
+              "hash": "0xe53dac7573a8adbba199029841cc0e8f52f4e728eda2514af5e7e66a51f2ae68",
+              "left": false
+            },
+            {
+              "hash": "0xe89751cb97fcf89ad9c35bd579399824394264d282b402d8ce910a08de67d328",
+              "left": false
+            },
+            {
+              "hash": "0xbb66ef376583afbe9ba52735f50eeb6a90fc6cddd4b6a311d02fb7dd16e6bb61",
+              "left": false
+            },
+            {
+              "hash": "0xb597891d16291acc9ca4a488adbb2a38d039303d7300cb7d22800eda54234a89",
+              "left": false
+            },
+            {
+              "hash": "0x7047980b02920ed2a1a7acca0bc558f2d891d3d79aa4d699343dd6a457e9965a",
+              "left": false
+            }
+          ],
+          "pass": false
+        },
+        "fly.34.proof_root": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "observed": "0x7ad296fc99be1af261c446698c22eca8fed8fdffeb7339657d56501508bc57c6",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "fly.2.proof_path",
+          "fly.2.proof_root",
+          "fly.34.proof_path",
+          "fly.34.proof_root"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "fly.2.proof_root",
+        "fly.34.proof_root"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".root last hex digit",
+          "file": "day-tree.json",
+          "mutant_sha256": "5847911cdaf3b566083a3c08f197fec659a150afd0c272e3093798fac903cd1c",
+          "mutant_size": 12731,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "advertised_root",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "tree.root": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "observed": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6210",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "tree.root"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "tree.root"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".leaf_format",
+          "file": "day-tree.json",
+          "mutant_sha256": "3099ef3a1f58b315581f49466fcc6c979a01ef470423c1a5eaa65eebf0fc8def",
+          "mutant_size": 12731,
+          "original_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "original_size": 16639
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "leaf_version",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "tree.order": {
+          "expected": [
+            "pq-leaf-v1",
+            2,
+            34,
+            85,
+            95,
+            96,
+            126,
+            137,
+            392,
+            472,
+            483,
+            496,
+            502,
+            565,
+            615,
+            716,
+            720,
+            805,
+            820,
+            839,
+            849,
+            911,
+            963,
+            968,
+            988
+          ],
+          "observed": [
+            "pq-leaf-v2",
+            2,
+            34,
+            85,
+            95,
+            96,
+            126,
+            137,
+            392,
+            472,
+            483,
+            496,
+            502,
+            565,
+            615,
+            716,
+            720,
+            805,
+            820,
+            839,
+            849,
+            911,
+            963,
+            968,
+            988
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "tree.order"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "tree.order"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".logs[0].topics[1] day",
+          "file": "anchor/receipt.json",
+          "mutant_sha256": "7df199cd215f3354561ca7af99bc93c99e632d99b1f5b6e16025308b7a05a437",
+          "mutant_size": 1672,
+          "original_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "original_size": 1825
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "event_day",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "event.topic_emitter_day": {
+          "expected": [
+            1,
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            [
+              "0x82e8e67be9e3deee44ce4d86f652a88bba40b9c2726e3ff2ad58ac96de00beb5",
+              "0x0000000000000000000000000000000000000000000000000000000000005137"
+            ]
+          ],
+          "observed": [
+            1,
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            [
+              "0x82e8e67be9e3deee44ce4d86f652a88bba40b9c2726e3ff2ad58ac96de00beb5",
+              "0x0000000000000000000000000000000000000000000000000000000000005130"
+            ]
+          ],
+          "pass": false
+        },
+        "receipt.payload": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "event.topic_emitter_day",
+          "receipt.payload"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "event.topic_emitter_day"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".logs[0].logIndex",
+          "file": "anchor/receipt.json",
+          "mutant_sha256": "a5c81330e606cbcb6382c65fd4516b0323a232a196bd9d9424ed7d2e711b5c7d",
+          "mutant_size": 1672,
+          "original_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "original_size": 1825
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "event_log_index",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "event.position": {
+          "expected": [
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x3",
+            "0x6b141afa",
+            "0x2",
+            false
+          ],
+          "observed": [
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x3",
+            "0x6b141afa",
+            "0x3",
+            false
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "event.position"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "event.position"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".logs[0].data root",
+          "file": "anchor/receipt.json",
+          "mutant_sha256": "953555af73aaee09fdc4e81c48b14676e6f791988db124d183307eb8b280b797",
+          "mutant_size": 1672,
+          "original_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "original_size": 1825
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "event_data",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "event.root_count": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b62140000000000000000000000000000000000000000000000000000000000000018",
+          "observed": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "event.root_count"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "event.root_count"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".nonce",
+          "file": "anchor/tx.json",
+          "mutant_sha256": "f717e2f59ad8da1f2cb10a31a6e1eaa66d6b799c4e6f41646a8f4fc43543e968",
+          "mutant_size": 902,
+          "original_sha256": "15014deb24e9c3ce04132d4719fc8d246432998b756084f019403fa0ec2f9685",
+          "original_size": 987
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "transaction_type2_nonce",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "receipt.binding": {
+          "expected": [
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0x3",
+            "0x1",
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            "0x5fab9e8508ffe9a7efbad4c5d2b9423a24ec9f3e",
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0x6b141afa",
+            "0x2",
+            null,
+            "0x7ca7208"
+          ],
+          "observed": [
+            "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0x3",
+            "0x1",
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            "0x86c7faa0d873bab52f793e75fe34304b7a4c0f89",
+            "0x7e37b98d399797b380c138b29370fde4492ea78137b0253114fa3b1bd848ff62",
+            "0x7ca7208",
+            "0x6b141afa",
+            "0x2",
+            null,
+            "0x7ca7208"
+          ],
+          "pass": false
+        },
+        "transaction.hash": {
+          "expected": "0xd7b6d84bc56f4d7c2c68c2fe4613f665510a740c1f08256ee17e7f1c0973702b",
+          "observed": "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484",
+          "pass": false
+        },
+        "transaction.sender": {
+          "expected": "0x5fab9e8508ffe9a7efbad4c5d2b9423a24ec9f3e",
+          "observed": "0x86c7faa0d873bab52f793e75fe34304b7a4c0f89",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "receipt.binding",
+          "transaction.hash",
+          "transaction.sender"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "transaction.hash",
+        "transaction.sender"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".block",
+          "file": "anchor/rootOf-call.json",
+          "mutant_sha256": "6423049306773d657cd22941d693c4ae86a895b2b146c291c2d04def43e95829",
+          "mutant_size": 321,
+          "original_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "original_size": 354
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "call_height",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "state.call_binding": {
+          "expected": [
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            4663,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432703
+          ],
+          "observed": [
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            4663,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432704
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "state.call_binding"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "state.call_binding"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".contract",
+          "file": "anchor/rootOf-call.json",
+          "mutant_sha256": "3125dcd3366b9df8f621fb3575b2483b6b88c73c4d4e4f9e6d7d307e1b17108f",
+          "mutant_size": 321,
+          "original_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "original_size": 354
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "call_target",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "state.call_binding": {
+          "expected": [
+            "0xd73082220034a009f51408d902bb0de7416644e1",
+            4663,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432703
+          ],
+          "observed": [
+            "0xd73082220034a009f51408d902bb0de7416644e0",
+            4663,
+            "rootOf(uint32)",
+            "0x64257a8f",
+            20791,
+            "0x64257a8f0000000000000000000000000000000000000000000000000000000000005137",
+            132432703
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "state.call_binding"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": [
+        "state.call_binding"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "append one LF to original",
+          "file": "bitcoin/2026-12-04.txt",
+          "mutant_sha256": "319fe2eca6ef96ed8fd0a403c6efd72c91ab8e06ddcb83b0bc78701994f8b573",
+          "mutant_size": 260,
+          "original_sha256": "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e",
+          "original_size": 259
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "stamped_document",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "ots.document": {
+          "expected": [
+            true,
+            "319fe2eca6ef96ed8fd0a403c6efd72c91ab8e06ddcb83b0bc78701994f8b573"
+          ],
+          "observed": [
+            true,
+            "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e"
+          ],
+          "pass": false
+        },
+        "statement.binding": {
+          "expected": [
+            "fly.ai Trader Fly signed trade logs (ML-DSA-65), FlyLogRoots",
+            "day 2026-12-04 (unix day 20791)",
+            "root 0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+            "leaves 24",
+            "anchor chain 4663 contract 0xd73082220034a009f51408d902bb0de7416644e1 rootOf(20791)"
+          ],
+          "observed": [
+            "fly.ai Trader Fly signed trade logs (ML-DSA-65), FlyLogRoots",
+            "day 2026-12-04 (unix day 20791)",
+            "root 0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+            "leaves 24",
+            "anchor chain 4663 contract 0xd73082220034a009f51408d902bb0de7416644e1 rootOf(20791)",
+            ""
+          ],
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "ots.document",
+          "statement.binding"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "ots.document"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "append 00 to detached timestamp",
+          "file": "bitcoin/2026-12-04.txt.ots",
+          "mutant_sha256": "ee5a7236b99d1529562641a1df572a55807a51fbbecbdaa4c9a46fb306784fad",
+          "mutant_size": 2649,
+          "original_sha256": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+          "original_size": 2648
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "ots_trailing_byte",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "ots.attestations": {
+          "expected": [
+            2,
+            4
+          ],
+          "observed": [],
+          "pass": false
+        },
+        "ots.document": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        },
+        "ots.roots": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "ots.attestations",
+          "ots.document",
+          "ots.roots"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "ots.document"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "flip bit at detached document digest offset 33",
+          "file": "bitcoin/2026-12-04.txt.ots",
+          "mutant_sha256": "bbd1d3da71c33656383294945dcd3d1f2a5038dfc92a9894d90a4ffa24267c84",
+          "mutant_size": 2648,
+          "original_sha256": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+          "original_size": 2648
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "ots_stamped_digest",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "ots.document": {
+          "expected": [
+            true,
+            "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e"
+          ],
+          "observed": [
+            true,
+            "e51ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e"
+          ],
+          "pass": false
+        },
+        "ots.roots": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "ots.document",
+          "ots.roots"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "ots.document"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "flip first nibble of merkle root field",
+          "file": "bitcoin/block-979011.header.hex",
+          "mutant_sha256": "cbf0394cbd1aa44065225ee29005d3dee617f108229dd9c1a907756926910185",
+          "mutant_size": 160,
+          "original_sha256": "f887369aa4331a410041b16218f0272daaddfc37c27dea25a02548762ac225b9",
+          "original_size": 160
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "ots_bitcoin_merkle",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "header.identity": {
+          "expected": [
+            80,
+            979011,
+            "000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403",
+            "000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403"
+          ],
+          "observed": [
+            80,
+            979011,
+            "000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403",
+            "b0863d02de42e222a253d71b9f36821ddc00f4346e543bbda9a86193ef53439c"
+          ],
+          "pass": false
+        },
+        "header.metadata": {
+          "expected": [
+            "00000000000000000001b524914cc4a7a3ec033bb06db1bc31bca035cb33416c",
+            "7d3619f7603c32d6a05af53edcb47a9a3941e142b9681fdfca19c07f25c5d5fa",
+            1796560982
+          ],
+          "observed": [
+            "00000000000000000001b524914cc4a7a3ec033bb06db1bc31bca035cb33416c",
+            "7d3619f7603c32d6a05af53edcb47a9a3941e142b9681fdfca19c07f25c5d50a",
+            1796560982
+          ],
+          "pass": false
+        },
+        "header.pow": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        },
+        "ots.roots": {
+          "expected": true,
+          "observed": false,
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "header.identity",
+          "header.metadata",
+          "header.pow",
+          "ots.roots"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "ots.roots"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": ".logs[0].data root replaced with zero",
+          "file": "anchor/receipt.json",
+          "mutant_sha256": "953555af73aaee09fdc4e81c48b14676e6f791988db124d183307eb8b280b797",
+          "mutant_size": 1672,
+          "original_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "original_size": 1825
+        },
+        {
+          "edit": ".result set to zero",
+          "file": "anchor/rootOf-call.json",
+          "mutant_sha256": "f5f0f1a3c232b25650f65f49215ee2f909763572b9c6018bff3799ec80191509",
+          "mutant_size": 321,
+          "original_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "original_size": 354
+        }
+      ],
+      "classification": "DETECTED_BY_ASSERTIONS",
+      "id": "coordinated_event_and_state",
+      "independent_exit": 1,
+      "independent_failed_rows": {
+        "event.root_count": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b62140000000000000000000000000000000000000000000000000000000000000018",
+          "observed": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018",
+          "pass": false
+        },
+        "state.result": {
+          "expected": "0xecf21339c70a6513982909fd1ee46343866fe1e2647c062ffdcf02cf5f6b6214",
+          "observed": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "pass": false
+        }
+      },
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [
+          "event.root_count",
+          "state.result"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 1,
+      "required_failed_assertions": [
+        "event.root_count",
+        "state.result"
+      ]
+    },
+    {
+      "changes": [
+        {
+          "edit": "reverse all signed records; tree uses fly IDs",
+          "file": "attestations.json",
+          "mutant_sha256": "6ad96641f50f3cac5c3eefb16679a83493a544faf39fb8ced05260fde43fb79b",
+          "mutant_size": 276334,
+          "original_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "original_size": 278055
+        }
+      ],
+      "classification": "EXPECTED_SURVIVOR_NOT_COMMITTED",
+      "id": "unordered_signed_record_rows",
+      "independent_exit": 0,
+      "independent_failed_rows": {},
+      "independent_stderr": "",
+      "independent_summary": {
+        "executed": 164,
+        "failed": [],
+        "missing": [],
+        "unexpected": []
+      },
+      "publisher_exit": 0,
+      "required_failed_assertions": []
+    }
+  ],
+  "physical_artifact_runner": "mutation_campaign.py",
+  "publisher_accepted_independent_negatives": [
+    "proof_row_position_swap",
+    "leaf_version",
+    "event_day",
+    "event_log_index",
+    "event_data",
+    "transaction_type2_nonce",
+    "call_height",
+    "call_target"
+  ],
+  "raw_log": "logs/mutation-run.stdout",
+  "summary": {
+    "DETECTED_BY_ASSERTIONS": 25,
+    "EXPECTED_SURVIVOR_NOT_COMMITTED": 1
+  }
+}

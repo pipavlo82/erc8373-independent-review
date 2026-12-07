@@ -1,0 +1,59 @@
+{
+  "additions": [
+    "CRYPTO_BACKEND_PROVENANCE.json",
+    "PREPUBLICATION_AUDIT_EN.md",
+    "PREPUBLICATION_AUDIT_RESULTS.json",
+    "PRIVACY_REDACTION_LEDGER.json"
+  ],
+  "frozen_archive_sha256": "0bfb40b985a8cbbac7ca8bfa1ad01dd36b289d10d5d03068137827cae8d4f425",
+  "frozen_payloads_preserved_byte_for_byte": 160,
+  "privacy": {
+    "credential_pattern_members": [],
+    "host_path_members": [],
+    "public_hosts": [
+      "4663.rpc.thirdweb.com",
+      "api.github.com",
+      "blockstream.info",
+      "mempool.space",
+      "robinhood-rpc.publicnode.com",
+      "robinhood.drpc.org",
+      "robinhood.rpc.pinax.network",
+      "robinhoodchain.blockscout.com",
+      "rpc.mainnet.chain.robinhood.com"
+    ],
+    "public_request_count": 47,
+    "unrelated_material_name_hits": []
+  },
+  "redactions": [
+    {
+      "member": "logs/initial-assertion-audit.stderr",
+      "original_sha256": "05459385223c4be77f75b6b938b2c758b3a1cee3294e3be422394708230e075c",
+      "scope": "host traceback file paths",
+      "sharing_sha256": "977dd76169077f417b3b097f439ea5989bd2b054d3fff04de4ee267d23d5d39a"
+    },
+    {
+      "member": "logs/initial-clean-replay.stderr",
+      "original_sha256": "57137881289a30bfaca4fde12a44e961dd33c61a90cb144d366a6ea7b529159a",
+      "scope": "host traceback file paths",
+      "sharing_sha256": "5166a63674d307190cebec5c44b4099409bc60823590a7148dc720332b44f723"
+    },
+    {
+      "member": "logs/mutation-command.json",
+      "original_sha256": "1ef17a1132d006c97563340822d217cbbf4c20c2c699be5870de74db8a0e6651",
+      "scope": "host bind-source strings",
+      "sharing_sha256": "0ebda5c0d2a23b332a88dd831b78e0208650728f74a4480168e5998e14fce428"
+    },
+    {
+      "member": "logs/offline-commands.json",
+      "original_sha256": "51468c7dfc1730691d1a86aa3785bee36c8768b8c76ed50223780a4e2af6728f",
+      "scope": "host bind-source strings",
+      "sharing_sha256": "d7f3a430b461bd29568386d0cec541c8589c4850fbccce6e462ef8f1094eefb7"
+    },
+    {
+      "member": "logs/public-offline-command.json",
+      "original_sha256": "d550720dc590f93453f8be6a6271b07ff5c8ff90154309be7e189ca038cae4e5",
+      "scope": "host bind-source strings",
+      "sharing_sha256": "74c8a30ffb7d888fb4f34f0d673a8729074fe5ce921447578a80d75ae7597a0d"
+    }
+  ]
+}
