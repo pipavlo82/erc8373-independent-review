@@ -1,0 +1,316 @@
+{
+  "source_commit": "9bd81c04fe599df806acc7affe3c38bd3911b481",
+  "runner": "Foundry 1.7.1, offline; independently rerun serially",
+  "upstream_reported_status_not_used_for_kill_classification": true,
+  "count": 13,
+  "independent_kills": 13,
+  "survivors": 0,
+  "results": [
+    {
+      "id": "RB11_filename_forward_slash_only",
+      "status": "KILLED",
+      "expected_test_effect": "Windows backslash path basename control fails",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/RequestBindingVectors.t.sol": "285b9efbb1695b3ea6097ed6e700c43d8e7588f4347e5a7c430e64424949bd8a"
+      },
+      "diff_sha256": "f6b7e3e70bbb5f214b62f2ae1ee9eae721c8bfbe6fcc362b4e96c18ce204a4ee",
+      "diff_path": "mutations/RB11_filename_forward_slash_only.diff",
+      "log_path": "logs/RB11_filename_forward_slash_only.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "assertion failed: C:\\repo\\docs\\test-vectors\\erc8004-request-binding\\01-x.json != 01-x.json",
+          "test": "test_file_names_are_read_after_either_separator"
+        }
+      ]
+    },
+    {
+      "id": "RB12_missing_chain_refusal_removed",
+      "status": "KILLED",
+      "expected_test_effect": "N3 expected no-chain-id but responds",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/CombinedProfileCheck.sol": "c743934cc919f10785c1b49c481c8e92d94b7e63e6d499d2187b97a1c1de9da7"
+      },
+      "diff_sha256": "065908913fe53c9351e183f117b9efeb0074c7a3be713ce2563665aa649280e3",
+      "diff_path": "mutations/RB12_missing_chain_refusal_removed.diff",
+      "log_path": "logs/RB12_missing_chain_refusal_removed.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "N3-no-chain-id, combined: step 3, decision: refuse:chain-mismatch != refuse:no-chain-id",
+          "test": "test_combined_v0_controls"
+        }
+      ]
+    },
+    {
+      "id": "RB13_missing_validator_refusal_removed",
+      "status": "KILLED",
+      "expected_test_effect": "N4 expected no-validator but responds",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/CombinedProfileCheck.sol": "c85f75076368e381a744dbb9fd885ce60e92457015322b182cb876a99034961f"
+      },
+      "diff_sha256": "d83fbb4ca6cb472c96f0e0be566b08a9b56937928eb8434b8eb14440be6d60f0",
+      "diff_path": "mutations/RB13_missing_validator_refusal_removed.diff",
+      "log_path": "logs/RB13_missing_validator_refusal_removed.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "N4-no-validator, combined: step 3, decision: refuse:validator-mismatch != refuse:no-validator",
+          "test": "test_combined_v0_controls"
+        }
+      ]
+    },
+    {
+      "id": "RB14_agent_equality_skipped",
+      "status": "KILLED",
+      "expected_test_effect": "cross-agent attribution counterexample",
+      "exit_code": 1,
+      "pass_markers": 7,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/CombinedProfileCheck.sol": "4a7818f24c8dbd4f95baf9f772f9d1357fa83f8036b6cd80c9d5ef7a90cf0c95"
+      },
+      "diff_sha256": "68a43d56c59eeef748172f143e6fee925ff996dd3c3cd863415622ed171c5c11",
+      "diff_path": "mutations/RB14_agent_equality_skipped.diff",
+      "log_path": "logs/RB14_agent_equality_skipped.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "01-copied-hash-same-validator, combined: step 4, decision: respond != refuse:agent-mismatch",
+          "test": "test_01_copied_hash_same_validator"
+        },
+        {
+          "assertion": "03-distinct-hash-recovers, combined: step 4, decision: respond != refuse:agent-mismatch",
+          "test": "test_03_distinct_hash_recovers"
+        },
+        {
+          "assertion": "04-open-registration, combined: step 6, decision: respond != refuse:agent-mismatch",
+          "test": "test_04_open_registration"
+        },
+        {
+          "assertion": "P2-owner-first-then-copy, combined: step 4, decision: respond != refuse:agent-mismatch",
+          "test": "test_combined_v0_controls"
+        }
+      ]
+    },
+    {
+      "id": "RB15_chain_equality_skipped",
+      "status": "KILLED",
+      "expected_test_effect": "cross-chain attribution counterexample",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/CombinedProfileCheck.sol": "7657f80f71c7f827fff84d59eba65df9183d119ab359158230319d4e1e5ef414"
+      },
+      "diff_sha256": "c4df12bbd8d0ee4232d6efdfef58330ab0902ae8db97af5515e75d63b9512456",
+      "diff_path": "mutations/RB15_chain_equality_skipped.diff",
+      "log_path": "logs/RB15_chain_equality_skipped.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "06-mismatched-chain-id, combined: step 3, decision: respond != refuse:chain-mismatch",
+          "test": "test_06_mismatched_chain_id"
+        }
+      ]
+    },
+    {
+      "id": "RB16_validator_equality_skipped",
+      "status": "KILLED",
+      "expected_test_effect": "cross-validator attribution counterexample",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/CombinedProfileCheck.sol": "7801298722538fc137d1515e9ddc5739d66159984f00bd5264604d872ec4c74a"
+      },
+      "diff_sha256": "844c40e6c77ed89e995202f7fdcf98061d0213bd4fbb5c37a0a41b841e4ecd1a",
+      "diff_path": "mutations/RB16_validator_equality_skipped.diff",
+      "log_path": "logs/RB16_validator_equality_skipped.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "07-mismatched-validator, combined: step 4, decision: respond != refuse:validator-mismatch",
+          "test": "test_07_mismatched_validator"
+        }
+      ]
+    },
+    {
+      "id": "RB17_duplicate_gate_removed",
+      "status": "KILLED",
+      "expected_test_effect": "N5 conflicting duplicate expected parse-failure",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/RequestBindingVectors.t.sol": "ebfde781dd15348a658c5a5b2218a8e0c3ba308f1249a1755ef467df2bb766f9"
+      },
+      "diff_sha256": "1cfea57e27d723048f5c4da3c42dcb9a61480b0eb51c72f658137506ab9d8b06",
+      "diff_path": "mutations/RB17_duplicate_gate_removed.diff",
+      "log_path": "logs/RB17_duplicate_gate_removed.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "N5-duplicate-agent-id, combined: step 3, decision: respond != refuse:parse-failure",
+          "test": "test_combined_v0_controls"
+        }
+      ]
+    },
+    {
+      "id": "RB18_parse_error_accepts_empty",
+      "status": "KILLED",
+      "expected_test_effect": "malformed JSON N1 must not respond",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/RequestBindingVectors.t.sol": "cebf9ab383ad361f1bcd6c5a4e8742c0ff8ac01f73008b4358dce9d92f1c5e95"
+      },
+      "diff_sha256": "f480fdcc35ac0970377415af82a7dfed4a7c45ae15ec3b805c2cfd7167182908",
+      "diff_path": "mutations/RB18_parse_error_accepts_empty.diff",
+      "log_path": "logs/RB18_parse_error_accepts_empty.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "N1-not-json, combined: step 3, decision: refuse:no-agent-id != refuse:parse-failure",
+          "test": "test_combined_v0_controls"
+        }
+      ]
+    },
+    {
+      "id": "RB19_uses_optional_profile_helper",
+      "status": "KILLED",
+      "expected_test_effect": "combined mandatory-field controls fail under optional profile",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "test/erc8004-request-binding/RequestBindingVectors.t.sol": "d04ec5cd7343bfc39876a6d04f500f6304433cf93d83c16e28203ef7723d6362"
+      },
+      "diff_sha256": "48b7625593aa03cfc057babe89024720c629353363e1e95c7b11bb62c2220b97",
+      "diff_path": "mutations/RB19_uses_optional_profile_helper.diff",
+      "log_path": "logs/RB19_uses_optional_profile_helper.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "vm.keyExistsJson: failed parsing JSON: expected value at line 1 column 1",
+          "test": "test_combined_v0_controls"
+        }
+      ]
+    },
+    {
+      "id": "RB20_vector_bytes_unpinned",
+      "status": "KILLED",
+      "expected_test_effect": "one-byte vector mutation must fail the pinned combined-vector SHA-256 check",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "docs/test-vectors/erc8004-request-binding/01-copied-hash-same-validator.json": "6a6a3b9c0bce1ecbfa657950978ba12248f7445556e8e912a15857065dcb2d0a"
+      },
+      "diff_sha256": "99115537bb980f61150d0943eb9378d847bba988686e42aa44b94352d4770de4",
+      "diff_path": "mutations/RB20_vector_bytes_unpinned.diff",
+      "log_path": "logs/RB20_vector_bytes_unpinned.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "combined-v0 was written for another version of this vector file: 0x6a6a3b9c0bce1ecbfa657950978ba12248f7445556e8e912a15857065dcb2d0a != 0xc3c24389fa112cc91dcad0bec68735bd79c91a58c730c259e1d063cca0085b1a",
+          "test": "test_01_copied_hash_same_validator"
+        }
+      ]
+    },
+    {
+      "id": "RB21_expected_outcome_tampered",
+      "status": "KILLED",
+      "expected_test_effect": "vector 01 expectation must reject tampered serving result",
+      "exit_code": 1,
+      "pass_markers": 8,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "docs/test-vectors/erc8004-request-binding/combined-v0/combined-v0.json": "5c605ab70330adb643bb9c9bf747ffca03989081f2be3871fed7aeeecd12481d"
+      },
+      "diff_sha256": "4ebd2a4c1cc47f7c64f3324148686a3be10b622116c2d2e4ac8ad2694fa21320",
+      "diff_path": "mutations/RB21_expected_outcome_tampered.diff",
+      "log_path": "logs/RB21_expected_outcome_tampered.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "01-copied-hash-same-validator, combined: step 4, decision: refuse:agent-mismatch != respond",
+          "test": "test_01_copied_hash_same_validator"
+        },
+        {
+          "assertion": "03-distinct-hash-recovers, combined: step 4, decision: refuse:agent-mismatch != respond",
+          "test": "test_03_distinct_hash_recovers"
+        },
+        {
+          "assertion": "04-open-registration, combined: step 6, decision: refuse:agent-mismatch != respond",
+          "test": "test_04_open_registration"
+        }
+      ]
+    },
+    {
+      "id": "RB22_control_count_tampered",
+      "status": "KILLED",
+      "expected_test_effect": "control count mismatch must fail",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "docs/test-vectors/erc8004-request-binding/combined-v0/combined-v0-controls.json": "0a0585dc451baea185c0a980fef364058f8c1fa9c6e2e52b01485d3c04948f02"
+      },
+      "diff_sha256": "ce0c79dd4638d1801738b5bd34d9fd0c7da0e0928affc21e99a0a0dddca921fa",
+      "diff_path": "mutations/RB22_control_count_tampered.diff",
+      "log_path": "logs/RB22_control_count_tampered.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "number of controls: 10 != 9",
+          "test": "test_combined_v0_controls"
+        }
+      ]
+    },
+    {
+      "id": "RB23_unexpected_json_file",
+      "status": "KILLED",
+      "expected_test_effect": "folder guard must reject an unlisted json file",
+      "exit_code": 1,
+      "pass_markers": 10,
+      "fail_markers": 0,
+      "modified_file_sha256": {
+        "docs/test-vectors/erc8004-request-binding/combined-v0/zz-extra.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      },
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "diff_path": "mutations/RB23_unexpected_json_file.diff",
+      "log_path": "logs/RB23_unexpected_json_file.log",
+      "notes": "",
+      "observed_run_status": "KILLED",
+      "failing_tests": [
+        {
+          "assertion": "number of .json files in combined-v0/: 3 != 2",
+          "test": "test_combined_v0_covers_every_vector"
+        }
+      ]
+    }
+  ]
+}
