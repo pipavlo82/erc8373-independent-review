@@ -1,0 +1,3492 @@
+[
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-ACTIVE",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-ACTIVATION"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-BEFORE",
+    "input": {
+      "action": {
+        "pos": [
+          3,
+          0,
+          0
+        ],
+        "time": 99
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-ACTIVATION"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-ANCHOR-BEFORE",
+    "input": {
+      "action": {
+        "pos": [
+          2,
+          0,
+          0
+        ],
+        "time": 98
+      },
+      "anchor": {
+        "pos": [
+          3,
+          0,
+          0
+        ],
+        "time": 99
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-ANCHOR"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-PRE-LOG",
+    "input": {
+      "action": {
+        "pos": [
+          5,
+          1,
+          0
+        ],
+        "time": 101
+      },
+      "anchor": {
+        "pos": [
+          5,
+          1,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        }
+      ]
+    },
+    "obligation": "AUTH-TRANSFER"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-LATE-ANCHOR",
+    "input": {
+      "action": {
+        "pos": [
+          5,
+          1,
+          0
+        ],
+        "time": 101
+      },
+      "anchor": {
+        "pos": [
+          5,
+          1,
+          2
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        }
+      ]
+    },
+    "obligation": "AUTH-ANCHOR"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-AT-TRANSFER",
+    "input": {
+      "action": {
+        "pos": [
+          5,
+          1,
+          1
+        ],
+        "time": 101
+      },
+      "anchor": {
+        "pos": [
+          6,
+          0,
+          0
+        ],
+        "time": 102
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 1,
+      "expected_owner": "Bob",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        }
+      ]
+    },
+    "obligation": "AUTH-TRANSFER"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-AFTER-LOG",
+    "input": {
+      "action": {
+        "pos": [
+          5,
+          1,
+          2
+        ],
+        "time": 101
+      },
+      "anchor": {
+        "pos": [
+          6,
+          0,
+          0
+        ],
+        "time": 102
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 1,
+      "expected_owner": "Bob",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        }
+      ]
+    },
+    "obligation": "AUTH-TRANSFER"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-EARLY-TRANSFER",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 1,
+      "expected_owner": "Bob",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            3,
+            0,
+            0
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        }
+      ]
+    },
+    "obligation": "AUTH-TRANSFER"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-BIND-OWNER-MISMATCH",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Bob",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-BINDING"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-BIND-KEY-MISMATCH",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "other",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-BINDING"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-UNKNOWN-PROFILE",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "unknown"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-BINDING"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-REGISTRATION-ONLY",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": null,
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-BINDING"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-BEFORE-BINDING",
+    "input": {
+      "action": {
+        "pos": [
+          2,
+          0,
+          0
+        ],
+        "time": 98
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 98,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            1,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-BINDING"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "unknown",
+      "historicalAttribution": "unknown",
+      "integrity": "true"
+    },
+    "id": "A-MISSING-HISTORY",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "missing",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-HISTORY"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "unknown",
+      "historicalAttribution": "unknown",
+      "integrity": "true"
+    },
+    "id": "A-COMPETING-HISTORY",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Carol",
+          "sender": "Alice"
+        }
+      ]
+    },
+    "obligation": "AUTH-HISTORY"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "unknown",
+      "historicalAttribution": "unknown",
+      "integrity": "true"
+    },
+    "id": "A-SAME-POSITION-CHAIN",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Carol",
+          "sender": "Bob"
+        }
+      ]
+    },
+    "obligation": "AUTH-HISTORY"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "unknown",
+      "anchorTimeAuthority": "unknown",
+      "completeness": "unknown",
+      "currentAuthority": "unknown",
+      "historicalAttribution": "unknown",
+      "integrity": "true"
+    },
+    "id": "A-BROKEN-LINK",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Carol"
+        }
+      ]
+    },
+    "obligation": "AUTH-HISTORY"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "false"
+    },
+    "id": "A-WRONG-EPOCH",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 1,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-ATTRIBUTION"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "false",
+      "integrity": "true"
+    },
+    "id": "A-WRONG-OWNER",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Bob",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-ATTRIBUTION"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "false"
+    },
+    "id": "A-INVALID-SIGNATURE-FACT",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": false,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-INTEGRITY"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "false"
+    },
+    "id": "A-INVALID-ROOT-FACT",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": false,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-INTEGRITY"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "unknown",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-CURRENT-UNREADABLE",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": null,
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-CURRENT"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "unknown",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-CURRENT-STALE-URI",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/old"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-CURRENT"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "false",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-CURRENT-OTHER-KEY",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "new",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-CURRENT"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-RETURN-OLD",
+    "input": {
+      "action": {
+        "pos": [
+          10,
+          0,
+          0
+        ],
+        "time": 106
+      },
+      "anchor": {
+        "pos": [
+          11,
+          0,
+          0
+        ],
+        "time": 107
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 3,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            7,
+            0,
+            0
+          ],
+          "receiver": "Carol",
+          "sender": "Bob"
+        },
+        {
+          "pos": [
+            8,
+            0,
+            0
+          ],
+          "receiver": "Alice",
+          "sender": "Carol"
+        }
+      ]
+    },
+    "obligation": "AUTH-RETURN"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-RETURN-OLD-REF",
+    "input": {
+      "action": {
+        "pos": [
+          10,
+          0,
+          0
+        ],
+        "time": 106
+      },
+      "anchor": {
+        "pos": [
+          11,
+          0,
+          0
+        ],
+        "time": 107
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        },
+        "a2": {
+          "activation": 106,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            9,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 3,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            7,
+            0,
+            0
+          ],
+          "receiver": "Carol",
+          "sender": "Bob"
+        },
+        {
+          "pos": [
+            8,
+            0,
+            0
+          ],
+          "receiver": "Alice",
+          "sender": "Carol"
+        }
+      ]
+    },
+    "obligation": "AUTH-RETURN"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-RETURN-NEW",
+    "input": {
+      "action": {
+        "pos": [
+          10,
+          0,
+          0
+        ],
+        "time": 106
+      },
+      "anchor": {
+        "pos": [
+          11,
+          0,
+          0
+        ],
+        "time": 107
+      },
+      "binding_ref": "a2",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        },
+        "a2": {
+          "activation": 106,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            9,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 3,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            7,
+            0,
+            0
+          ],
+          "receiver": "Carol",
+          "sender": "Bob"
+        },
+        {
+          "pos": [
+            8,
+            0,
+            0
+          ],
+          "receiver": "Alice",
+          "sender": "Carol"
+        }
+      ]
+    },
+    "obligation": "AUTH-RETURN"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "true",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-RETURN-NEW-PRE",
+    "input": {
+      "action": {
+        "pos": [
+          9,
+          0,
+          0
+        ],
+        "time": 105
+      },
+      "anchor": {
+        "pos": [
+          11,
+          0,
+          0
+        ],
+        "time": 107
+      },
+      "binding_ref": "a2",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        },
+        "a2": {
+          "activation": 106,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            9,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 3,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            7,
+            0,
+            0
+          ],
+          "receiver": "Carol",
+          "sender": "Bob"
+        },
+        {
+          "pos": [
+            8,
+            0,
+            0
+          ],
+          "receiver": "Alice",
+          "sender": "Carol"
+        }
+      ]
+    },
+    "obligation": "AUTH-RETURN"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "false",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-MID-EPOCH",
+    "input": {
+      "action": {
+        "pos": [
+          7,
+          0,
+          0
+        ],
+        "time": 104
+      },
+      "anchor": {
+        "pos": [
+          11,
+          0,
+          0
+        ],
+        "time": 107
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 2,
+      "expected_owner": "Carol",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            7,
+            0,
+            0
+          ],
+          "receiver": "Carol",
+          "sender": "Bob"
+        },
+        {
+          "pos": [
+            8,
+            0,
+            0
+          ],
+          "receiver": "Alice",
+          "sender": "Carol"
+        }
+      ]
+    },
+    "obligation": "AUTH-ATTRIBUTION"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-PREVIOUS-EPOCH-UNCHANGED",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          6,
+          0,
+          0
+        ],
+        "time": 102
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": [
+        {
+          "pos": [
+            5,
+            1,
+            1
+          ],
+          "receiver": "Bob",
+          "sender": "Alice"
+        },
+        {
+          "pos": [
+            7,
+            0,
+            0
+          ],
+          "receiver": "Carol",
+          "sender": "Bob"
+        },
+        {
+          "pos": [
+            8,
+            0,
+            0
+          ],
+          "receiver": "Alice",
+          "sender": "Carol"
+        }
+      ]
+    },
+    "obligation": "AUTH-TRANSFER"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "false",
+      "completeness": "unknown",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-REVOCATION",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2",
+          "revoked_at": [
+            5,
+            0,
+            0
+          ]
+        }
+      },
+      "claimed_epoch": 0,
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-REVOCATION"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-COMPLETE",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-AVAILABLE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "false",
+      "missing": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ]
+    },
+    "id": "C-MISSING",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-AVAILABLE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-EMPTY-CHECKED",
+    "input": {
+      "events": [],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-AVAILABLE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "unknown",
+      "missing": []
+    },
+    "id": "C-UNCHECKED",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "read": "available",
+      "scope": null,
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-SOURCE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "unknown",
+      "missing": []
+    },
+    "id": "C-UNAVAILABLE",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "read": "unavailable",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-EVIDENCE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "unknown",
+      "missing": []
+    },
+    "id": "C-PARTIAL-CLEAN",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "read": "partial",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-EVIDENCE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "false",
+      "missing": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ]
+    },
+    "id": "C-PARTIAL-MISSING",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "partial",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-EVIDENCE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "unknown",
+      "missing": []
+    },
+    "id": "C-WRONG-SOURCE",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:2",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-SOURCE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-OTHER-CHAIN",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:2",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-SCOPE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-OTHER-KIND",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "tx-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-SCOPE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-OTHER-WALLET",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-SCOPE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-BEFORE-RANGE",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 9,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-INTERVAL"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-AT-END",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 12,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-INTERVAL"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "unknown",
+      "missing": []
+    },
+    "id": "C-MIXED-INTERVAL",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": "2026-12-07T00:00:00Z",
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-INTERVAL"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "true",
+      "missing": []
+    },
+    "id": "C-EXCLUDED",
+    "input": {
+      "events": [
+        {
+          "activity": "internal-move",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-SCOPE"
+  },
+  {
+    "category": "completeness",
+    "expected": {
+      "completeness": "false",
+      "missing": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "0x2222222222222222222222222222222222222222222222222222222222222222"
+      ]
+    },
+    "id": "C-MISSING-DISTINCT",
+    "input": {
+      "events": [
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x2222222222222222222222222222222222222222222222222222222222222222",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+          "activity": "trade",
+          "block": 10,
+          "chain": "eip155:1",
+          "kind": "transfer-from",
+          "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "logged": [],
+      "read": "available",
+      "scope": {
+        "chain": "eip155:1",
+        "exclusions": [
+          "internal-move"
+        ],
+        "kind": "transfer-from",
+        "rules": "outgoing transfer events",
+        "start": 10,
+        "stop": 12,
+        "wallets": [
+          "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "source": [
+        "eip155:1",
+        "transfer-from"
+      ]
+    },
+    "obligation": "COMP-MISSING"
+  },
+  {
+    "category": "authority",
+    "expected": {
+      "actionTimeAuthority": "true",
+      "anchorTimeAuthority": "true",
+      "completeness": "false",
+      "currentAuthority": "true",
+      "historicalAttribution": "true",
+      "integrity": "true"
+    },
+    "id": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+    "input": {
+      "action": {
+        "pos": [
+          4,
+          0,
+          0
+        ],
+        "time": 100
+      },
+      "anchor": {
+        "pos": [
+          5,
+          0,
+          0
+        ],
+        "time": 101
+      },
+      "binding_ref": "a1",
+      "bindings": {
+        "a1": {
+          "activation": 100,
+          "key": "pq-key-A",
+          "owner": "Alice",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "profile": "pq_key_binding.v2"
+        }
+      },
+      "claimed_epoch": 0,
+      "coverage": {
+        "events": [
+          {
+            "activity": "trade",
+            "block": 10,
+            "chain": "eip155:1",
+            "kind": "transfer-from",
+            "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "wallet": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "logged": [],
+        "read": "available",
+        "scope": {
+          "chain": "eip155:1",
+          "exclusions": [
+            "internal-move"
+          ],
+          "kind": "transfer-from",
+          "rules": "outgoing transfer events",
+          "start": 10,
+          "stop": 12,
+          "wallets": [
+            "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          ]
+        },
+        "source": [
+          "eip155:1",
+          "transfer-from"
+        ]
+      },
+      "expected_owner": "Alice",
+      "history_read": "complete",
+      "initial_owner": "Alice",
+      "registration": {
+        "key": "pq-key-A",
+        "uri": "https://example.invalid/current"
+      },
+      "registration_pos": [
+        1,
+        0,
+        0
+      ],
+      "registry_uri": "https://example.invalid/current",
+      "root_valid": true,
+      "signature_valid": true,
+      "signing_key": "pq-key-A",
+      "transfers": []
+    },
+    "obligation": "AUTH-INTEGRITY"
+  },
+  {
+    "category": "leaf",
+    "expected": {
+      "digest": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d"
+    },
+    "id": "L-V1",
+    "input": {
+      "message": "log-π",
+      "signature": "1234",
+      "version": "pq-leaf-v1"
+    },
+    "obligation": "LEAF-FORMULA"
+  },
+  {
+    "category": "leaf",
+    "expected": {
+      "digest": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970"
+    },
+    "id": "L-V2",
+    "input": {
+      "message": "log-π",
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-FORMULA"
+  },
+  {
+    "category": "leaf",
+    "expected": {
+      "digest": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a"
+    },
+    "id": "L-V2-OTHER-MESSAGE",
+    "input": {
+      "message": "log-φ",
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-FORMULA"
+  },
+  {
+    "category": "leaf",
+    "expected": {
+      "digest": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e"
+    },
+    "id": "L-V2-OTHER-SIG",
+    "input": {
+      "message": "log-π",
+      "signature": "1235",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-FORMULA"
+  },
+  {
+    "category": "leaf",
+    "expected": {
+      "digest": null
+    },
+    "id": "L-UNKNOWN",
+    "input": {
+      "message": "log-π",
+      "signature": "1234",
+      "version": "unknown"
+    },
+    "obligation": "LEAF-FORMULA"
+  },
+  {
+    "category": "tree",
+    "expected": {
+      "digest": "f2ee15ea639b73fa3db9b34a245bdfa015c260c598b211bf05a1ecc4b3e3b4f2"
+    },
+    "id": "L-TREE-EMPTY",
+    "input": {
+      "leaves": []
+    },
+    "obligation": "LEAF-TREE"
+  },
+  {
+    "category": "tree",
+    "expected": {
+      "digest": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0"
+    },
+    "id": "L-TREE-ODD",
+    "input": {
+      "leaves": [
+        "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+        "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970",
+        "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67"
+      ]
+    },
+    "obligation": "LEAF-TREE"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": true
+    },
+    "id": "L-PATH-OK",
+    "input": {
+      "count": 3,
+      "index": 1,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": true
+    },
+    "id": "L-PATH-ODD-CARRY",
+    "input": {
+      "count": 3,
+      "index": 2,
+      "message": "last",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "503ff5ba2f203003216e1eb9837bc76c9ef1f52dc78089fa51ae7ecaea9eaa36",
+          "left": true
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-EMPTY-COUNT",
+    "input": {
+      "count": 0,
+      "index": 1,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-INVALID-INDEX",
+    "input": {
+      "count": 3,
+      "index": 3,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-WRONG-VERSION",
+    "input": {
+      "count": 3,
+      "index": 1,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v1"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-WRONG-DIRECTION",
+    "input": {
+      "count": 3,
+      "index": 1,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": false
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-TRUNCATED",
+    "input": {
+      "count": 3,
+      "index": 1,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-EXTRA",
+    "input": {
+      "count": 3,
+      "index": 1,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        },
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-WRONG-ROOT",
+    "input": {
+      "count": 3,
+      "index": 1,
+      "message": "log-π",
+      "root": "abababababababababababababababababababababababababababababababab",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-WRONG-SIG",
+    "input": {
+      "count": 3,
+      "index": 1,
+      "message": "log-π",
+      "root": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        },
+        {
+          "hash": "0dc95a276e725657851d7c3e35ba836abf3092b80d6e8c2d154972142d797d67",
+          "left": false
+        }
+      ],
+      "signature": "1235",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": true
+    },
+    "id": "L-PATH-TWO",
+    "input": {
+      "count": 2,
+      "index": 1,
+      "message": "log-π",
+      "root": "503ff5ba2f203003216e1eb9837bc76c9ef1f52dc78089fa51ae7ecaea9eaa36",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc5661",
+          "left": true
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "proof",
+    "expected": {
+      "valid": false
+    },
+    "id": "L-PATH-SHORT-SIBLING",
+    "input": {
+      "count": 2,
+      "index": 1,
+      "message": "log-π",
+      "root": "99aeed0fd9d10de9d6293d688ca745c7adf4320e3d1e612b91ac46bb571e969f",
+      "siblings": [
+        {
+          "hash": "9c55a25b5f2bb827990a80737ff04cf308441b1ab52581e7d001bb54dbdc56",
+          "left": true
+        }
+      ],
+      "signature": "1234",
+      "version": "pq-leaf-v2"
+    },
+    "obligation": "LEAF-PROOF"
+  },
+  {
+    "category": "report",
+    "expected": {
+      "valid": true
+    },
+    "id": "R-COMMITMENT-OK",
+    "input": {
+      "payload": "7b2276223a317d",
+      "response_hash": "fd3c71c5cfecbd0578272bc0d156e40a7173e6a268aa3ad386a977b2376a61aa",
+      "uri": "https://example.invalid/report"
+    },
+    "obligation": "REPORT-COMMITMENT"
+  },
+  {
+    "category": "report",
+    "expected": {
+      "valid": false
+    },
+    "id": "R-COMMITMENT-MISSING",
+    "input": {
+      "payload": "7b2276223a317d",
+      "response_hash": null,
+      "uri": "https://example.invalid/report"
+    },
+    "obligation": "REPORT-COMMITMENT"
+  },
+  {
+    "category": "report",
+    "expected": {
+      "valid": false
+    },
+    "id": "R-COMMITMENT-WRONG",
+    "input": {
+      "payload": "7b2276223a317d",
+      "response_hash": "abababababababababababababababababababababababababababababababab",
+      "uri": "https://example.invalid/report"
+    },
+    "obligation": "REPORT-COMMITMENT"
+  },
+  {
+    "category": "report",
+    "expected": {
+      "valid": false
+    },
+    "id": "R-COMMITMENT-OTHER-BYTES",
+    "input": {
+      "payload": "7b202276223a317d",
+      "response_hash": "fd3c71c5cfecbd0578272bc0d156e40a7173e6a268aa3ad386a977b2376a61aa",
+      "uri": "https://example.invalid/report"
+    },
+    "obligation": "REPORT-COMMITMENT"
+  },
+  {
+    "category": "scalar",
+    "expected": {
+      "response": 100
+    },
+    "id": "R-SCALAR-OK",
+    "input": {
+      "currentAuthority": "unknown",
+      "integrity": "true",
+      "receipts": [
+        true
+      ]
+    },
+    "obligation": "REPORT-SCALAR"
+  },
+  {
+    "category": "scalar",
+    "expected": {
+      "response": 0
+    },
+    "id": "R-SCALAR-INTEGRITY",
+    "input": {
+      "currentAuthority": "unknown",
+      "integrity": "false",
+      "receipts": [
+        true
+      ]
+    },
+    "obligation": "REPORT-SCALAR"
+  },
+  {
+    "category": "scalar",
+    "expected": {
+      "response": 0
+    },
+    "id": "R-SCALAR-RECEIPT",
+    "input": {
+      "currentAuthority": "unknown",
+      "integrity": "true",
+      "receipts": [
+        false
+      ]
+    },
+    "obligation": "REPORT-SCALAR"
+  }
+]

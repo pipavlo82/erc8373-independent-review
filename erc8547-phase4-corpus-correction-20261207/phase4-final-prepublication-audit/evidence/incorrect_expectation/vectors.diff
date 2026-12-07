@@ -1,0 +1,11 @@
+--- frozen/VECTORS.json
++++ incorrect_expectation/VECTORS.json
+@@ -265,7 +265,7 @@
+     "category": "authority",
+     "expected": {
+       "actionTimeAuthority": "true",
+-      "anchorTimeAuthority": "false",
++      "anchorTimeAuthority": "true",
+       "completeness": "unknown",
+       "currentAuthority": "true",
+       "historicalAttribution": "true",

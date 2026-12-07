@@ -1,0 +1,10 @@
+--- frozen/VECTORS.json
++++ assertion_removed/VECTORS.json
+@@ -265,7 +265,6 @@
+     "category": "authority",
+     "expected": {
+       "actionTimeAuthority": "true",
+-      "anchorTimeAuthority": "false",
+       "completeness": "unknown",
+       "currentAuthority": "true",
+       "historicalAttribution": "true",

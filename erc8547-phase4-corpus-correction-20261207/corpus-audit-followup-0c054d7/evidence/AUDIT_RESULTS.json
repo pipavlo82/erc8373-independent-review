@@ -1,0 +1,1130 @@
+{
+  "baseline": {
+    "action_time_assertions_passed": 18,
+    "asserted_fields": [
+      "actionTimeAuthority"
+    ],
+    "frozen_result_bytes_match": true,
+    "normal_optimized_agreement": true,
+    "result_sha256": "2b9c82c12112467e41ce1fd138dac0e16acfcfbf4da660d36c6899552d926ceb"
+  },
+  "distinct_fixture_payloads": 16,
+  "exact_inputs": [
+    {
+      "id": "before_activation",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 99,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 99,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "bcb922f4dc35d46d1b2a68e1142fab17560ce1576a64ecd81ba3c18bbf75b817"
+    },
+    {
+      "id": "at_activation",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 100,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "5570ca8a0d7157cd03c6b147eb7e8b974f0607f60ea67bf4ee7978ef6cea6a3a"
+    },
+    {
+      "id": "after_activation",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 101,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "ce341d0ac84ed79edbf00bea31b5404d0d3dcbb18e429d7f7a647ad2df366f9b"
+    },
+    {
+      "id": "transfer_same_block_after_log",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 1
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 1
+        },
+        "anchor_ts": 101,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 10,
+          "log": 0,
+          "tx": 1
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "7f847e47c7a729806e302521c7f727ff91ff5729e1b7f8af50cedaa3f840e016"
+    },
+    {
+      "id": "action_before_transfer_anchor_after",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 12,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 102,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 11,
+          "log": 0,
+          "tx": 0
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "0f0dc9d632debe478b673ca43007025a7a5b8bcb6e126c9d3ff62856abd08458"
+    },
+    {
+      "id": "action_after_transfer",
+      "input": {
+        "action": {
+          "block": 12,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 102,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 12,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 102,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 11,
+          "log": 0,
+          "tx": 0
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "5b04134aeaa415344c352026c748a513f7a02b4b865bbc09ed7dc1d79fdfed61"
+    },
+    {
+      "id": "transfer_before_activation",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 99,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 99,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 9,
+          "log": 0,
+          "tx": 0
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "40e5f45c6cbfaf1a64dff990db34d2f35b26cc05bf66bd14f09269bba20bf7d0"
+    },
+    {
+      "id": "transfer_at_activation",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 100,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "ed15389189888c1765700f2003f2d6b55961c73ce0d2b78af3dcce4599ad230f"
+    },
+    {
+      "id": "transfer_after_activation",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 100,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 11,
+          "log": 0,
+          "tx": 0
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "b7088d48ac3bcb0cf223754cfb39806f3390a72b2707a6acb33dea6c1051122c"
+    },
+    {
+      "id": "stale_registration_binding_history",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 101,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": false,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "9783d255ec04e44e006a5dede15a268ae4d03e32c63038b40015cc605d22a91a"
+    },
+    {
+      "id": "unknown_8373_profile",
+      "input": {
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "unknown"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "0aebfec6b786596ba0006b789267c9eea57bca197e93e1fa5c0acbf37f95c5ef"
+    },
+    {
+      "id": "buy_back_without_rebinding",
+      "input": {
+        "action": {
+          "block": 12,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 102,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 12,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 102,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 11,
+          "log": 0,
+          "tx": 0
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "5b04134aeaa415344c352026c748a513f7a02b4b865bbc09ed7dc1d79fdfed61"
+    },
+    {
+      "id": "returning_owner_rebind_before_activation",
+      "input": {
+        "action": {
+          "block": 20,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 199,
+        "activation_ts": 200,
+        "anchor": {
+          "block": 20,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 199,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "bf099dba26831a6710d5c8be6f0ba664c2f0654080c9c5013dc975bb49fcaa70"
+    },
+    {
+      "id": "returning_owner_rebind_at_activation",
+      "input": {
+        "action": {
+          "block": 20,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 200,
+        "activation_ts": 200,
+        "anchor": {
+          "block": 20,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 200,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "cf899c023190666b7e4257646e2caf554ccbd69e206cacfd0cc9fc33ea148be4"
+    },
+    {
+      "id": "conflicting_or_missing_ownership_history",
+      "input": {
+        "action": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 10,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 101,
+        "binding": {
+          "owner_at_binding": false,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "c83a6a96c057e5edfc548017831a08b9e23e610903f2e6db6edae1eea6177f9e"
+    },
+    {
+      "id": "owner_at_binding_mismatch",
+      "input": {
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": false,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "e7708b1d0c087f45756ba105291f992872d2ac6e99fb53075bb45787eecc3df0"
+    },
+    {
+      "id": "registration_only",
+      "input": {
+        "activation_ts": 100,
+        "binding": null,
+        "completeness": "unknown",
+        "first_transfer": null,
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "bef0a5c19bcbb7491e5fde602050cebee310689e04f41ef1d58b21d1cb27724b"
+    },
+    {
+      "id": "A_to_B_to_A_without_rebind",
+      "input": {
+        "action": {
+          "block": 12,
+          "log": 0,
+          "tx": 0
+        },
+        "action_ts": 102,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 12,
+          "log": 0,
+          "tx": 0
+        },
+        "anchor_ts": 102,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "completeness": "unknown",
+        "first_transfer": {
+          "block": 11,
+          "log": 0,
+          "tx": 0
+        },
+        "historicalAttribution": "true",
+        "registration_key_current": true,
+        "root_valid": true,
+        "signature_valid": true
+      },
+      "sha256": "5b04134aeaa415344c352026c748a513f7a02b4b865bbc09ed7dc1d79fdfed61"
+    }
+  ],
+  "field_presence": {
+    "action": 15,
+    "action_ts": 15,
+    "activation_ts": 18,
+    "anchor": 15,
+    "anchor_ts": 15,
+    "binding": 18,
+    "completeness": 18,
+    "first_transfer": 18,
+    "historicalAttribution": 18,
+    "registration_key_current": 18,
+    "root_valid": 18,
+    "signature_valid": 18
+  },
+  "fixture_input_hash_encoding": "UTF-8 JSON, recursively sorted keys, compact separators, no newline",
+  "id_reconciliation": {
+    "alias_candidates": {
+      "A_to_B_to_A_without_rebinding": "A_to_B_to_A_without_rebind",
+      "action_after_activation": "after_activation",
+      "action_before_activation": "before_activation",
+      "action_exactly_at_activation": "at_activation",
+      "stale_registration_with_immutable_binding": "stale_registration_binding_history",
+      "transfer_exactly_at_activation": "transfer_at_activation"
+    },
+    "collapsed_documentation": {
+      "conflicting_ownership_evidence": "conflicting_or_missing_ownership_history",
+      "missing_ownership_proof": "conflicting_or_missing_ownership_history"
+    },
+    "documented_count": 18,
+    "documented_only_exact_ids": [
+      "A_to_B_to_A_without_rebinding",
+      "action_after_activation",
+      "action_before_activation",
+      "action_exactly_at_activation",
+      "binding_anchored_before_activation",
+      "conflicting_ownership_evidence",
+      "missing_ownership_proof",
+      "multiple_ownership_epochs",
+      "smart_account_no_8373_route",
+      "stale_registration_with_immutable_binding",
+      "transfer_exactly_at_activation",
+      "transfer_is_not_pq_revocation"
+    ],
+    "exact_matches": [
+      "owner_at_binding_mismatch",
+      "returning_owner_rebind_at_activation",
+      "returning_owner_rebind_before_activation",
+      "transfer_after_activation",
+      "transfer_before_activation",
+      "unknown_8373_profile"
+    ],
+    "executed_count": 18,
+    "executed_only_exact_ids": [
+      "A_to_B_to_A_without_rebind",
+      "action_after_transfer",
+      "action_before_transfer_anchor_after",
+      "after_activation",
+      "at_activation",
+      "before_activation",
+      "buy_back_without_rebinding",
+      "conflicting_or_missing_ownership_history",
+      "registration_only",
+      "stale_registration_binding_history",
+      "transfer_at_activation",
+      "transfer_same_block_after_log"
+    ],
+    "rows": [
+      {
+        "documented_expected": "false",
+        "documented_id": "binding_anchored_before_activation",
+        "executed_expected_action_only": null,
+        "mapping": "MISSING",
+        "matched_executed_id": null
+      },
+      {
+        "documented_expected": "false",
+        "documented_id": "action_before_activation",
+        "executed_expected_action_only": "false",
+        "mapping": "ALIAS",
+        "matched_executed_id": "before_activation"
+      },
+      {
+        "documented_expected": "true",
+        "documented_id": "action_exactly_at_activation",
+        "executed_expected_action_only": "true",
+        "mapping": "ALIAS",
+        "matched_executed_id": "at_activation"
+      },
+      {
+        "documented_expected": "true",
+        "documented_id": "action_after_activation",
+        "executed_expected_action_only": "true",
+        "mapping": "ALIAS",
+        "matched_executed_id": "after_activation"
+      },
+      {
+        "documented_expected": "false",
+        "documented_id": "transfer_before_activation",
+        "executed_expected_action_only": "false",
+        "mapping": "EXACT",
+        "matched_executed_id": "transfer_before_activation"
+      },
+      {
+        "documented_expected": "false",
+        "documented_id": "transfer_exactly_at_activation",
+        "executed_expected_action_only": "false",
+        "mapping": "ALIAS",
+        "matched_executed_id": "transfer_at_activation"
+      },
+      {
+        "documented_expected": "true",
+        "documented_id": "transfer_after_activation",
+        "executed_expected_action_only": "true",
+        "mapping": "EXACT",
+        "matched_executed_id": "transfer_after_activation"
+      },
+      {
+        "documented_expected": "unknown",
+        "documented_id": "owner_at_binding_mismatch",
+        "executed_expected_action_only": "unknown",
+        "mapping": "EXACT",
+        "matched_executed_id": "owner_at_binding_mismatch"
+      },
+      {
+        "documented_expected": "false_after_transfer",
+        "documented_id": "multiple_ownership_epochs",
+        "executed_expected_action_only": null,
+        "mapping": "MISSING",
+        "matched_executed_id": null
+      },
+      {
+        "documented_expected": "false",
+        "documented_id": "A_to_B_to_A_without_rebinding",
+        "executed_expected_action_only": "false",
+        "mapping": "ALIAS",
+        "matched_executed_id": "A_to_B_to_A_without_rebind"
+      },
+      {
+        "documented_expected": "false",
+        "documented_id": "returning_owner_rebind_before_activation",
+        "executed_expected_action_only": "false",
+        "mapping": "EXACT",
+        "matched_executed_id": "returning_owner_rebind_before_activation"
+      },
+      {
+        "documented_expected": "true",
+        "documented_id": "returning_owner_rebind_at_activation",
+        "executed_expected_action_only": "true",
+        "mapping": "EXACT",
+        "matched_executed_id": "returning_owner_rebind_at_activation"
+      },
+      {
+        "documented_expected": "unknown",
+        "documented_id": "missing_ownership_proof",
+        "executed_expected_action_only": "unknown",
+        "mapping": "COLLAPSED",
+        "matched_executed_id": "conflicting_or_missing_ownership_history"
+      },
+      {
+        "documented_expected": "unknown",
+        "documented_id": "conflicting_ownership_evidence",
+        "executed_expected_action_only": "unknown",
+        "mapping": "COLLAPSED",
+        "matched_executed_id": "conflicting_or_missing_ownership_history"
+      },
+      {
+        "documented_expected": "action_true_current_false",
+        "documented_id": "stale_registration_with_immutable_binding",
+        "executed_expected_action_only": "true",
+        "mapping": "ALIAS",
+        "matched_executed_id": "stale_registration_binding_history"
+      },
+      {
+        "documented_expected": "unknown",
+        "documented_id": "unknown_8373_profile",
+        "executed_expected_action_only": "unknown",
+        "mapping": "EXACT",
+        "matched_executed_id": "unknown_8373_profile"
+      },
+      {
+        "documented_expected": "historical_true_current_false",
+        "documented_id": "transfer_is_not_pq_revocation",
+        "executed_expected_action_only": null,
+        "mapping": "MISSING",
+        "matched_executed_id": null
+      },
+      {
+        "documented_expected": "unknown",
+        "documented_id": "smart_account_no_8373_route",
+        "executed_expected_action_only": null,
+        "mapping": "MISSING",
+        "matched_executed_id": null
+      }
+    ]
+  },
+  "identical_payload_groups": [
+    {
+      "ids": [
+        "action_after_transfer",
+        "buy_back_without_rebinding",
+        "A_to_B_to_A_without_rebind"
+      ],
+      "sha256": "5b04134aeaa415344c352026c748a513f7a02b4b865bbc09ed7dc1d79fdfed61"
+    }
+  ],
+  "independent_controls": [
+    {
+      "expected": {
+        "actionTimeAuthority": "true",
+        "anchorTimeAuthority": "false"
+      },
+      "id": "late_anchor_after_transfer",
+      "input": {
+        "action": {
+          "block": 10
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "anchor": {
+          "block": 12
+        },
+        "anchor_ts": 103,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "first_transfer": {
+          "block": 11
+        }
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "actionTimeAuthority": "true",
+          "anchorTimeAuthority": "true"
+        },
+        "baseline": {
+          "actionTimeAuthority": "true",
+          "anchorTimeAuthority": "false"
+        },
+        "currentAuthority": {
+          "actionTimeAuthority": "true",
+          "anchorTimeAuthority": "false"
+        }
+      }
+    },
+    {
+      "expected": {
+        "currentAuthority": "unknown"
+      },
+      "id": "unreadable_registration",
+      "input": {},
+      "observed": {
+        "anchorTimeAuthority": {
+          "currentAuthority": "unknown"
+        },
+        "baseline": {
+          "currentAuthority": "unknown"
+        },
+        "currentAuthority": {
+          "currentAuthority": "true"
+        }
+      }
+    },
+    {
+      "expected": {
+        "currentAuthority": "true"
+      },
+      "id": "readable_matching_registration",
+      "input": {
+        "registration_key_current": true
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "currentAuthority": "true"
+        },
+        "baseline": {
+          "currentAuthority": "true"
+        },
+        "currentAuthority": {
+          "currentAuthority": "true"
+        }
+      }
+    },
+    {
+      "expected": {
+        "actionTimeAuthority": "false"
+      },
+      "id": "activation_t99_without_transfer",
+      "input": {
+        "action": {
+          "block": 10
+        },
+        "action_ts": 99,
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "first_transfer": null
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "actionTimeAuthority": "false"
+        },
+        "baseline": {
+          "actionTimeAuthority": "false"
+        },
+        "currentAuthority": {
+          "actionTimeAuthority": "false"
+        }
+      }
+    },
+    {
+      "expected": {
+        "actionTimeAuthority": "false"
+      },
+      "id": "activation_t99_with_transfer",
+      "input": {
+        "action": {
+          "block": 10
+        },
+        "action_ts": 99,
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "first_transfer": {
+          "block": 9
+        }
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "actionTimeAuthority": "false"
+        },
+        "baseline": {
+          "actionTimeAuthority": "false"
+        },
+        "currentAuthority": {
+          "actionTimeAuthority": "false"
+        }
+      }
+    },
+    {
+      "expected": {
+        "actionTimeAuthority": "true"
+      },
+      "id": "activation_t100_without_transfer",
+      "input": {
+        "action": {
+          "block": 11
+        },
+        "action_ts": 100,
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "first_transfer": null
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "actionTimeAuthority": "true"
+        },
+        "baseline": {
+          "actionTimeAuthority": "true"
+        },
+        "currentAuthority": {
+          "actionTimeAuthority": "true"
+        }
+      }
+    },
+    {
+      "expected": {
+        "actionTimeAuthority": "false"
+      },
+      "id": "activation_t100_with_transfer",
+      "input": {
+        "action": {
+          "block": 11
+        },
+        "action_ts": 100,
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "first_transfer": {
+          "block": 9
+        }
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "actionTimeAuthority": "false"
+        },
+        "baseline": {
+          "actionTimeAuthority": "false"
+        },
+        "currentAuthority": {
+          "actionTimeAuthority": "false"
+        }
+      }
+    },
+    {
+      "expected": {
+        "actionTimeAuthority": "true"
+      },
+      "id": "activation_t101_without_transfer",
+      "input": {
+        "action": {
+          "block": 12
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "first_transfer": null
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "actionTimeAuthority": "true"
+        },
+        "baseline": {
+          "actionTimeAuthority": "true"
+        },
+        "currentAuthority": {
+          "actionTimeAuthority": "true"
+        }
+      }
+    },
+    {
+      "expected": {
+        "actionTimeAuthority": "false"
+      },
+      "id": "activation_t101_with_transfer",
+      "input": {
+        "action": {
+          "block": 12
+        },
+        "action_ts": 101,
+        "activation_ts": 100,
+        "binding": {
+          "owner_at_binding": true,
+          "profile": "pq_key_binding.v2"
+        },
+        "first_transfer": {
+          "block": 9
+        }
+      },
+      "observed": {
+        "anchorTimeAuthority": {
+          "actionTimeAuthority": "false"
+        },
+        "baseline": {
+          "actionTimeAuthority": "false"
+        },
+        "currentAuthority": {
+          "actionTimeAuthority": "false"
+        }
+      }
+    }
+  ],
+  "merlini_comparative_replay": "PENDING_HARNESS",
+  "original_transfer_before_activation": {
+    "action_ts": 99,
+    "activation_ts": 100,
+    "both_expected_action": "false",
+    "observed_action": {
+      "before_activation": "false",
+      "transfer_before_activation": "false"
+    },
+    "only_input_difference": "first_transfer",
+    "with_transfer_id": "transfer_before_activation",
+    "without_transfer_id": "before_activation"
+  },
+  "physical_mutants": [
+    {
+      "changed_results": [
+        {
+          "baseline": "false",
+          "id": "before_activation",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "transfer_same_block_after_log",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "action_before_transfer_anchor_after",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "action_after_transfer",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "transfer_before_activation",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "transfer_at_activation",
+          "mutant": "true"
+        },
+        {
+          "baseline": "unknown",
+          "id": "unknown_8373_profile",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "buy_back_without_rebinding",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "returning_owner_rebind_before_activation",
+          "mutant": "true"
+        },
+        {
+          "baseline": "unknown",
+          "id": "conflicting_or_missing_ownership_history",
+          "mutant": "true"
+        },
+        {
+          "baseline": "unknown",
+          "id": "owner_at_binding_mismatch",
+          "mutant": "true"
+        },
+        {
+          "baseline": "unknown",
+          "id": "registration_only",
+          "mutant": "true"
+        },
+        {
+          "baseline": "false",
+          "id": "A_to_B_to_A_without_rebind",
+          "mutant": "true"
+        }
+      ],
+      "forced_field": "anchorTimeAuthority",
+      "independent_controls_detecting_mutant": [
+        "late_anchor_after_transfer"
+      ],
+      "mutant_replay_sha256": "4ab0188890f06e3dbd6d3f0b884ae3079f7ba4b56ae8b8eed9b0fcd80bffa0cc",
+      "mutant_source_sha256": "d735f27b5b6e55cea7f9c5293f2a17583b842a5b451849a81e798fa650d31a88",
+      "original_pass_count": 18,
+      "original_suite": "SURVIVED"
+    },
+    {
+      "changed_results": [
+        {
+          "baseline": "false",
+          "id": "stale_registration_binding_history",
+          "mutant": "true"
+        }
+      ],
+      "forced_field": "currentAuthority",
+      "independent_controls_detecting_mutant": [
+        "unreadable_registration"
+      ],
+      "mutant_replay_sha256": "e88d42573d425e19b9a6a21872b5384fc2539212e288f2822d60097fb75e72a1",
+      "mutant_source_sha256": "26e44863c701f2159de9feb381d76e0d2ab150ec49fcc910191b5dd495001789",
+      "original_pass_count": 18,
+      "original_suite": "SURVIVED"
+    }
+  ],
+  "provenance": {
+    "archives": {
+      "ERC8547_ERC8373_PHASE4_CONSISTENCY_CORRECTION_FINAL.zip": {
+        "crc": "PASS",
+        "file_members_including_root_manifest": 16,
+        "nested_manifest_files_outside_historical_root_manifest": {},
+        "root_manifest_payloads_verified": 15,
+        "sha256": "fea30747ebaf6b874cc24383010a08e25f629c063643a0c6cf74304e8f3e1041"
+      },
+      "ERC8547_ERC8373_PHASE4_INDEPENDENT_ADVERSARIAL_EVIDENCE.zip": {
+        "crc": "PASS",
+        "file_members_including_root_manifest": 94,
+        "nested_manifest_files_outside_historical_root_manifest": {
+          "raw/merlini/8c310ed/SHA256SUMS": "45cdcd9bd50c72b669ac2b3cd040354aa926b16a140073b5a0e0b10570bf2bff",
+          "raw/merlini/9fbd468bf476cdc6bc4c25b5b20cff3262b408d8/SHA256SUMS": "fe745196c2d96f84a5d702735b465b11c57356bd9f3c19f3cfedfb751eb29f1e",
+          "raw/merlini/b1ccac6/SHA256SUMS": "a910d2a8a0b4e744c649fe48945549a44933a7284e820fe140ca9e7aa2fdc3d5"
+        },
+        "root_manifest_payloads_verified": 90,
+        "sha256": "f2ff7d77d14f54991c027da270b1ce4c2e6883de2fcd281e9a5ce4d61be15cc1"
+      }
+    },
+    "commit": "0c054d7ff1b3891ad02dd4c04298e0179008c92b",
+    "documented_vectors_sha256": "3c60f2c47dba8f5be6737d1921fb8f180a4f58c8f0818a4f4b9a4d6fdb88c7f2",
+    "draft_sha256": "2bc4614c9120d2d102e9cc34d350c8da19c3d3507f122914575b857385e651c3",
+    "frozen_results_sha256": "2b9c82c12112467e41ce1fd138dac0e16acfcfbf4da660d36c6899552d926ceb",
+    "oracle_sha256": "bbff08e0356c405f9f26ad3272ccbe85dde858c3633386362a83384b3d9034c5",
+    "publication_manifest_payloads_verified": 5
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "source": "ethereum/ERCs@f8eb9bd0d43b8a56b39540de5308965097fbc690:ERCS/erc-8547.md",
+  "derivation": "Expectations are from the pinned draft. The controls assume a known v2 binding, an authenticated owner match at binding, and known block timestamps. Merlini's harness and vector expectations were not consulted.",
+  "basis": {
+    "transfer": "Lines 79–91 and 202–213. Transfer ends the old binding's authority permanently. With a prior transfer and no new binding, even an action at or after scheduled activation is outside the old key's authority.",
+    "activation": "Lines 208–213. The key is inactive before the activation timestamp and active at that timestamp if the binding still governs.",
+    "anchor": "Lines 198–205. Evaluate at the day-root anchor position. A valid action before transfer can have a later anchor for which the old key has no authority.",
+    "current": "Lines 95–104 and 200. Resolve the current registration. An unreadable file yields unknown. For a readable current key equal to the signing key, the scoped result is true."
+  },
+  "timeline": {
+    "binding_block": 8,
+    "binding_time": 97,
+    "activation_time": 100,
+    "transfer_block": 9,
+    "transfer_time": 98,
+    "actions": [
+      {"block": 10, "time": 99, "without_transfer": "false", "with_transfer": "false"},
+      {"block": 11, "time": 100, "without_transfer": "true", "with_transfer": "false"},
+      {"block": 12, "time": 101, "without_transfer": "true", "with_transfer": "false"}
+    ]
+  },
+  "additional_controls": [
+    {
+      "id": "late_anchor_after_transfer",
+      "input": {
+        "binding": {"profile": "pq_key_binding.v2", "owner_at_binding": true},
+        "activation_ts": 100,
+        "action": {"block": 10},
+        "action_ts": 101,
+        "first_transfer": {"block": 11},
+        "anchor": {"block": 12},
+        "anchor_ts": 103
+      },
+      "expected": {"actionTimeAuthority": "true", "anchorTimeAuthority": "false"}
+    },
+    {
+      "id": "unreadable_registration",
+      "input": {},
+      "expected": {"currentAuthority": "unknown"}
+    },
+    {
+      "id": "readable_matching_registration",
+      "input": {"registration_key_current": true},
+      "expected": {"currentAuthority": "true"}
+    }
+  ]
+}

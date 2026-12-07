@@ -1,0 +1,163 @@
+{
+  "actual_comparator_probes_passed": 250,
+  "archives": {
+    "ERC8547_ERC8373_PHASE4_CONSISTENCY_CORRECTION.zip": {
+      "crc": "PASS",
+      "historical_nested_manifests_bound_by_zip_digest": [],
+      "manifest_payloads": 16,
+      "sha256": "8c1d4f7db1a0e35385621c05234042c93f1daddfb525d62890affba401192ff4",
+      "size": 25339
+    },
+    "ERC8547_ERC8373_PHASE4_CONSISTENCY_CORRECTION_FINAL.zip": {
+      "crc": "PASS",
+      "historical_nested_manifests_bound_by_zip_digest": [],
+      "manifest_payloads": 15,
+      "published_commit": "0c054d7ff1b3891ad02dd4c04298e0179008c92b",
+      "same_as_git_blob": true,
+      "sha256": "fea30747ebaf6b874cc24383010a08e25f629c063643a0c6cf74304e8f3e1041",
+      "size": 20691
+    },
+    "ERC8547_ERC8373_PHASE4_INDEPENDENT_ADVERSARIAL_EVIDENCE.zip": {
+      "crc": "PASS",
+      "historical_nested_manifests_bound_by_zip_digest": [
+        "raw/merlini/8c310ed/SHA256SUMS",
+        "raw/merlini/9fbd468bf476cdc6bc4c25b5b20cff3262b408d8/SHA256SUMS",
+        "raw/merlini/b1ccac6/SHA256SUMS"
+      ],
+      "manifest_payloads": 90,
+      "published_commit": "0c054d7ff1b3891ad02dd4c04298e0179008c92b",
+      "same_as_git_blob": true,
+      "sha256": "f2ff7d77d14f54991c027da270b1ce4c2e6883de2fcd281e9a5ce4d61be15cc1",
+      "size": 350436
+    },
+    "ERC8547_PHASE4_CORPUS_CORRECTION_V2_LOCAL.zip": {
+      "crc": "PASS",
+      "historical_nested_manifests_bound_by_zip_digest": [],
+      "manifest_payloads": 814,
+      "sha256": "6fadb66e39ccde8bdbd815692f5fb5d7d673abd4391cc356ea7d7e989cb3f7cf",
+      "size": 834269
+    },
+    "ERC8547_PHASE4_MERLINI_COMPARATIVE_REPLAY_LOCAL.zip": {
+      "crc": "PASS",
+      "historical_nested_manifests_bound_by_zip_digest": [],
+      "manifest_payloads": 72,
+      "sha256": "3ca491e0dfa9a13ff319c1e5435c59c762540e2727ddc4be98b92290ad9dde45",
+      "size": 158204
+    }
+  },
+  "comparative": {
+    "adapter_sha256": "ad664097b2f325bea3282a57765107c42d9e19030ac3a94c707f994d86d53740",
+    "assertions": 24,
+    "external_corpus_sha256": "ef1f5c7133ff4cacfdc5a029eb232eece069d24aab5982afe4507c342699563a",
+    "frozen_independent_baseline_and_matrix_sha_equal": true,
+    "ids": [
+      "act-before-activation",
+      "act-at-activation",
+      "act-after-activation",
+      "anchor-before-activation",
+      "anchor-after-activation",
+      "control-no-activated-at",
+      "binder-not-owner",
+      "transfer-pre-activation-before-transfer",
+      "transfer-pre-activation-after-transfer",
+      "transfer-pre-activation-new-owner-key",
+      "transfer-post-activation-before",
+      "transfer-post-activation-late-anchor-no-new-key",
+      "transfer-post-activation-late-anchor-new-key",
+      "transfer-then-new-owner-rebinds-same-key-gap",
+      "transfer-then-new-owner-rebinds-same-key-after",
+      "transfer-back-to-original-owner",
+      "returning-owner-rebinds"
+    ],
+    "selection_assumption": "latest supplied binding of the tested key anchored by each query timestamp; explicit reference per query",
+    "time_projection": "timestamp only; no same-second transaction/log ordering"
+  },
+  "exact_frozen_ids": 74,
+  "interval": {
+    "classification": "SURVIVED_UNTESTED_LOCAL_POLICY",
+    "draft_sha256": "2bc4614c9120d2d102e9cc34d350c8da19c3d3507f122914575b857385e651c3",
+    "draft_source": "ethereum/ERCs f8eb9bd0d43b8a56b39540de5308965097fbc690 ERCS/erc-8547.md",
+    "mutant": "reversed_interval_check",
+    "result": "UNSPECIFIED_MALFORMED_INTERVAL_HANDLING"
+  },
+  "negative_controls": [
+    {
+      "command": [
+        "-B",
+        "run_campaign.py",
+        "published-freeze"
+      ],
+      "cwd": "assertion_removed",
+      "diagnostic": "Prefrozen input changed: VECTORS.json",
+      "exit_code": 1,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-LATE-ANCHOR",
+      "gate": "published-freeze",
+      "probe": "assertion_removed",
+      "stderr_sha256": "1489d56cb61c8caeca29664a675b8c8561f31cb20fe9d5e51e9bb2d2f70580cb"
+    },
+    {
+      "command": [
+        "-B",
+        "run_campaign.py",
+        "scratch-repinned"
+      ],
+      "cwd": "assertion_removed",
+      "diagnostic": "A-LATE-ANCHOR returned unexpected fields",
+      "exit_code": 1,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-LATE-ANCHOR",
+      "gate": "scratch-repinned",
+      "probe": "assertion_removed",
+      "stderr_sha256": "72e0faa0746128fdf7426507125748b2f841cb700fbddadc467f30d5946a3b1f"
+    },
+    {
+      "command": [
+        "-B",
+        "run_campaign.py",
+        "published-freeze"
+      ],
+      "cwd": "incorrect_expectation",
+      "diagnostic": "Prefrozen input changed: VECTORS.json",
+      "exit_code": 1,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-LATE-ANCHOR",
+      "gate": "published-freeze",
+      "probe": "incorrect_expectation",
+      "stderr_sha256": "c7108e3143004ddd9133dfe35b18c56bec8fffb76ee53b2ae7c6d51a5eafc5fe"
+    },
+    {
+      "command": [
+        "-B",
+        "run_campaign.py",
+        "scratch-repinned"
+      ],
+      "cwd": "incorrect_expectation",
+      "diagnostic": "'fixture': 'A-LATE-ANCHOR', 'field': 'anchorTimeAuthority', 'expected': 'true', 'observed': 'false'",
+      "exit_code": 1,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-LATE-ANCHOR",
+      "gate": "scratch-repinned",
+      "probe": "incorrect_expectation",
+      "stderr_sha256": "106673cc9cca90bdfd01531036102e5530ef66a70f6cc24a77b26fc2b4e0b95f"
+    },
+    {
+      "independent_comparison_probe_rejected": true,
+      "missed_probes": [
+        {
+          "actual_comparator_failures": [],
+          "detected": false,
+          "field": "anchorTimeAuthority",
+          "fixture": "A-LATE-ANCHOR",
+          "probe_value": "false-audit-probe"
+        }
+      ],
+      "probe": "comparison_skipped_in_runner",
+      "scratch_runner_sha256": "8dcde9e2b478d4388509af7611e33e2cc508732483caa81033c93db237eeac7e",
+      "ungated_clean_comparison_accepted": true
+    }
+  ],
+  "production": "HOLD",
+  "runner_source_sha256": "9f0a91b88f15c4029a229c05bd412b6e5216e535a6b83808fef603c47bb009b5",
+  "verdict": "READY_FOR_SCOPED_PUBLICATION_WITH_AUDIT_ADDENDUM"
+}

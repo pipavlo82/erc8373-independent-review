@@ -1,0 +1,3621 @@
+{
+  "gates": {
+    "baseline": {
+      "failures": [],
+      "verdict": "ACCEPT"
+    },
+    "duplicate_documented_id": {
+      "diagnostic": "Duplicate documented vector ID",
+      "verdict": "REJECT"
+    },
+    "duplicate_executed_id": {
+      "diagnostic": "Duplicate executed vector ID",
+      "verdict": "REJECT"
+    },
+    "extra_observed_field": {
+      "diagnostic": "A-ACTIVE returned unexpected fields",
+      "verdict": "REJECT"
+    },
+    "missing_executed_id": {
+      "diagnostic": "Documented and executed vector IDs or execution order differ",
+      "verdict": "REJECT"
+    },
+    "missing_observed_field": {
+      "diagnostic": "A-ACTIVE returned unexpected fields",
+      "verdict": "REJECT"
+    },
+    "renamed_id_same_count": {
+      "diagnostic": "Documented and executed vector IDs or execution order differ",
+      "verdict": "REJECT"
+    },
+    "reordered_ids": {
+      "diagnostic": "Documented and executed vector IDs or execution order differ",
+      "verdict": "REJECT"
+    },
+    "unexpected_executed_id": {
+      "diagnostic": "Documented and executed vector IDs or execution order differ",
+      "verdict": "REJECT"
+    }
+  },
+  "single_field_probes": [
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-ACTIVE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-ACTIVE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-ACTIVE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-ACTIVE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-ACTIVE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-ACTIVE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-ACTIVE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-ACTIVE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-ACTIVE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-ACTIVE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-ACTIVE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-ACTIVE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BEFORE",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-BEFORE",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BEFORE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-BEFORE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BEFORE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-BEFORE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-BEFORE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-BEFORE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-BEFORE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-BEFORE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-BEFORE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-BEFORE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-ANCHOR-BEFORE",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-ANCHOR-BEFORE",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-ANCHOR-BEFORE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-ANCHOR-BEFORE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-ANCHOR-BEFORE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-ANCHOR-BEFORE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-PRE-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-PRE-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-PRE-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-PRE-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-PRE-LOG",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-PRE-LOG",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-PRE-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-PRE-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-PRE-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-PRE-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-PRE-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-PRE-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-LATE-ANCHOR",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-LATE-ANCHOR",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-LATE-ANCHOR",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-LATE-ANCHOR",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-LATE-ANCHOR",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-LATE-ANCHOR",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-AT-TRANSFER",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-AT-TRANSFER",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-AT-TRANSFER",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-AT-TRANSFER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-AT-TRANSFER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-AT-TRANSFER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-AFTER-LOG",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-AFTER-LOG",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-AFTER-LOG",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-AFTER-LOG",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-AFTER-LOG",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-AFTER-LOG",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-AFTER-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-AFTER-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-AFTER-LOG",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-EARLY-TRANSFER",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-EARLY-TRANSFER",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-EARLY-TRANSFER",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-EARLY-TRANSFER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-EARLY-TRANSFER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-EARLY-TRANSFER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-BIND-OWNER-MISMATCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-BIND-OWNER-MISMATCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-BIND-OWNER-MISMATCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-BIND-OWNER-MISMATCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-BIND-OWNER-MISMATCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-BIND-OWNER-MISMATCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-BIND-KEY-MISMATCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-BIND-KEY-MISMATCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-BIND-KEY-MISMATCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-BIND-KEY-MISMATCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-BIND-KEY-MISMATCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-BIND-KEY-MISMATCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-UNKNOWN-PROFILE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-UNKNOWN-PROFILE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-UNKNOWN-PROFILE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-UNKNOWN-PROFILE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-UNKNOWN-PROFILE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-UNKNOWN-PROFILE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-REGISTRATION-ONLY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-REGISTRATION-ONLY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-REGISTRATION-ONLY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-REGISTRATION-ONLY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-REGISTRATION-ONLY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-REGISTRATION-ONLY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-BEFORE-BINDING",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-BEFORE-BINDING",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-BEFORE-BINDING",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-BEFORE-BINDING",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-BEFORE-BINDING",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-BEFORE-BINDING",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-MISSING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-MISSING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-MISSING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-MISSING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "historicalAttribution",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-MISSING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-MISSING-HISTORY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-COMPETING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-COMPETING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-COMPETING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-COMPETING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "historicalAttribution",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-COMPETING-HISTORY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-COMPETING-HISTORY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-SAME-POSITION-CHAIN",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-SAME-POSITION-CHAIN",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-SAME-POSITION-CHAIN",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-SAME-POSITION-CHAIN",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "historicalAttribution",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-SAME-POSITION-CHAIN",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-SAME-POSITION-CHAIN",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-BROKEN-LINK",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-BROKEN-LINK",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-BROKEN-LINK",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-BROKEN-LINK",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "historicalAttribution",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-BROKEN-LINK",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-BROKEN-LINK",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-WRONG-EPOCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-WRONG-EPOCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-WRONG-EPOCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-WRONG-EPOCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-WRONG-EPOCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "integrity",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-WRONG-EPOCH",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-WRONG-OWNER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-WRONG-OWNER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-WRONG-OWNER",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-WRONG-OWNER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "historicalAttribution",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-WRONG-OWNER",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-WRONG-OWNER",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-INVALID-SIGNATURE-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-INVALID-SIGNATURE-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-INVALID-SIGNATURE-FACT",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-INVALID-SIGNATURE-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-INVALID-SIGNATURE-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "integrity",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-INVALID-SIGNATURE-FACT",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-INVALID-ROOT-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-INVALID-ROOT-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-INVALID-ROOT-FACT",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-INVALID-ROOT-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-INVALID-ROOT-FACT",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "integrity",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-INVALID-ROOT-FACT",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-CURRENT-UNREADABLE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-CURRENT-UNREADABLE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-CURRENT-UNREADABLE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-CURRENT-UNREADABLE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-CURRENT-UNREADABLE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-CURRENT-UNREADABLE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-CURRENT-STALE-URI",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-CURRENT-STALE-URI",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-CURRENT-STALE-URI",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-CURRENT-STALE-URI",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-CURRENT-STALE-URI",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-CURRENT-STALE-URI",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-CURRENT-OTHER-KEY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-CURRENT-OTHER-KEY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-CURRENT-OTHER-KEY",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-CURRENT-OTHER-KEY",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-CURRENT-OTHER-KEY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-CURRENT-OTHER-KEY",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-RETURN-OLD",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-RETURN-OLD",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-OLD",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-RETURN-OLD",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-RETURN-OLD",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-RETURN-OLD",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-RETURN-OLD",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-RETURN-OLD-REF",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-RETURN-OLD-REF",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-RETURN-OLD-REF",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-RETURN-OLD-REF",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-RETURN-OLD-REF",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-RETURN-OLD-REF",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-NEW",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-RETURN-NEW",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-NEW",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-RETURN-NEW",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-NEW",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-RETURN-NEW",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-RETURN-NEW",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-RETURN-NEW",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-RETURN-NEW",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-RETURN-NEW",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-RETURN-NEW",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-RETURN-NEW",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-RETURN-NEW-PRE",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-RETURN-NEW-PRE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-RETURN-NEW-PRE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-RETURN-NEW-PRE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-RETURN-NEW-PRE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-RETURN-NEW-PRE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-MID-EPOCH",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-MID-EPOCH",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-MID-EPOCH",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-MID-EPOCH",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-MID-EPOCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-MID-EPOCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-MID-EPOCH",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-REVOCATION",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-REVOCATION",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-REVOCATION",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-REVOCATION",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-REVOCATION",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-REVOCATION",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-REVOCATION",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-REVOCATION",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-REVOCATION",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-REVOCATION",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-REVOCATION",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-REVOCATION",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-COMPLETE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-COMPLETE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-COMPLETE",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-COMPLETE",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "C-MISSING",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-MISSING",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ],
+          "field": "missing",
+          "fixture": "C-MISSING",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-MISSING",
+      "probe_value": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-EMPTY-CHECKED",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-EMPTY-CHECKED",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-EMPTY-CHECKED",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-EMPTY-CHECKED",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-UNCHECKED",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-UNCHECKED",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-UNCHECKED",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-UNCHECKED",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-UNAVAILABLE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-UNAVAILABLE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-UNAVAILABLE",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-UNAVAILABLE",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-PARTIAL-CLEAN",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-PARTIAL-CLEAN",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-PARTIAL-CLEAN",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-PARTIAL-CLEAN",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "C-PARTIAL-MISSING",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-PARTIAL-MISSING",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ],
+          "field": "missing",
+          "fixture": "C-PARTIAL-MISSING",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-PARTIAL-MISSING",
+      "probe_value": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-WRONG-SOURCE",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-WRONG-SOURCE",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-WRONG-SOURCE",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-WRONG-SOURCE",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-OTHER-CHAIN",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-OTHER-CHAIN",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-OTHER-CHAIN",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-OTHER-CHAIN",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-OTHER-KIND",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-OTHER-KIND",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-OTHER-KIND",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-OTHER-KIND",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-OTHER-WALLET",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-OTHER-WALLET",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-OTHER-WALLET",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-OTHER-WALLET",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-BEFORE-RANGE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-BEFORE-RANGE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-BEFORE-RANGE",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-BEFORE-RANGE",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-AT-END",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-AT-END",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-AT-END",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-AT-END",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-MIXED-INTERVAL",
+          "observed": "unknown-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-MIXED-INTERVAL",
+      "probe_value": "unknown-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-MIXED-INTERVAL",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-MIXED-INTERVAL",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-EXCLUDED",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-EXCLUDED",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-EXCLUDED",
+          "observed": [
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-EXCLUDED",
+      "probe_value": [
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "C-MISSING-DISTINCT",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "C-MISSING-DISTINCT",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "0x2222222222222222222222222222222222222222222222222222222222222222"
+          ],
+          "field": "missing",
+          "fixture": "C-MISSING-DISTINCT",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "0x2222222222222222222222222222222222222222222222222222222222222222",
+            "audit-probe"
+          ]
+        }
+      ],
+      "detected": true,
+      "field": "missing",
+      "fixture": "C-MISSING-DISTINCT",
+      "probe_value": [
+        "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "audit-probe"
+      ]
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "actionTimeAuthority",
+      "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "anchorTimeAuthority",
+      "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "false-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "completeness",
+      "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+      "probe_value": "false-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "currentAuthority",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "currentAuthority",
+      "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "historicalAttribution",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "historicalAttribution",
+      "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "true",
+          "field": "integrity",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "true-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "integrity",
+      "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+      "probe_value": "true-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d",
+          "field": "digest",
+          "fixture": "L-V1",
+          "observed": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "digest",
+      "fixture": "L-V1",
+      "probe_value": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970",
+          "field": "digest",
+          "fixture": "L-V2",
+          "observed": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "digest",
+      "fixture": "L-V2",
+      "probe_value": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-MESSAGE",
+          "observed": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "digest",
+      "fixture": "L-V2-OTHER-MESSAGE",
+      "probe_value": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-SIG",
+          "observed": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "digest",
+      "fixture": "L-V2-OTHER-SIG",
+      "probe_value": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": null,
+          "field": "digest",
+          "fixture": "L-UNKNOWN",
+          "observed": "audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "digest",
+      "fixture": "L-UNKNOWN",
+      "probe_value": "audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "f2ee15ea639b73fa3db9b34a245bdfa015c260c598b211bf05a1ecc4b3e3b4f2",
+          "field": "digest",
+          "fixture": "L-TREE-EMPTY",
+          "observed": "f2ee15ea639b73fa3db9b34a245bdfa015c260c598b211bf05a1ecc4b3e3b4f2-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "digest",
+      "fixture": "L-TREE-EMPTY",
+      "probe_value": "f2ee15ea639b73fa3db9b34a245bdfa015c260c598b211bf05a1ecc4b3e3b4f2-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+          "field": "digest",
+          "fixture": "L-TREE-ODD",
+          "observed": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0-audit-probe"
+        }
+      ],
+      "detected": true,
+      "field": "digest",
+      "fixture": "L-TREE-ODD",
+      "probe_value": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0-audit-probe"
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-OK",
+          "observed": false
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-OK",
+      "probe_value": false
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-ODD-CARRY",
+          "observed": false
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-ODD-CARRY",
+      "probe_value": false
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-EMPTY-COUNT",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-EMPTY-COUNT",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-INVALID-INDEX",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-INVALID-INDEX",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-VERSION",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-WRONG-VERSION",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-DIRECTION",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-WRONG-DIRECTION",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-TRUNCATED",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-TRUNCATED",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-EXTRA",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-EXTRA",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-ROOT",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-WRONG-ROOT",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-SIG",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-WRONG-SIG",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-TWO",
+          "observed": false
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-TWO",
+      "probe_value": false
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-SHORT-SIBLING",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "L-PATH-SHORT-SIBLING",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "R-COMMITMENT-OK",
+          "observed": false
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "R-COMMITMENT-OK",
+      "probe_value": false
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "R-COMMITMENT-MISSING",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "R-COMMITMENT-MISSING",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "R-COMMITMENT-WRONG",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "R-COMMITMENT-WRONG",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "R-COMMITMENT-OTHER-BYTES",
+          "observed": true
+        }
+      ],
+      "detected": true,
+      "field": "valid",
+      "fixture": "R-COMMITMENT-OTHER-BYTES",
+      "probe_value": true
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": 100,
+          "field": "response",
+          "fixture": "R-SCALAR-OK",
+          "observed": 101
+        }
+      ],
+      "detected": true,
+      "field": "response",
+      "fixture": "R-SCALAR-OK",
+      "probe_value": 101
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": 0,
+          "field": "response",
+          "fixture": "R-SCALAR-INTEGRITY",
+          "observed": 1
+        }
+      ],
+      "detected": true,
+      "field": "response",
+      "fixture": "R-SCALAR-INTEGRITY",
+      "probe_value": 1
+    },
+    {
+      "actual_comparator_failures": [
+        {
+          "expected": 0,
+          "field": "response",
+          "fixture": "R-SCALAR-RECEIPT",
+          "observed": 1
+        }
+      ],
+      "detected": true,
+      "field": "response",
+      "fixture": "R-SCALAR-RECEIPT",
+      "probe_value": 1
+    }
+  ]
+}

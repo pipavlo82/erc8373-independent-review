@@ -1,0 +1,2317 @@
+{
+  "counts": {
+    "KILLED": 54,
+    "SURVIVED": 1
+  },
+  "matrix_rows_reconstructed": 250,
+  "mutation_rows": [
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-REVOCATION",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-LATE-ANCHOR/anchorTimeAuthority",
+      "id": "anchor_true",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/anchor_true/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/anchor_true/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "6436dd96a2204a540343ca7ae55daad1c1421e92f0b51dea4fb01de76051bdc2",
+        "source_sha256": "6e5631e33cfbf096329816f4022838f1bc3efd2c552b02a349723d1b1894386c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "347a59c19a4e83c8f730655f24b6087cce10072df944a04297c148a5455d61b9"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-CURRENT-UNREADABLE/currentAuthority",
+      "id": "current_true",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/current_true/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/current_true/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "a91e56833fd65f29ff08b9a9225ba81cb121642529b4db6dafb3f1a1af570e48",
+        "source_sha256": "2c7a35e00cfde45da28f56415a423401823e40242adb3bc3938352753d4abada",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "554824546512f6a4139d36d041bb9ccd07cc29a414d72d794c57fe671227096e"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "unknown"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "unknown"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "false"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-EARLY-TRANSFER/actionTimeAuthority",
+      "id": "current_substituted_for_action",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/current_substituted_for_action/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/current_substituted_for_action/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "7b23b282ae48b1f20ab990daf13211663f7bb3a9e0dcb8dc42dc332bf42478b4",
+        "source_sha256": "6e9a8dbcba20c19451f9ae93b37937f461a6158efc8d8d52ab7f89137cdef057",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "630f15cc76431eb0539ff7aae2ff0f024833f04e2fcd0c4a5f0ecabc1b39da2d"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-CURRENT-OTHER-KEY/currentAuthority",
+      "id": "current_wrong_key_true",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/current_wrong_key_true/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/current_wrong_key_true/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "64697200d2e00d104f92e245994dc7356a42feea56782188c8b652b1e74a2818",
+        "source_sha256": "bf935c21170254b5bcd9b6f162137e5662e675d727854fdf4d876a61d05cd51e",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "a235b90779e8d8ec9917824ea53e9c162528359095d721b71767788f8df3f8ec"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-CURRENT-STALE-URI/currentAuthority",
+      "id": "registration_uri_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/registration_uri_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/registration_uri_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "956bfe757b66aead95eeededfefe43f51ff83af6b7cb8b48b749dc3bd0e5e233",
+        "source_sha256": "88b7e16296cde0541a03942f374e134e42b86ccdeecbef16cef2a4bedf99759a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c337b91b9d6e177221c8fa58fd1afc3d69623abb9ceb169587211a2999b79f92"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-BEFORE/actionTimeAuthority",
+      "id": "activation_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/activation_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/activation_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "b8c71498e2af7045abcf3f69a2cc8338643f49bccd188ee52117279a2e53afff",
+        "source_sha256": "0a29f2bb225df533fc0213e225a14be38553cfe521dc6cebc18b74842170aef3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "fc25aee64bc5189970f1e1ba1087fe90c4ee6b55093236d187205237c159d52d"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-ACTIVE",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-NEW",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-REVOCATION",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "false"
+        }
+      ],
+      "designated_assertion": "A-ACTIVE/actionTimeAuthority",
+      "id": "activation_exclusive",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/activation_exclusive/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/activation_exclusive/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "636a14b6f79c0e79115dba84728907d223bc52ea2902d6173965fc75283137a8",
+        "source_sha256": "1504adcb4019a4ccdd089e05c33c647b80d72c01cc6229be1ee29f7fa98d8812",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "f5fdf235c037ed23bc7f836527fed002cfb9880c24e9f30dd6948f3e0f162647"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-BEFORE-BINDING/actionTimeAuthority",
+      "id": "binding_position_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/binding_position_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/binding_position_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "c45faab582128b5bf3f72a3d2618a3966f4af6c9f454d27a5dfbe0fedc50fac9",
+        "source_sha256": "a1d76f4d32252fd3853c698bdfa1427651220b5054f80369a0a91303cc4ac07a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "749fc695c64afd5cdc5b9d42e7e88074b392d3062ae3891cbb5feddf97cbc501"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-BIND-OWNER-MISMATCH/actionTimeAuthority",
+      "id": "binding_owner_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/binding_owner_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/binding_owner_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "0db27de7243698a053ef251c5908b057f091148676d08883b0b9a37a54c71f57",
+        "source_sha256": "2b42ddcae5ae5e778feb0ab41f660a36c8533de0fd921d3b219a3c559e9bea09",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c47d74492ed55d2290b0babadb41cadf7fed225542375ef84e364b5b150d677b"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-BIND-KEY-MISMATCH/actionTimeAuthority",
+      "id": "binding_key_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/binding_key_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/binding_key_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "77be48238e5feeaf90dbbff8248e220596712036f840b1821d14770623e4f703",
+        "source_sha256": "24b5de3bc2f745fb1c73c10e5d6b0b7df186effb0f8bb25c61a6a57012d83387",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "e49613933516c34c5f38ac2146564b4da2b8e41bc5cce7f1e5a2721f094ddfd1"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-UNKNOWN-PROFILE/actionTimeAuthority",
+      "id": "binding_profile_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/binding_profile_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/binding_profile_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "d0dea2944f0d9ea32f13b1c3c7f0847edbdda519482faba58d3a12c281620ebf",
+        "source_sha256": "4f02167bebbca3013e37daa2c34bb67eae5c15aecddc6da36584273dbdfd4aab",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "be6438db3407b0d83df9f0304481ea4ac6ef8480ed4a2b9927ddd8692a981c41"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true"
+        },
+        {
+          "expected": "true",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-NEW",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-NEW",
+          "observed": "false"
+        },
+        {
+          "expected": "true",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "false"
+        }
+      ],
+      "designated_assertion": "A-RETURN-NEW/actionTimeAuthority",
+      "id": "binding_reference_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/binding_reference_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/binding_reference_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "d925190e7a850403c566ed8056be277c62f00e1cb41084355b4d831224238f88",
+        "source_sha256": "e5fdfd3c66029202ae923c937e65b072576971334f13b1c477c834bbdf493a09",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "3432523ccae5623bc353ac4575ca198ab79f0f4830c1eb59cbe6912e698ea551"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "historicalAttribution",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-MISSING-HISTORY/historicalAttribution",
+      "id": "missing_history_accepted",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/missing_history_accepted/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/missing_history_accepted/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "181666f5b7a55186ffcaa76128c683a6385d0df07a684faaae3cc8cb8e587076",
+        "source_sha256": "9d80fac0ed85af566117ed5f5816ea716e581f5d94db19aa1ec2f9894779cbd2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c309264ff1c874adf6328c78b712458705d8696af715cf21c1545e19b3659ba7"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "historicalAttribution",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-SAME-POSITION-CHAIN/historicalAttribution",
+      "id": "competing_history_accepted",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/competing_history_accepted/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/competing_history_accepted/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "f16bac43baa18397bbcf641779f48883fda8f551ecb183e65c3c4cb5afa6226c",
+        "source_sha256": "2e3163848c01e624f5d656473a00ba5fd867c18544cbd027fedaa566fb53a28b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "78eaffe1d6f934e99ef84c3febfec9133aabaad4dbcae55fb8788cdf4040e8bf"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "actionTimeAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "currentAuthority",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "historicalAttribution",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-BROKEN-LINK/historicalAttribution",
+      "id": "broken_history_link",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/broken_history_link/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/broken_history_link/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "dba3412eef4a98d5f162c3d93e5c9294ee2b14a52d68ea20354c9df989665cb1",
+        "source_sha256": "b1990c3f0e71b519bb1045d365319236b3e25b66a3cb1f250b6230ed4b770778",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "47efd9391b580a3cacc84412d6312085cddbfcec9d58d7d973e179fb26cb95dd"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-EARLY-TRANSFER/actionTimeAuthority",
+      "id": "transfer_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/transfer_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/transfer_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "b3c44f3bbde5129335757361a8d5aff3a881013c32c41a426af43617ec38a1f6",
+        "source_sha256": "7ff337c9ead4c59e0b7784710161214f3cacad44f8cad74ffade8b0acb8683d3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "646d35331d179f440df60153a4293d54da61b06baf3a738e7fa27a10371f201e"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-AT-TRANSFER/actionTimeAuthority",
+      "id": "transfer_boundary_exclusive",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/transfer_boundary_exclusive/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/transfer_boundary_exclusive/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "c511dc8bc5f78c66bdee7775970b6ca5f367739da580ed17198bca5f44b3a808",
+        "source_sha256": "56aae51aa28a79c76f30f0f75fa439c1b60c1e017d9c493b25acc5d87d9d7286",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "26ca3ac8cf0cf6326513faf9fcc79eed4522134c2d2fbe2445926b7b8b4338fc"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "actionTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-RETURN-OLD/actionTimeAuthority",
+      "id": "owner_return_revives_binding",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/owner_return_revives_binding/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/owner_return_revives_binding/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "1207a4b69bb969e47729f23e63472528f3d9a3d108e07f750d24d570981680e3",
+        "source_sha256": "3fd860c90755e6745c825658ace2643d181eef41bb607a2fb9de8fadb41dc28b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c5fdb9f6eafb351391f55f3badea7caf8e4db8f4261a59923c3d2151b9fd5828"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "anchorTimeAuthority",
+          "fixture": "A-REVOCATION",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-REVOCATION/anchorTimeAuthority",
+      "id": "revocation_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/revocation_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/revocation_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "d6184b34fa53fe813ebddc7879bfebf96906fdedf2839dfd009c4e6af3721f3e",
+        "source_sha256": "e28451386d21216c8b842b4d9daa992240f5801feb442ea2a861afbdb209571f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "7d113c65648a54c72a02035fda8008a2aea52961aa11507f97f2b9ffa7720e56"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "integrity",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-WRONG-EPOCH/integrity",
+      "id": "ignore_claimed_epoch",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/ignore_claimed_epoch/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/ignore_claimed_epoch/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "1caf629fe15e6e0583e3348876e66f7b4598bdc3c3c3532ee33c506cedddaf41",
+        "source_sha256": "b3a7df97715eb38b5e677fd09d31b55d0b658179f11974bc605e3d57efda0dd0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "4d0777d3bb04085f4aaf894c9c9baca2af2b6c0c0dd8623f8a834cf370da57d6"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "historicalAttribution",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-WRONG-OWNER/historicalAttribution",
+      "id": "attribution_true",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/attribution_true/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/attribution_true/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "7e122eb74d59ad37a2647569c37d0d4f49ee620e7792c09cf48224b486b667a0",
+        "source_sha256": "a22b9aa0069f37b9939a658721b4cb3cc7a468507aea5bf99aa9c3b473d88271",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "26cacee2bb6f04c84a20b9106fe4954c9d7f73ebd74f988297d9dc68279eeaee"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "integrity",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-INVALID-SIGNATURE-FACT/integrity",
+      "id": "ignore_signature_fact",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/ignore_signature_fact/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/ignore_signature_fact/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "aa293fe147f519fdbb8a40228de2127f594729b41041823182af22f23696b42a",
+        "source_sha256": "fdaa440906d3e62873045454d7071f16cd05558c28916d686868ab0c8d518436",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "ece4581c97ae397ad3cacae845b427261a14ec4b2b12c10870f82a71d63a4597"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "integrity",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-INVALID-ROOT-FACT/integrity",
+      "id": "ignore_root_fact",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/ignore_root_fact/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/ignore_root_fact/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "14ec42b79d7aeb386dc09ff1379e78874a79af28312d6b2fcf97d527f7e55c18",
+        "source_sha256": "ea68170ac20696d44fc44715e45df34f21f0febe24643b5ea6d01b58e3ee0d62",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "1a0f9b0d6a52ca3d082020728d6e89335b348996dbb2802f828cb9f0507f601e"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-ACTIVE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-PRE-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-NEW",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-REVOCATION",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "A-COMPLETENESS-INTEGRITY-SEPARATE/completeness",
+      "id": "complete_from_integrity",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/complete_from_integrity/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/complete_from_integrity/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "e2627d0d9eb93761561d8824ea38a75c448a615326a6b1b02649053f613ed26c",
+        "source_sha256": "04e87543ace36bbae7adb2e81c66544d6aa6b114880d378c63710abfad928595",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "2d285513f691c57e0abfb1783b1aa7810cbed1cf9932ee1f8a241566cabdcf83"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "C-MISSING",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "C-PARTIAL-MISSING",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "C-MISSING-DISTINCT",
+          "observed": "true"
+        },
+        {
+          "expected": "false",
+          "field": "completeness",
+          "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "C-MISSING/completeness",
+      "id": "missing_implies_complete",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/missing_implies_complete/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/missing_implies_complete/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "7b07730e46069ddbe688a3ae454a0353931ced0d1e44b35351c15dcdb53a7f58",
+        "source_sha256": "793e8ce7d3a27d6b752977a0f45a29427b1c055d12cc4cbd39f6eb80a2a38986",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "8cfff225946b1f8fb4e1440a1dafa47e85f505a488c064ef4b73f0b212eda24a"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-WRONG-SOURCE",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "C-WRONG-SOURCE/completeness",
+      "id": "source_descriptor_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/source_descriptor_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/source_descriptor_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "546ca08e6b02c4af0456a5c62361f22143c84d0e7ec9d8eaa2c2d06baf19ce6a",
+        "source_sha256": "c0e0372627bd169daf6f45332531d2be9201f7b290ca44cdb18c35e4428cafcb",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "05a805a5c74fd8fb396f44681d16528d64efcb5c41e59b647f1bab353227c6f3"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-ACTIVE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-ANCHOR-BEFORE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-PRE-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-LATE-ANCHOR",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-AT-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-AFTER-LOG",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-EARLY-TRANSFER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BIND-OWNER-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BIND-KEY-MISMATCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-UNKNOWN-PROFILE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-REGISTRATION-ONLY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BEFORE-BINDING",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-MISSING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-COMPETING-HISTORY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-SAME-POSITION-CHAIN",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-BROKEN-LINK",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-WRONG-EPOCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-WRONG-OWNER",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-INVALID-SIGNATURE-FACT",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-INVALID-ROOT-FACT",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-UNREADABLE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-STALE-URI",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-CURRENT-OTHER-KEY",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-OLD",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-OLD-REF",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-NEW",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-RETURN-NEW-PRE",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-MID-EPOCH",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "A-REVOCATION",
+          "observed": "true"
+        },
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-UNCHECKED",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "C-UNCHECKED/completeness",
+      "id": "unchecked_reports_complete",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/unchecked_reports_complete/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/unchecked_reports_complete/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "05f6ae6e780431640f308db0ceb446f8180e99d762e145aa82bc06c2c887b6a9",
+        "source_sha256": "9df639ad3b55014f5139dd5ceea02a7b130ee8e64417ff32a54fb62b2d6645ec",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "87dfda05e3cf0726a179bf080ad68f70d338385bac6f152dc60e7404a0436340"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-UNAVAILABLE",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "C-UNAVAILABLE/completeness",
+      "id": "unavailable_reports_complete",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/unavailable_reports_complete/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/unavailable_reports_complete/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "438bdf743c8dfd8a8d724c517f168995ac161402406b23e8877518220f9bc7c5",
+        "source_sha256": "6f569055365a1f62329ac55beb03d5155418f47572c6b060877dc2eefc04a368",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "b9960a5dbee2a6f1775c78886b24f234e5bb73d4cac831db0b7860d6edce452d"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "unknown",
+          "field": "completeness",
+          "fixture": "C-PARTIAL-CLEAN",
+          "observed": "true"
+        }
+      ],
+      "designated_assertion": "C-PARTIAL-CLEAN/completeness",
+      "id": "partial_reports_complete",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/partial_reports_complete/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/partial_reports_complete/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "9913341dd14f9782f6046b6642d725aa73ca49f57934d3a90e21055a5926db85",
+        "source_sha256": "c84bef0bc554f1e0072c6a19c885f1af14ac0bec92a04a35b847e1908f031f89",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "a6cb2a91d9086d191d439d26deae68b24236aae210d62fb64de8d20168311720"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-OTHER-CHAIN",
+          "observed": "false"
+        },
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-OTHER-CHAIN",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        }
+      ],
+      "designated_assertion": "C-OTHER-CHAIN/completeness",
+      "id": "wrong_chain_counts",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/wrong_chain_counts/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/wrong_chain_counts/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "6f274f9547a124ef2fd8decad81c99f06d452b0e79bf40c9004c5e94556be793",
+        "source_sha256": "9ef6f466f2c81ab6eabe92d3602708f9d4490e342e98259ec429361610782b7a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "6f01820861571f5c07e799f83bf334d1f7b8923c20eace2f65fdb2f8b0103e41"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-OTHER-KIND",
+          "observed": "false"
+        },
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-OTHER-KIND",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        }
+      ],
+      "designated_assertion": "C-OTHER-KIND/completeness",
+      "id": "wrong_kind_counts",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/wrong_kind_counts/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/wrong_kind_counts/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "75b28371430337c9816c96f3381acd052e19fb91cca282113853b0ada4794038",
+        "source_sha256": "066973ef206fe66509c5e74ae9d73ef21b3427e4717afc0081815b44a92809d1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "ca80a244d7bab7ff86a4aceb424546ff1d718dc8e44ba2ba1ea2ef041e2dddd6"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-OTHER-WALLET",
+          "observed": "false"
+        },
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-OTHER-WALLET",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        }
+      ],
+      "designated_assertion": "C-OTHER-WALLET/completeness",
+      "id": "wrong_wallet_counts",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/wrong_wallet_counts/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/wrong_wallet_counts/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "a069185eb4f6b7d04dd68e6999c6f8d9d922469ac679eae268ac5129b4fc2ac8",
+        "source_sha256": "e43c4bd0a63a72a5641cee52441e09d359b38734e918f70dbc88bda6914340a2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "9fad70339b5901246e30f212e35b7374e81500d803c6a7639dc5356f86b40a9b"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-BEFORE-RANGE",
+          "observed": "false"
+        },
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-BEFORE-RANGE",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        },
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-AT-END",
+          "observed": "false"
+        },
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-AT-END",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        }
+      ],
+      "designated_assertion": "C-BEFORE-RANGE/completeness",
+      "id": "coverage_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/coverage_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/coverage_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "d3911c665880212777004df204eefae7f8207470a1fc864545cf2cd50c231e07",
+        "source_sha256": "3dda5c4df7bf8400d8cbce4c81ed1c7b78d78b11cd9d9de27ef7fefeeac4bbea",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "3136a83431a3155b0452cc7c8fb832e368e32bc71b83cda1a4106303474aa085"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-AT-END",
+          "observed": "false"
+        },
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-AT-END",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        }
+      ],
+      "designated_assertion": "C-AT-END/completeness",
+      "id": "coverage_end_inclusive",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/coverage_end_inclusive/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/coverage_end_inclusive/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "60e7e446622ea534497885376d397ef657e53a2035b9e0421c28f538cad0d88b",
+        "source_sha256": "b582f485c11b04bace4905f50e21abf771577b9c00efd3831b72b5ec15254a21",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "ee59d6b5eede22389e235b4c30d2a3b8e860efe9a75d8ecae19320736d41fc62"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "true",
+          "field": "completeness",
+          "fixture": "C-EXCLUDED",
+          "observed": "false"
+        },
+        {
+          "expected": [],
+          "field": "missing",
+          "fixture": "C-EXCLUDED",
+          "observed": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        }
+      ],
+      "designated_assertion": "C-EXCLUDED/completeness",
+      "id": "exclusions_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/exclusions_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/exclusions_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "29a86f258e6c395076413c3608557be78234fe7ab241982718efde3a55d10b36",
+        "source_sha256": "f1e01d32e178fca7843a9a11179422c408457485a30456952b37384c774146bd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "790fefd20501b9b8a03ec3839e3dff58561821f24952acf047c75905c249b8a9"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": [
+            "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "0x2222222222222222222222222222222222222222222222222222222222222222"
+          ],
+          "field": "missing",
+          "fixture": "C-MISSING-DISTINCT",
+          "observed": [
+            "0x2222222222222222222222222222222222222222222222222222222222222222",
+            "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "0x1111111111111111111111111111111111111111111111111111111111111111"
+          ]
+        }
+      ],
+      "designated_assertion": "C-MISSING-DISTINCT/missing",
+      "id": "missing_list_not_canonical",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/missing_list_not_canonical/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/missing_list_not_canonical/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "081c0929a8fa2332e80d8f6dc00778981c4bb7b67e7ed33968a7bc57915848d8",
+        "source_sha256": "974734c62521c7d56080eab2792fd6dacfaa34a60808159529fa537898b5c8d5",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "7e4ada7d25dd65b7263e3107a5d0a78d6a3d34612ff7d07ef37af6f66806696c"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d",
+          "field": "digest",
+          "fixture": "L-V1",
+          "observed": "ab6b70bf510bfeb7a33f9c61b90657f7c7503e209475f2610cd33642ba9492ef"
+        }
+      ],
+      "designated_assertion": "L-V1/digest",
+      "id": "v1_domain_wrong",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/v1_domain_wrong/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/v1_domain_wrong/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "fe8097618956955bbdc35c5ae79b61d6ee78764c1ced8fdcfaa885980e6c6531",
+        "source_sha256": "8240b308ddf89f51718ecae7525b673db233d172fab2b30e79692a20f9cf2ed9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "238018558be0e135f06cb7cb77fc921e76fe6c565af176f3286f7d4d485f8529"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d",
+          "field": "digest",
+          "fixture": "L-V1",
+          "observed": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970"
+        },
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-VERSION",
+          "observed": true
+        }
+      ],
+      "designated_assertion": "L-V1/digest",
+      "id": "historical_v1_routed_to_v2",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/historical_v1_routed_to_v2/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/historical_v1_routed_to_v2/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "79f4e7b607bb8349af9fd31e0446b5aa4b784d48c436287a169898c81d85f644",
+        "source_sha256": "75ceb635c15568a02d03c1ebfecde98b6893ca8cd1d2867498d374c429da613f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "f12a3a1d8c571036f70f211878c9d43d5d927c39e18c0d9ab11ea0c59ff341c6"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970",
+          "field": "digest",
+          "fixture": "L-V2",
+          "observed": "2d6b59074e9479370e84cc5b82268fd2506e59850583571d0a5671f7958eb09b"
+        },
+        {
+          "expected": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-MESSAGE",
+          "observed": "278a7b02fcd30dede9359b9f611cc56a792ae2e81ded8c866fadbb4dc423eef7"
+        },
+        {
+          "expected": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-SIG",
+          "observed": "c14d7578dcc46037105e1f3ca298e4d083edf07ea323209923769782897c8126"
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-OK",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-ODD-CARRY",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-TWO",
+          "observed": false
+        }
+      ],
+      "designated_assertion": "L-V2/digest",
+      "id": "v2_domain_wrong",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/v2_domain_wrong/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/v2_domain_wrong/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "ad0c3b2a825429b080c1137e742da7c1779d5041c31cf80fc3ad66037e5268bd",
+        "source_sha256": "f1f226b025a923c7c6c677d7ac3a94b90d6339fe52f0fef977639b0f167d6365",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "909e19520454029c72a33413f943a58b6eeb3d58474f159f5f48dc2d12be72b3"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970",
+          "field": "digest",
+          "fixture": "L-V2",
+          "observed": "a0aeb831f47567eee77430b8f632ca01b24864db382f965a374d67e47a335cfa"
+        },
+        {
+          "expected": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-MESSAGE",
+          "observed": "b9e157bb849588ad0524b8f099752cc79846c91d964b02b86060f41ddc645043"
+        },
+        {
+          "expected": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-SIG",
+          "observed": "a0aeb831f47567eee77430b8f632ca01b24864db382f965a374d67e47a335cfa"
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-OK",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-ODD-CARRY",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-TWO",
+          "observed": false
+        }
+      ],
+      "designated_assertion": "L-V2/digest",
+      "id": "v2_signature_omitted",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/v2_signature_omitted/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/v2_signature_omitted/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "dd57bf514db0a3fa7eaa26c125dcb888a910619c8a10540b2051b138ed823a16",
+        "source_sha256": "a036fe18df92fd18f2c7f5cc6ad0cb24a0b0ad671e8e349a2d84093f7177ff68",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "9027fe12309a111af2798f8a73955c0de34e0f76d024cc992defba0fd6b8852f"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970",
+          "field": "digest",
+          "fixture": "L-V2",
+          "observed": "e4b1eed927b19655a4bf3c61cab737cf49eeb4da9c4f18c9779de63cfd794c9a"
+        },
+        {
+          "expected": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-MESSAGE",
+          "observed": "bd7fe3f0aad308203496304db447e3abe7688aeb952a561a18b0e865ed12e0f9"
+        },
+        {
+          "expected": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e",
+          "field": "digest",
+          "fixture": "L-V2-OTHER-SIG",
+          "observed": "ec4598b493083049bfc52ea1cb134859cc2d292d042677ae6907595d12183f27"
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-OK",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-ODD-CARRY",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-TWO",
+          "observed": false
+        }
+      ],
+      "designated_assertion": "L-V2/digest",
+      "id": "v2_message_unhashed",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/v2_message_unhashed/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/v2_message_unhashed/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "d3dccb69b923678c8c31696b977dc7376e59fc37915c4a82f2af9a27feace3ef",
+        "source_sha256": "e60c8f466d91b74226ba644cfef9237d82cae6e5c1e07541b2ba44f29c784527",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "4dde5cd76741470351a2aceed3fbb818ba5977408afb1ae5b09eef672ed34bd4"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-OK",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-ODD-CARRY",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-TWO",
+          "observed": false
+        }
+      ],
+      "designated_assertion": "L-PATH-OK/valid",
+      "id": "requested_v2_routed_to_v1",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/requested_v2_routed_to_v1/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/requested_v2_routed_to_v1/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "b5d52fb7ff4a38b02e2093b52be031ade39ebff575dc35bfaee1591fa54674a0",
+        "source_sha256": "e5cf4c6ed8d585003dcc3228d7cfb67eb05c3f0485c6a81df6c7fb59aba917f2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "36e4cee65a8f9507f0a0414e00ecc3ff3500aa1bc8683b577daf5847cb0744f4"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": null,
+          "field": "digest",
+          "fixture": "L-UNKNOWN",
+          "observed": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d"
+        }
+      ],
+      "designated_assertion": "L-UNKNOWN/digest",
+      "id": "unknown_leaf_version_accepted",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/unknown_leaf_version_accepted/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/unknown_leaf_version_accepted/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "59ef790e32e62d2aec04e11ff19aa23bc95216face3e9f37d590e0d3f5bf694f",
+        "source_sha256": "80b81d943840ad44c2b9041fc0a45e12a76264a31cc217d628194db6d8e58784",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "06337d569aa2f04f71ab54c81e443f14f297309fc64d474b2708a6719bc68565"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "f2ee15ea639b73fa3db9b34a245bdfa015c260c598b211bf05a1ecc4b3e3b4f2",
+          "field": "digest",
+          "fixture": "L-TREE-EMPTY",
+          "observed": "c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470"
+        }
+      ],
+      "designated_assertion": "L-TREE-EMPTY/digest",
+      "id": "empty_domain_wrong",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/empty_domain_wrong/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/empty_domain_wrong/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "96e6d064c94f282a6ee6cdf95f49d01cd3c33bab7fc7976d6082259fc8663e21",
+        "source_sha256": "9b71ecaa7efc5dd8de1fc4362feed499e7c36f8bdbf5390e9f267f7b6c5eb977",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "ebb5f6fe430b9ee724196e28f2a6badf99e92c7d78545d637e8bb3aaa071c592"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+          "field": "digest",
+          "fixture": "L-TREE-ODD",
+          "observed": "850267f64c3c7556f38c607929eb6f10871d152759ad18f73b2377d71e0d30a7"
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-OK",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-ODD-CARRY",
+          "observed": false
+        },
+        {
+          "expected": true,
+          "field": "valid",
+          "fixture": "L-PATH-TWO",
+          "observed": false
+        }
+      ],
+      "designated_assertion": "L-TREE-ODD/digest",
+      "id": "merkle_children_swapped",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/merkle_children_swapped/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/merkle_children_swapped/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "20bb1a55ac7592b8340071d965f0430c495761a182711a4b451c4f69c4041f3c",
+        "source_sha256": "9cc17cb261c938d33edd26841f5fb5cd17d774c78797e7a26f37bf0c36e87578",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "9d81e28015b032ab860b4221000c7200635fb301bc63c78a0aa51fccb66a135a"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+          "field": "digest",
+          "fixture": "L-TREE-ODD",
+          "observed": "02f2cbad13c798a71c19e2c28c9fb2126905c74a9f3a22280deb811b17677596"
+        }
+      ],
+      "designated_assertion": "L-TREE-ODD/digest",
+      "id": "odd_leaf_duplicated",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/odd_leaf_duplicated/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/odd_leaf_duplicated/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "3324c0879c1cd8debee614ede2dcd67237a3580c7fc6d8412b53df2fe8aba9ff",
+        "source_sha256": "1d9265d59db6e946f6b46cfe6a73261a9b7ccf795c159403b8728549875dac13",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "7fd9ca4a468a5964ab9630b0df5e40249da202760277c207bc5026a6acc9bdc7"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-DIRECTION",
+          "observed": true
+        }
+      ],
+      "designated_assertion": "L-PATH-WRONG-DIRECTION/valid",
+      "id": "proof_direction_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/proof_direction_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/proof_direction_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "f7b2ad60faf06ae7dd74b6305fb7789125eedc684c951cebc5253ee514c0f63f",
+        "source_sha256": "0ae212e5caa5f0222c2987ff423e400bdf9aeef2a49541febaace097a7aee1b0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "22c788c029ed97f64252ccc034ef363127696cfd1ba1c373cc6e09cbad64006f"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-EXTRA",
+          "observed": true
+        }
+      ],
+      "designated_assertion": "L-PATH-EXTRA/valid",
+      "id": "extra_siblings_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/extra_siblings_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/extra_siblings_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "c7d401e1159f84328d84b8ccf8964d4a863d39e5eec97f65547076993f14eafd",
+        "source_sha256": "5dd271d1e32f39a1ccf6486fb1863358c9ac04f7b0ffe33f92671f18bdd7c999",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "f4c6d1f2b0edb0ea90eb20deafb440be6df4e9a036d403dd6f15833307352598"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-VERSION",
+          "observed": true
+        },
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-ROOT",
+          "observed": true
+        },
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-WRONG-SIG",
+          "observed": true
+        }
+      ],
+      "designated_assertion": "L-PATH-WRONG-ROOT/valid",
+      "id": "proof_root_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/proof_root_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/proof_root_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "265954abd9857242361f93b33c91842f309ef3668c3d3f09787f332bfc087028",
+        "source_sha256": "b3de70497479e8ee598e6bc653c0544ade6ff68d247e9ee9f4f95842b5d110ba",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c787103e7c45b5bd800ca5b9fa1d18c26ef28fd92f8b795c30bd7e39b4a04d54"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "R-COMMITMENT-WRONG",
+          "observed": true
+        },
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "R-COMMITMENT-OTHER-BYTES",
+          "observed": true
+        }
+      ],
+      "designated_assertion": "R-COMMITMENT-WRONG/valid",
+      "id": "valid_response_hash_presence_only",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/valid_response_hash_presence_only/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/valid_response_hash_presence_only/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "3ea6de4778d2e0af34d2204c2dde71372ee98b71379b6dbd5cd1e2ffd2d200e7",
+        "source_sha256": "f057e0f75c6467701c74505636f027436e33eab043cc4078a8d6613937f2614a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "3169a25263772068dc6e792618f942d82095cd8941d9d02042ce6e1b50ef827a"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "R-COMMITMENT-OTHER-BYTES",
+          "observed": true
+        }
+      ],
+      "designated_assertion": "R-COMMITMENT-OTHER-BYTES/valid",
+      "id": "report_bytes_normalized",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/report_bytes_normalized/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/report_bytes_normalized/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "949ee00be37f4e9906b71102f16c7f43bdf0a37c7ed4e8f6e7c3498011b2820e",
+        "source_sha256": "76a6eabe2267d9da482262440ea128157f898ba8bc58e07e186b741e1a1b3a93",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "3fcdad9e8310ffaed725ba72050a81fe4e8b2ce7259f07dea6ebf740d7c14d22"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": 0,
+          "field": "response",
+          "fixture": "R-SCALAR-INTEGRITY",
+          "observed": 100
+        }
+      ],
+      "designated_assertion": "R-SCALAR-INTEGRITY/response",
+      "id": "scalar_integrity_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/scalar_integrity_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/scalar_integrity_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "81657dea2c7a0897b013c17c9d26945e1d1dfa68b43d75fe823b7b2e9ef46ba1",
+        "source_sha256": "2ce5c8c08b06bb1fec9648369f97bca271af197ee45d2a9173de4f7c39e49822",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "9855e1778876cc4e64873f6b36e56af8cd19a3b7cba11d67634978d855c2a400"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": 0,
+          "field": "response",
+          "fixture": "R-SCALAR-RECEIPT",
+          "observed": 100
+        }
+      ],
+      "designated_assertion": "R-SCALAR-RECEIPT/response",
+      "id": "scalar_receipts_ignored",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/scalar_receipts_ignored/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/scalar_receipts_ignored/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "d9e44633418df00c318df887989316d37380c4f3cadf26287d13f5d2362f29c3",
+        "source_sha256": "a6f2d8f8275c73d93e202a2ab5c3e8dba5c7c509a5a631ac726ab9125f9da8ea",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "b231b8cf4547a60dfad300cf5d5dd08c23dcf3c474621a1759768c16b30531d1"
+      }
+    },
+    {
+      "assertion_failures": [
+        {
+          "expected": false,
+          "field": "valid",
+          "fixture": "L-PATH-SHORT-SIBLING",
+          "observed": true
+        }
+      ],
+      "designated_assertion": "L-PATH-SHORT-SIBLING/valid",
+      "id": "malformed_sibling_length",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/malformed_sibling_length/source.diff",
+      "status": "KILLED",
+      "stdout_member": "complete-run/mutants/malformed_sibling_length/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "a6bc69c08b2d4ff5e46e9a90bcf98d4cca508602b547fd59e4ca1227d8999597",
+        "source_sha256": "792e4e01c31e3491c46255ef8d57d89db1f28ee76993226b9c3edb21ff9c6bed",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c0efcf45f684bfb30fa6a39f1f13568e069322d62b17a94d7ccc51aa87a59bf3"
+      }
+    },
+    {
+      "assertion_failures": [],
+      "designated_assertion": null,
+      "id": "reversed_interval_check",
+      "recorded_process_exit": 0,
+      "source_diff_member": "complete-run/mutants/reversed_interval_check/source.diff",
+      "status": "SURVIVED",
+      "stdout_member": "complete-run/mutants/reversed_interval_check/stdout.jsonl",
+      "verified_hashes": {
+        "diff_sha256": "ce6ca13176d2786b910f64954ef648d1e9ff7f79378cfb12e1f65f9eea871cb3",
+        "source_sha256": "a50bda6c2653808be8cb47fa8c833ac85cc4e1bfa4ec640cd18a9430f7c25a65",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "8cb07616357378e9eee905f3d4434f99cc70f8603e0f9ea0d1ff61359329983b"
+      }
+    }
+  ],
+  "survivors": [
+    "reversed_interval_check"
+  ],
+  "validation": "reconciled saved executions without rerunning mutants"
+}

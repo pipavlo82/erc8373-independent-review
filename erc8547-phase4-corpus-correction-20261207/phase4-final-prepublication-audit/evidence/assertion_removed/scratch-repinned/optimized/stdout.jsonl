@@ -1,0 +1,74 @@
+{"id": "A-ACTIVE", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-BEFORE", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-ANCHOR-BEFORE", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-PRE-LOG", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-LATE-ANCHOR", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-AT-TRANSFER", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-AFTER-LOG", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-EARLY-TRANSFER", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-BIND-OWNER-MISMATCH", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-BIND-KEY-MISMATCH", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-UNKNOWN-PROFILE", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-REGISTRATION-ONLY", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-BEFORE-BINDING", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-MISSING-HISTORY", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "unknown", "historicalAttribution": "unknown", "integrity": "true"}}
+{"id": "A-COMPETING-HISTORY", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "unknown", "historicalAttribution": "unknown", "integrity": "true"}}
+{"id": "A-SAME-POSITION-CHAIN", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "unknown", "historicalAttribution": "unknown", "integrity": "true"}}
+{"id": "A-BROKEN-LINK", "observed": {"actionTimeAuthority": "unknown", "anchorTimeAuthority": "unknown", "completeness": "unknown", "currentAuthority": "unknown", "historicalAttribution": "unknown", "integrity": "true"}}
+{"id": "A-WRONG-EPOCH", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "false"}}
+{"id": "A-WRONG-OWNER", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "false", "integrity": "true"}}
+{"id": "A-INVALID-SIGNATURE-FACT", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "false"}}
+{"id": "A-INVALID-ROOT-FACT", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "false"}}
+{"id": "A-CURRENT-UNREADABLE", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "unknown", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-CURRENT-STALE-URI", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "unknown", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-CURRENT-OTHER-KEY", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "false", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-RETURN-OLD", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-RETURN-OLD-REF", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-RETURN-NEW", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-RETURN-NEW-PRE", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "true", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-MID-EPOCH", "observed": {"actionTimeAuthority": "false", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-PREVIOUS-EPOCH-UNCHANGED", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "A-REVOCATION", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "false", "completeness": "unknown", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "C-COMPLETE", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-MISSING", "observed": {"completeness": "false", "missing": ["0x1111111111111111111111111111111111111111111111111111111111111111"]}}
+{"id": "C-EMPTY-CHECKED", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-UNCHECKED", "observed": {"completeness": "unknown", "missing": []}}
+{"id": "C-UNAVAILABLE", "observed": {"completeness": "unknown", "missing": []}}
+{"id": "C-PARTIAL-CLEAN", "observed": {"completeness": "unknown", "missing": []}}
+{"id": "C-PARTIAL-MISSING", "observed": {"completeness": "false", "missing": ["0x1111111111111111111111111111111111111111111111111111111111111111"]}}
+{"id": "C-WRONG-SOURCE", "observed": {"completeness": "unknown", "missing": []}}
+{"id": "C-OTHER-CHAIN", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-OTHER-KIND", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-OTHER-WALLET", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-BEFORE-RANGE", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-AT-END", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-MIXED-INTERVAL", "observed": {"completeness": "unknown", "missing": []}}
+{"id": "C-EXCLUDED", "observed": {"completeness": "true", "missing": []}}
+{"id": "C-MISSING-DISTINCT", "observed": {"completeness": "false", "missing": ["0x1111111111111111111111111111111111111111111111111111111111111111", "0x2222222222222222222222222222222222222222222222222222222222222222"]}}
+{"id": "A-COMPLETENESS-INTEGRITY-SEPARATE", "observed": {"actionTimeAuthority": "true", "anchorTimeAuthority": "true", "completeness": "false", "currentAuthority": "true", "historicalAttribution": "true", "integrity": "true"}}
+{"id": "L-V1", "observed": {"digest": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d"}}
+{"id": "L-V2", "observed": {"digest": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970"}}
+{"id": "L-V2-OTHER-MESSAGE", "observed": {"digest": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a"}}
+{"id": "L-V2-OTHER-SIG", "observed": {"digest": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e"}}
+{"id": "L-UNKNOWN", "observed": {"digest": null}}
+{"id": "L-TREE-EMPTY", "observed": {"digest": "f2ee15ea639b73fa3db9b34a245bdfa015c260c598b211bf05a1ecc4b3e3b4f2"}}
+{"id": "L-TREE-ODD", "observed": {"digest": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0"}}
+{"id": "L-PATH-OK", "observed": {"valid": true}}
+{"id": "L-PATH-ODD-CARRY", "observed": {"valid": true}}
+{"id": "L-PATH-EMPTY-COUNT", "observed": {"valid": false}}
+{"id": "L-PATH-INVALID-INDEX", "observed": {"valid": false}}
+{"id": "L-PATH-WRONG-VERSION", "observed": {"valid": false}}
+{"id": "L-PATH-WRONG-DIRECTION", "observed": {"valid": false}}
+{"id": "L-PATH-TRUNCATED", "observed": {"valid": false}}
+{"id": "L-PATH-EXTRA", "observed": {"valid": false}}
+{"id": "L-PATH-WRONG-ROOT", "observed": {"valid": false}}
+{"id": "L-PATH-WRONG-SIG", "observed": {"valid": false}}
+{"id": "L-PATH-TWO", "observed": {"valid": true}}
+{"id": "L-PATH-SHORT-SIBLING", "observed": {"valid": false}}
+{"id": "R-COMMITMENT-OK", "observed": {"valid": true}}
+{"id": "R-COMMITMENT-MISSING", "observed": {"valid": false}}
+{"id": "R-COMMITMENT-WRONG", "observed": {"valid": false}}
+{"id": "R-COMMITMENT-OTHER-BYTES", "observed": {"valid": false}}
+{"id": "R-SCALAR-OK", "observed": {"response": 100}}
+{"id": "R-SCALAR-INTEGRITY", "observed": {"response": 0}}
+{"id": "R-SCALAR-RECEIPT", "observed": {"response": 0}}

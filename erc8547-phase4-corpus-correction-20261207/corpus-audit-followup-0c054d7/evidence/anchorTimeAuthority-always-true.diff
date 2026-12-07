@@ -1,0 +1,20 @@
+--- independent_authority_oracle.py
++++ anchorTimeAuthority-always-true.py
+@@ -52,7 +52,7 @@
+         "completeness": inp.get("completeness", "unknown"),
+         "historicalAttribution": inp.get("historicalAttribution", "unknown"),
+         "actionTimeAuthority": "unknown",
+-        "anchorTimeAuthority": "unknown",
++        "anchorTimeAuthority": "true",
+         "currentAuthority": "unknown",
+     }
+     if inp.get("registration_key_current") is not None:
+@@ -80,7 +80,7 @@
+             return "false"
+         return "true"
+     out["actionTimeAuthority"] = live_at(action, action_ts)
+-    out["anchorTimeAuthority"] = live_at(anchor, anchor_ts)
++    out["anchorTimeAuthority"] = "true"
+     return out
+ 
+ 

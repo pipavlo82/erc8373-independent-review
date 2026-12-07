@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\PAVLO HQ\Workspaces\erc8547-erc8373-interop-20261207\phase4-final-prepublication-audit\evidence\assertion_removed\run_campaign.py", line 160, in <module>
+    main(Path(sys.argv[1]).resolve())
+  File "D:\PAVLO HQ\Workspaces\erc8547-erc8373-interop-20261207\phase4-final-prepublication-audit\evidence\assertion_removed\run_campaign.py", line 101, in main
+    require(result["status"] == "RAN" and not result["failures"], f"Baseline failed: {result}")
+  File "D:\PAVLO HQ\Workspaces\erc8547-erc8373-interop-20261207\phase4-final-prepublication-audit\evidence\assertion_removed\run_campaign.py", line 20, in require
+    raise ValueError(message)
+ValueError: Baseline failed: {'command': ['python', '-B', 'evaluate_run.py', '<frozen VECTORS.json>'], 'exit_code': 0, 'source_sha256': '9f2c8d4e6e9ff06808bf1086d9044682bd2b309e9eeaefe3d46a0e787aa140f8', 'stdout_sha256': '8cb07616357378e9eee905f3d4434f99cc70f8603e0f9ea0d1ff61359329983b', 'stderr_sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'status': 'HARNESS_ERROR', 'diagnostic': 'A-LATE-ANCHOR returned unexpected fields', 'failures': []}

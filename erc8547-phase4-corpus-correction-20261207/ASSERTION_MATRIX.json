@@ -1,0 +1,2731 @@
+[
+  {
+    "assertion": "A-ACTIVE/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "activation_exclusive"
+    ],
+    "expected": "true",
+    "fixture": "A-ACTIVE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-ACTIVE/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-ACTIVE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-ACTIVE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-ACTIVE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-ACTIVE/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-ACTIVE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-ACTIVE/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-ACTIVE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-ACTIVE/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-ACTIVE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "activation_ignored"
+    ],
+    "expected": "false",
+    "fixture": "A-BEFORE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "activation_ignored"
+    ]
+  },
+  {
+    "assertion": "A-BEFORE/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BEFORE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-BEFORE/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE",
+    "obligation": "AUTH-ACTIVATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-ANCHOR-BEFORE/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-ANCHOR-BEFORE",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "activation_ignored"
+    ]
+  },
+  {
+    "assertion": "A-ANCHOR-BEFORE/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-ANCHOR-BEFORE",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "activation_ignored"
+    ]
+  },
+  {
+    "assertion": "A-ANCHOR-BEFORE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-ANCHOR-BEFORE",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-ANCHOR-BEFORE/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-ANCHOR-BEFORE",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-ANCHOR-BEFORE/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-ANCHOR-BEFORE",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-ANCHOR-BEFORE/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-ANCHOR-BEFORE",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PRE-LOG/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PRE-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PRE-LOG/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PRE-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PRE-LOG/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-PRE-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-PRE-LOG/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PRE-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PRE-LOG/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PRE-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PRE-LOG/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PRE-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-LATE-ANCHOR/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-LATE-ANCHOR",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-LATE-ANCHOR/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "anchor_true"
+    ],
+    "expected": "false",
+    "fixture": "A-LATE-ANCHOR",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-LATE-ANCHOR/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-LATE-ANCHOR",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-LATE-ANCHOR/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-LATE-ANCHOR",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-LATE-ANCHOR/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-LATE-ANCHOR",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-LATE-ANCHOR/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-LATE-ANCHOR",
+    "obligation": "AUTH-ANCHOR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-AT-TRANSFER/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "transfer_boundary_exclusive"
+    ],
+    "expected": "false",
+    "fixture": "A-AT-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "transfer_ignored",
+      "transfer_boundary_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-AT-TRANSFER/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-AT-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-AT-TRANSFER/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-AT-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-AT-TRANSFER/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-AT-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-AT-TRANSFER/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-AT-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-AT-TRANSFER/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-AT-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-AFTER-LOG/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-AFTER-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-AFTER-LOG/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-AFTER-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-AFTER-LOG/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-AFTER-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-AFTER-LOG/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-AFTER-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-AFTER-LOG/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-AFTER-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-AFTER-LOG/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-AFTER-LOG",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-EARLY-TRANSFER/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "current_substituted_for_action",
+      "transfer_ignored"
+    ],
+    "expected": "false",
+    "fixture": "A-EARLY-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-EARLY-TRANSFER/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-EARLY-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-EARLY-TRANSFER/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-EARLY-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-EARLY-TRANSFER/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-EARLY-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-EARLY-TRANSFER/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-EARLY-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-EARLY-TRANSFER/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-EARLY-TRANSFER",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BIND-OWNER-MISMATCH/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "binding_owner_ignored"
+    ],
+    "expected": "unknown",
+    "fixture": "A-BIND-OWNER-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "binding_owner_ignored"
+    ]
+  },
+  {
+    "assertion": "A-BIND-OWNER-MISMATCH/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BIND-OWNER-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "binding_owner_ignored"
+    ]
+  },
+  {
+    "assertion": "A-BIND-OWNER-MISMATCH/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BIND-OWNER-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-BIND-OWNER-MISMATCH/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BIND-OWNER-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BIND-OWNER-MISMATCH/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BIND-OWNER-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BIND-OWNER-MISMATCH/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BIND-OWNER-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BIND-KEY-MISMATCH/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "binding_key_ignored"
+    ],
+    "expected": "unknown",
+    "fixture": "A-BIND-KEY-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "binding_key_ignored"
+    ]
+  },
+  {
+    "assertion": "A-BIND-KEY-MISMATCH/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BIND-KEY-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "binding_key_ignored"
+    ]
+  },
+  {
+    "assertion": "A-BIND-KEY-MISMATCH/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BIND-KEY-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-BIND-KEY-MISMATCH/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BIND-KEY-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BIND-KEY-MISMATCH/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BIND-KEY-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BIND-KEY-MISMATCH/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BIND-KEY-MISMATCH",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-UNKNOWN-PROFILE/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "binding_profile_ignored"
+    ],
+    "expected": "unknown",
+    "fixture": "A-UNKNOWN-PROFILE",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "binding_profile_ignored"
+    ]
+  },
+  {
+    "assertion": "A-UNKNOWN-PROFILE/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-UNKNOWN-PROFILE",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "binding_profile_ignored"
+    ]
+  },
+  {
+    "assertion": "A-UNKNOWN-PROFILE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-UNKNOWN-PROFILE",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-UNKNOWN-PROFILE/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-UNKNOWN-PROFILE",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-UNKNOWN-PROFILE/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-UNKNOWN-PROFILE",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-UNKNOWN-PROFILE/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-UNKNOWN-PROFILE",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-REGISTRATION-ONLY/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-REGISTRATION-ONLY",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "binding_reference_ignored"
+    ]
+  },
+  {
+    "assertion": "A-REGISTRATION-ONLY/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-REGISTRATION-ONLY",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "binding_reference_ignored"
+    ]
+  },
+  {
+    "assertion": "A-REGISTRATION-ONLY/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-REGISTRATION-ONLY",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-REGISTRATION-ONLY/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-REGISTRATION-ONLY",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-REGISTRATION-ONLY/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-REGISTRATION-ONLY",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-REGISTRATION-ONLY/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-REGISTRATION-ONLY",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE-BINDING/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "binding_position_ignored"
+    ],
+    "expected": "false",
+    "fixture": "A-BEFORE-BINDING",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "binding_position_ignored"
+    ]
+  },
+  {
+    "assertion": "A-BEFORE-BINDING/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE-BINDING",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE-BINDING/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BEFORE-BINDING",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-BEFORE-BINDING/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE-BINDING",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE-BINDING/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE-BINDING",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BEFORE-BINDING/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BEFORE-BINDING",
+    "obligation": "AUTH-BINDING",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-MISSING-HISTORY/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-MISSING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "missing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-MISSING-HISTORY/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-MISSING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "missing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-MISSING-HISTORY/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-MISSING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-MISSING-HISTORY/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-MISSING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "current_true",
+      "missing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-MISSING-HISTORY/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "missing_history_accepted"
+    ],
+    "expected": "unknown",
+    "fixture": "A-MISSING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "missing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-MISSING-HISTORY/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-MISSING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-COMPETING-HISTORY/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-COMPETING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-COMPETING-HISTORY/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-COMPETING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "anchor_true"
+    ]
+  },
+  {
+    "assertion": "A-COMPETING-HISTORY/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-COMPETING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-COMPETING-HISTORY/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-COMPETING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "current_true"
+    ]
+  },
+  {
+    "assertion": "A-COMPETING-HISTORY/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-COMPETING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-COMPETING-HISTORY/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-COMPETING-HISTORY",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-SAME-POSITION-CHAIN/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-SAME-POSITION-CHAIN",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "competing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-SAME-POSITION-CHAIN/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-SAME-POSITION-CHAIN",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "competing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-SAME-POSITION-CHAIN/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-SAME-POSITION-CHAIN",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-SAME-POSITION-CHAIN/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-SAME-POSITION-CHAIN",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "current_true",
+      "competing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-SAME-POSITION-CHAIN/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "competing_history_accepted"
+    ],
+    "expected": "unknown",
+    "fixture": "A-SAME-POSITION-CHAIN",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "competing_history_accepted"
+    ]
+  },
+  {
+    "assertion": "A-SAME-POSITION-CHAIN/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-SAME-POSITION-CHAIN",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-BROKEN-LINK/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BROKEN-LINK",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "broken_history_link"
+    ]
+  },
+  {
+    "assertion": "A-BROKEN-LINK/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BROKEN-LINK",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "broken_history_link"
+    ]
+  },
+  {
+    "assertion": "A-BROKEN-LINK/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BROKEN-LINK",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-BROKEN-LINK/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-BROKEN-LINK",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "current_true",
+      "broken_history_link"
+    ]
+  },
+  {
+    "assertion": "A-BROKEN-LINK/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "broken_history_link"
+    ],
+    "expected": "unknown",
+    "fixture": "A-BROKEN-LINK",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": [
+      "broken_history_link"
+    ]
+  },
+  {
+    "assertion": "A-BROKEN-LINK/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-BROKEN-LINK",
+    "obligation": "AUTH-HISTORY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-WRONG-EPOCH/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-WRONG-EPOCH/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-WRONG-EPOCH/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-WRONG-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-WRONG-EPOCH/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-WRONG-EPOCH/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-WRONG-EPOCH/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "ignore_claimed_epoch"
+    ],
+    "expected": "false",
+    "fixture": "A-WRONG-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "ignore_claimed_epoch"
+    ]
+  },
+  {
+    "assertion": "A-WRONG-OWNER/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-OWNER",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-WRONG-OWNER/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-OWNER",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-WRONG-OWNER/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-WRONG-OWNER",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-WRONG-OWNER/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-OWNER",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-WRONG-OWNER/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "attribution_true"
+    ],
+    "expected": "false",
+    "fixture": "A-WRONG-OWNER",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "attribution_true"
+    ]
+  },
+  {
+    "assertion": "A-WRONG-OWNER/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-WRONG-OWNER",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-INVALID-SIGNATURE-FACT/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-SIGNATURE-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-INVALID-SIGNATURE-FACT/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-SIGNATURE-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-INVALID-SIGNATURE-FACT/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-INVALID-SIGNATURE-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-INVALID-SIGNATURE-FACT/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-SIGNATURE-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-INVALID-SIGNATURE-FACT/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-SIGNATURE-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-INVALID-SIGNATURE-FACT/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "ignore_signature_fact"
+    ],
+    "expected": "false",
+    "fixture": "A-INVALID-SIGNATURE-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "ignore_signature_fact"
+    ]
+  },
+  {
+    "assertion": "A-INVALID-ROOT-FACT/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-ROOT-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-INVALID-ROOT-FACT/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-ROOT-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-INVALID-ROOT-FACT/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-INVALID-ROOT-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-INVALID-ROOT-FACT/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-ROOT-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-INVALID-ROOT-FACT/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-INVALID-ROOT-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-INVALID-ROOT-FACT/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "ignore_root_fact"
+    ],
+    "expected": "false",
+    "fixture": "A-INVALID-ROOT-FACT",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "ignore_root_fact"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-UNREADABLE/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-UNREADABLE",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-UNREADABLE/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-UNREADABLE",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-UNREADABLE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-CURRENT-UNREADABLE",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-UNREADABLE/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "current_true"
+    ],
+    "expected": "unknown",
+    "fixture": "A-CURRENT-UNREADABLE",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "current_true"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-UNREADABLE/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-UNREADABLE",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-UNREADABLE/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-UNREADABLE",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-STALE-URI/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-STALE-URI",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-STALE-URI/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-STALE-URI",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-STALE-URI/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-CURRENT-STALE-URI",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-STALE-URI/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "registration_uri_ignored"
+    ],
+    "expected": "unknown",
+    "fixture": "A-CURRENT-STALE-URI",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "current_true",
+      "registration_uri_ignored"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-STALE-URI/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-STALE-URI",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-STALE-URI/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-STALE-URI",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-OTHER-KEY/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-OTHER-KEY",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-OTHER-KEY/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-OTHER-KEY",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-OTHER-KEY/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-CURRENT-OTHER-KEY",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-OTHER-KEY/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "current_wrong_key_true"
+    ],
+    "expected": "false",
+    "fixture": "A-CURRENT-OTHER-KEY",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": [
+      "current_true",
+      "current_wrong_key_true"
+    ]
+  },
+  {
+    "assertion": "A-CURRENT-OTHER-KEY/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-OTHER-KEY",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-CURRENT-OTHER-KEY/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-CURRENT-OTHER-KEY",
+    "obligation": "AUTH-CURRENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-OLD/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "owner_return_revives_binding"
+    ],
+    "expected": "false",
+    "fixture": "A-RETURN-OLD",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "transfer_ignored",
+      "owner_return_revives_binding"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-OLD/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-RETURN-OLD",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored",
+      "owner_return_revives_binding"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-OLD/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-RETURN-OLD",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-OLD/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-OLD",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-OLD/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-OLD",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-OLD/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-OLD",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-OLD-REF/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-RETURN-OLD-REF",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "transfer_ignored",
+      "owner_return_revives_binding"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-OLD-REF/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-RETURN-OLD-REF",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored",
+      "owner_return_revives_binding"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-OLD-REF/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-RETURN-OLD-REF",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-OLD-REF/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-OLD-REF",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-OLD-REF/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-OLD-REF",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-OLD-REF/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-OLD-REF",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-NEW/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "binding_reference_ignored"
+    ],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "activation_exclusive",
+      "binding_reference_ignored"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-NEW/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "binding_reference_ignored"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-NEW/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-RETURN-NEW",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-NEW/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-NEW/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-NEW/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-NEW-PRE/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-RETURN-NEW-PRE",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "activation_ignored"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-NEW-PRE/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW-PRE",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "binding_reference_ignored"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-NEW-PRE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-RETURN-NEW-PRE",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-RETURN-NEW-PRE/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW-PRE",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-NEW-PRE/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW-PRE",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-RETURN-NEW-PRE/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-RETURN-NEW-PRE",
+    "obligation": "AUTH-RETURN",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-MID-EPOCH/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-MID-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "current_substituted_for_action",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-MID-EPOCH/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-MID-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored",
+      "owner_return_revives_binding"
+    ]
+  },
+  {
+    "assertion": "A-MID-EPOCH/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-MID-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-MID-EPOCH/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-MID-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-MID-EPOCH/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-MID-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-MID-EPOCH/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-MID-EPOCH",
+    "obligation": "AUTH-ATTRIBUTION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PREVIOUS-EPOCH-UNCHANGED/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-PREVIOUS-EPOCH-UNCHANGED/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "transfer_ignored"
+    ]
+  },
+  {
+    "assertion": "A-PREVIOUS-EPOCH-UNCHANGED/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-PREVIOUS-EPOCH-UNCHANGED/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PREVIOUS-EPOCH-UNCHANGED/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-PREVIOUS-EPOCH-UNCHANGED/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-PREVIOUS-EPOCH-UNCHANGED",
+    "obligation": "AUTH-TRANSFER",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-REVOCATION/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-REVOCATION",
+    "obligation": "AUTH-REVOCATION",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-REVOCATION/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "revocation_ignored"
+    ],
+    "expected": "false",
+    "fixture": "A-REVOCATION",
+    "obligation": "AUTH-REVOCATION",
+    "observed_mutants_detected": [
+      "anchor_true",
+      "revocation_ignored"
+    ]
+  },
+  {
+    "assertion": "A-REVOCATION/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "A-REVOCATION",
+    "obligation": "AUTH-REVOCATION",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "A-REVOCATION/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-REVOCATION",
+    "obligation": "AUTH-REVOCATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-REVOCATION/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-REVOCATION",
+    "obligation": "AUTH-REVOCATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-REVOCATION/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-REVOCATION",
+    "obligation": "AUTH-REVOCATION",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-COMPLETE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "C-COMPLETE",
+    "obligation": "COMP-AVAILABLE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-COMPLETE/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-COMPLETE",
+    "obligation": "COMP-AVAILABLE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-MISSING/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "missing_implies_complete"
+    ],
+    "expected": "false",
+    "fixture": "C-MISSING",
+    "obligation": "COMP-AVAILABLE",
+    "observed_mutants_detected": [
+      "missing_implies_complete"
+    ]
+  },
+  {
+    "assertion": "C-MISSING/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [
+      "0x1111111111111111111111111111111111111111111111111111111111111111"
+    ],
+    "fixture": "C-MISSING",
+    "obligation": "COMP-AVAILABLE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-EMPTY-CHECKED/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "C-EMPTY-CHECKED",
+    "obligation": "COMP-AVAILABLE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-EMPTY-CHECKED/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-EMPTY-CHECKED",
+    "obligation": "COMP-AVAILABLE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-UNCHECKED/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "unchecked_reports_complete"
+    ],
+    "expected": "unknown",
+    "fixture": "C-UNCHECKED",
+    "obligation": "COMP-SOURCE",
+    "observed_mutants_detected": [
+      "unchecked_reports_complete"
+    ]
+  },
+  {
+    "assertion": "C-UNCHECKED/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-UNCHECKED",
+    "obligation": "COMP-SOURCE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-UNAVAILABLE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "unavailable_reports_complete"
+    ],
+    "expected": "unknown",
+    "fixture": "C-UNAVAILABLE",
+    "obligation": "COMP-EVIDENCE",
+    "observed_mutants_detected": [
+      "unavailable_reports_complete"
+    ]
+  },
+  {
+    "assertion": "C-UNAVAILABLE/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-UNAVAILABLE",
+    "obligation": "COMP-EVIDENCE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-PARTIAL-CLEAN/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "partial_reports_complete"
+    ],
+    "expected": "unknown",
+    "fixture": "C-PARTIAL-CLEAN",
+    "obligation": "COMP-EVIDENCE",
+    "observed_mutants_detected": [
+      "partial_reports_complete"
+    ]
+  },
+  {
+    "assertion": "C-PARTIAL-CLEAN/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-PARTIAL-CLEAN",
+    "obligation": "COMP-EVIDENCE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-PARTIAL-MISSING/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "C-PARTIAL-MISSING",
+    "obligation": "COMP-EVIDENCE",
+    "observed_mutants_detected": [
+      "missing_implies_complete"
+    ]
+  },
+  {
+    "assertion": "C-PARTIAL-MISSING/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [
+      "0x1111111111111111111111111111111111111111111111111111111111111111"
+    ],
+    "fixture": "C-PARTIAL-MISSING",
+    "obligation": "COMP-EVIDENCE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-WRONG-SOURCE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "source_descriptor_ignored"
+    ],
+    "expected": "unknown",
+    "fixture": "C-WRONG-SOURCE",
+    "obligation": "COMP-SOURCE",
+    "observed_mutants_detected": [
+      "source_descriptor_ignored"
+    ]
+  },
+  {
+    "assertion": "C-WRONG-SOURCE/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-WRONG-SOURCE",
+    "obligation": "COMP-SOURCE",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-OTHER-CHAIN/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "wrong_chain_counts"
+    ],
+    "expected": "true",
+    "fixture": "C-OTHER-CHAIN",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "wrong_chain_counts"
+    ]
+  },
+  {
+    "assertion": "C-OTHER-CHAIN/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-OTHER-CHAIN",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "wrong_chain_counts"
+    ]
+  },
+  {
+    "assertion": "C-OTHER-KIND/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "wrong_kind_counts"
+    ],
+    "expected": "true",
+    "fixture": "C-OTHER-KIND",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "wrong_kind_counts"
+    ]
+  },
+  {
+    "assertion": "C-OTHER-KIND/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-OTHER-KIND",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "wrong_kind_counts"
+    ]
+  },
+  {
+    "assertion": "C-OTHER-WALLET/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "wrong_wallet_counts"
+    ],
+    "expected": "true",
+    "fixture": "C-OTHER-WALLET",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "wrong_wallet_counts"
+    ]
+  },
+  {
+    "assertion": "C-OTHER-WALLET/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-OTHER-WALLET",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "wrong_wallet_counts"
+    ]
+  },
+  {
+    "assertion": "C-BEFORE-RANGE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "coverage_ignored"
+    ],
+    "expected": "true",
+    "fixture": "C-BEFORE-RANGE",
+    "obligation": "COMP-INTERVAL",
+    "observed_mutants_detected": [
+      "coverage_ignored"
+    ]
+  },
+  {
+    "assertion": "C-BEFORE-RANGE/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-BEFORE-RANGE",
+    "obligation": "COMP-INTERVAL",
+    "observed_mutants_detected": [
+      "coverage_ignored"
+    ]
+  },
+  {
+    "assertion": "C-AT-END/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "coverage_end_inclusive"
+    ],
+    "expected": "true",
+    "fixture": "C-AT-END",
+    "obligation": "COMP-INTERVAL",
+    "observed_mutants_detected": [
+      "coverage_ignored",
+      "coverage_end_inclusive"
+    ]
+  },
+  {
+    "assertion": "C-AT-END/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-AT-END",
+    "obligation": "COMP-INTERVAL",
+    "observed_mutants_detected": [
+      "coverage_ignored",
+      "coverage_end_inclusive"
+    ]
+  },
+  {
+    "assertion": "C-MIXED-INTERVAL/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "unknown",
+    "fixture": "C-MIXED-INTERVAL",
+    "obligation": "COMP-INTERVAL",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-MIXED-INTERVAL/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-MIXED-INTERVAL",
+    "obligation": "COMP-INTERVAL",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "C-EXCLUDED/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "exclusions_ignored"
+    ],
+    "expected": "true",
+    "fixture": "C-EXCLUDED",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "exclusions_ignored"
+    ]
+  },
+  {
+    "assertion": "C-EXCLUDED/missing",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": [],
+    "fixture": "C-EXCLUDED",
+    "obligation": "COMP-SCOPE",
+    "observed_mutants_detected": [
+      "exclusions_ignored"
+    ]
+  },
+  {
+    "assertion": "C-MISSING-DISTINCT/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "false",
+    "fixture": "C-MISSING-DISTINCT",
+    "obligation": "COMP-MISSING",
+    "observed_mutants_detected": [
+      "missing_implies_complete"
+    ]
+  },
+  {
+    "assertion": "C-MISSING-DISTINCT/missing",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "missing_list_not_canonical"
+    ],
+    "expected": [
+      "0x1111111111111111111111111111111111111111111111111111111111111111",
+      "0x2222222222222222222222222222222222222222222222222222222222222222"
+    ],
+    "fixture": "C-MISSING-DISTINCT",
+    "obligation": "COMP-MISSING",
+    "observed_mutants_detected": [
+      "missing_list_not_canonical"
+    ]
+  },
+  {
+    "assertion": "A-COMPLETENESS-INTEGRITY-SEPARATE/actionTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "activation_exclusive"
+    ]
+  },
+  {
+    "assertion": "A-COMPLETENESS-INTEGRITY-SEPARATE/anchorTimeAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-COMPLETENESS-INTEGRITY-SEPARATE/completeness",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "complete_from_integrity"
+    ],
+    "expected": "false",
+    "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": [
+      "complete_from_integrity",
+      "missing_implies_complete"
+    ]
+  },
+  {
+    "assertion": "A-COMPLETENESS-INTEGRITY-SEPARATE/currentAuthority",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-COMPLETENESS-INTEGRITY-SEPARATE/historicalAttribution",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "A-COMPLETENESS-INTEGRITY-SEPARATE/integrity",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "true",
+    "fixture": "A-COMPLETENESS-INTEGRITY-SEPARATE",
+    "obligation": "AUTH-INTEGRITY",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "L-V1/digest",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "v1_domain_wrong",
+      "historical_v1_routed_to_v2"
+    ],
+    "expected": "19db07e81b0b16d284f764b050154614c320e5bd6850f58a619b6387ac89d08d",
+    "fixture": "L-V1",
+    "obligation": "LEAF-FORMULA",
+    "observed_mutants_detected": [
+      "v1_domain_wrong",
+      "historical_v1_routed_to_v2"
+    ]
+  },
+  {
+    "assertion": "L-V2/digest",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "v2_domain_wrong",
+      "v2_signature_omitted",
+      "v2_message_unhashed"
+    ],
+    "expected": "a8e3d2f2dc6a9d91871babd0a1c6b42cad47757e8472e6af8dd79734c15fe970",
+    "fixture": "L-V2",
+    "obligation": "LEAF-FORMULA",
+    "observed_mutants_detected": [
+      "v2_domain_wrong",
+      "v2_signature_omitted",
+      "v2_message_unhashed"
+    ]
+  },
+  {
+    "assertion": "L-V2-OTHER-MESSAGE/digest",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "9588d060ca97444df5c0ae4e6aab2ac071456c0467868a3033b716d4b3991f8a",
+    "fixture": "L-V2-OTHER-MESSAGE",
+    "obligation": "LEAF-FORMULA",
+    "observed_mutants_detected": [
+      "v2_domain_wrong",
+      "v2_signature_omitted",
+      "v2_message_unhashed"
+    ]
+  },
+  {
+    "assertion": "L-V2-OTHER-SIG/digest",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": "c477c088662aa7db652741d036c56f425239123abb6a21a39a9e3f687aff952e",
+    "fixture": "L-V2-OTHER-SIG",
+    "obligation": "LEAF-FORMULA",
+    "observed_mutants_detected": [
+      "v2_domain_wrong",
+      "v2_signature_omitted",
+      "v2_message_unhashed"
+    ]
+  },
+  {
+    "assertion": "L-UNKNOWN/digest",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "unknown_leaf_version_accepted"
+    ],
+    "expected": null,
+    "fixture": "L-UNKNOWN",
+    "obligation": "LEAF-FORMULA",
+    "observed_mutants_detected": [
+      "unknown_leaf_version_accepted"
+    ]
+  },
+  {
+    "assertion": "L-TREE-EMPTY/digest",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "empty_domain_wrong"
+    ],
+    "expected": "f2ee15ea639b73fa3db9b34a245bdfa015c260c598b211bf05a1ecc4b3e3b4f2",
+    "fixture": "L-TREE-EMPTY",
+    "obligation": "LEAF-TREE",
+    "observed_mutants_detected": [
+      "empty_domain_wrong"
+    ]
+  },
+  {
+    "assertion": "L-TREE-ODD/digest",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "merkle_children_swapped",
+      "odd_leaf_duplicated"
+    ],
+    "expected": "b3423e374bbc8d3b21f668efab60d9905adbddcb02ec90fc48ed779336a54ab0",
+    "fixture": "L-TREE-ODD",
+    "obligation": "LEAF-TREE",
+    "observed_mutants_detected": [
+      "merkle_children_swapped",
+      "odd_leaf_duplicated"
+    ]
+  },
+  {
+    "assertion": "L-PATH-OK/valid",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "requested_v2_routed_to_v1"
+    ],
+    "expected": true,
+    "fixture": "L-PATH-OK",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "v2_domain_wrong",
+      "v2_signature_omitted",
+      "v2_message_unhashed",
+      "requested_v2_routed_to_v1",
+      "merkle_children_swapped"
+    ]
+  },
+  {
+    "assertion": "L-PATH-ODD-CARRY/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": true,
+    "fixture": "L-PATH-ODD-CARRY",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "v2_domain_wrong",
+      "v2_signature_omitted",
+      "v2_message_unhashed",
+      "requested_v2_routed_to_v1",
+      "merkle_children_swapped"
+    ]
+  },
+  {
+    "assertion": "L-PATH-EMPTY-COUNT/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": false,
+    "fixture": "L-PATH-EMPTY-COUNT",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "L-PATH-INVALID-INDEX/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": false,
+    "fixture": "L-PATH-INVALID-INDEX",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "L-PATH-WRONG-VERSION/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": false,
+    "fixture": "L-PATH-WRONG-VERSION",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "historical_v1_routed_to_v2",
+      "proof_root_ignored"
+    ]
+  },
+  {
+    "assertion": "L-PATH-WRONG-DIRECTION/valid",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "proof_direction_ignored"
+    ],
+    "expected": false,
+    "fixture": "L-PATH-WRONG-DIRECTION",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "proof_direction_ignored"
+    ]
+  },
+  {
+    "assertion": "L-PATH-TRUNCATED/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": false,
+    "fixture": "L-PATH-TRUNCATED",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "L-PATH-EXTRA/valid",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "extra_siblings_ignored"
+    ],
+    "expected": false,
+    "fixture": "L-PATH-EXTRA",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "extra_siblings_ignored"
+    ]
+  },
+  {
+    "assertion": "L-PATH-WRONG-ROOT/valid",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "proof_root_ignored"
+    ],
+    "expected": false,
+    "fixture": "L-PATH-WRONG-ROOT",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "proof_root_ignored"
+    ]
+  },
+  {
+    "assertion": "L-PATH-WRONG-SIG/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": false,
+    "fixture": "L-PATH-WRONG-SIG",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "proof_root_ignored"
+    ]
+  },
+  {
+    "assertion": "L-PATH-TWO/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": true,
+    "fixture": "L-PATH-TWO",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "v2_domain_wrong",
+      "v2_signature_omitted",
+      "v2_message_unhashed",
+      "requested_v2_routed_to_v1",
+      "merkle_children_swapped"
+    ]
+  },
+  {
+    "assertion": "L-PATH-SHORT-SIBLING/valid",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "malformed_sibling_length"
+    ],
+    "expected": false,
+    "fixture": "L-PATH-SHORT-SIBLING",
+    "obligation": "LEAF-PROOF",
+    "observed_mutants_detected": [
+      "malformed_sibling_length"
+    ]
+  },
+  {
+    "assertion": "R-COMMITMENT-OK/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": true,
+    "fixture": "R-COMMITMENT-OK",
+    "obligation": "REPORT-COMMITMENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "R-COMMITMENT-MISSING/valid",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": false,
+    "fixture": "R-COMMITMENT-MISSING",
+    "obligation": "REPORT-COMMITMENT",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "R-COMMITMENT-WRONG/valid",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "valid_response_hash_presence_only"
+    ],
+    "expected": false,
+    "fixture": "R-COMMITMENT-WRONG",
+    "obligation": "REPORT-COMMITMENT",
+    "observed_mutants_detected": [
+      "valid_response_hash_presence_only"
+    ]
+  },
+  {
+    "assertion": "R-COMMITMENT-OTHER-BYTES/valid",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "report_bytes_normalized"
+    ],
+    "expected": false,
+    "fixture": "R-COMMITMENT-OTHER-BYTES",
+    "obligation": "REPORT-COMMITMENT",
+    "observed_mutants_detected": [
+      "valid_response_hash_presence_only",
+      "report_bytes_normalized"
+    ]
+  },
+  {
+    "assertion": "R-SCALAR-OK/response",
+    "baseline": "PASS",
+    "designated_mutants": [],
+    "expected": 100,
+    "fixture": "R-SCALAR-OK",
+    "obligation": "REPORT-SCALAR",
+    "observed_mutants_detected": []
+  },
+  {
+    "assertion": "R-SCALAR-INTEGRITY/response",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "scalar_integrity_ignored"
+    ],
+    "expected": 0,
+    "fixture": "R-SCALAR-INTEGRITY",
+    "obligation": "REPORT-SCALAR",
+    "observed_mutants_detected": [
+      "scalar_integrity_ignored"
+    ]
+  },
+  {
+    "assertion": "R-SCALAR-RECEIPT/response",
+    "baseline": "PASS",
+    "designated_mutants": [
+      "scalar_receipts_ignored"
+    ],
+    "expected": 0,
+    "fixture": "R-SCALAR-RECEIPT",
+    "obligation": "REPORT-SCALAR",
+    "observed_mutants_detected": [
+      "scalar_receipts_ignored"
+    ]
+  }
+]

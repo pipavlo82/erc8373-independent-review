@@ -1,0 +1,15 @@
+--- independent_authority_oracle.py
++++ currentAuthority-always-true.py
+@@ -53,10 +53,10 @@
+         "historicalAttribution": inp.get("historicalAttribution", "unknown"),
+         "actionTimeAuthority": "unknown",
+         "anchorTimeAuthority": "unknown",
+-        "currentAuthority": "unknown",
++        "currentAuthority": "true",
+     }
+     if inp.get("registration_key_current") is not None:
+-        out["currentAuthority"] = "true" if inp.get("registration_key_current") else "false"
++        out["currentAuthority"] = "true"
+     binding = inp.get("binding")
+     action = _pos(inp.get("action"))
+     anchor = _pos(inp.get("anchor"))
