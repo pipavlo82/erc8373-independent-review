@@ -1,0 +1,104 @@
+{
+  "source_commit": "3e8b2502406c28e6120c1ed7fb8196e8225630ed",
+  "focused_suite": "test/erc8004-request-binding/RequestBindingVectors.t.sol",
+  "focused_suite_result": "21 passed, 0 failed, 0 skipped",
+  "distinct_input_sets": [
+    {
+      "id": "seven-original-vectors",
+      "files": 7,
+      "test": "test_01_* through test_07_*",
+      "assertion_scope": "corpus/id/version, three original architecture columns, and combined-v0 expected outcomes"
+    },
+    {
+      "id": "combined-v0-controls",
+      "files": 1,
+      "control_ids": [
+        "P1-own-canonical-request",
+        "P2-owner-first-then-copy",
+        "P3-exact-key-counting",
+        "P4-operator-request",
+        "P5-copier-validator-conforms",
+        "N1-not-json",
+        "N2-agent-id-not-a-number",
+        "N3-no-chain-id",
+        "N4-no-validator",
+        "N5-duplicate-agent-id"
+      ],
+      "test": "test_combined_v0_controls",
+      "assertion_scope": "positive attribution, missing/invalid fields, duplicate root key, and keyed registry behavior"
+    },
+    {
+      "id": "combined-v1-controls",
+      "files": 1,
+      "control_ids": [
+        "P6-nested-same-named-member",
+        "P7-escaped-name-once",
+        "N6-agent-id-as-string",
+        "N7-chain-id-as-string",
+        "N8-escaped-duplicate-agent-id",
+        "N9-agent-id-with-fraction",
+        "N10-escaped-duplicate-validator"
+      ],
+      "test": "test_combined_v1_*",
+      "assertion_scope": "decoded root names, nested-name scope, and numeric token typing"
+    },
+    {
+      "id": "corpus-and-provenance-integrity",
+      "files": 12,
+      "tests": [
+        "test_vector_files_match_provenance_pins",
+        "test_combined_v0_covers_every_vector",
+        "test_combined_v1_profile_file",
+        "test_every_vector_in_the_folder_is_run"
+      ],
+      "assertion_scope": "exact bytes, file membership, profile identity, and no unexecuted corpus file"
+    },
+    {
+      "id": "path-separator-control",
+      "files": 0,
+      "test": "test_file_names_are_read_after_either_separator",
+      "distinct_inputs": 4,
+      "assertion_scope": "forward slash, backslash, mixed separator, and bare filename"
+    }
+  ],
+  "original_counterexamples_reapplied": [
+    {
+      "historical_scope": "cross-agent/request-hash binding",
+      "current_witnesses": ["01-copied-hash-same-validator", "02-copier-chosen-validator", "03-distinct-hash-recovers", "P2-owner-first-then-copy", "P3-exact-key-counting"],
+      "result": "PASS"
+    },
+    {
+      "historical_scope": "missing required fields and malformed JSON",
+      "current_witnesses": ["05-missing-agent-id", "N1-not-json", "N3-no-chain-id", "N4-no-validator"],
+      "result": "PASS"
+    },
+    {
+      "historical_scope": "duplicate/nested/escaped parser counterexamples",
+      "current_witnesses": ["N5-duplicate-agent-id", "P6-nested-same-named-member", "P7-escaped-name-once", "N8-escaped-duplicate-agent-id", "N10-escaped-duplicate-validator"],
+      "result": "PASS"
+    },
+    {
+      "historical_scope": "JSON type coercion and numeric form",
+      "current_witnesses": ["N2-agent-id-not-a-number", "N6-agent-id-as-string", "N7-chain-id-as-string", "N9-agent-id-with-fraction"],
+      "result": "PASS"
+    },
+    {
+      "historical_scope": "hash-pin survivor",
+      "physical_mutation_ids": ["RB24", "RB25", "RB26"],
+      "result": "SEE_MUTATION_MATRIX",
+      "note": "RB26 survives the Forge runtime suite but is caught by the independent static hygiene path; this is not a semantic kill by Forge."
+    }
+  ],
+  "original_physical_mutations_replayed_on_3e8b250": [
+    {"id": "RB11_filename_forward_slash_only", "forge": "KILLED: test_file_names_are_read_after_either_separator", "hygiene": "PASS"},
+    {"id": "RB12_missing_chain_refusal_removed", "forge": "KILLED: N3-no-chain-id", "hygiene": "PASS"},
+    {"id": "RB14_agent_equality_skipped", "forge": "KILLED: cross-agent attribution assertions", "hygiene": "PASS"},
+    {"id": "RB21_expected_outcome_tampered", "forge": "KILLED: expected-result assertion and/or provenance pin", "hygiene": "KILLED: pinned combined-v0 bytes"},
+    {"id": "RB22_control_count_tampered", "forge": "KILLED: control-count/provenance assertions", "hygiene": "KILLED: pinned combined-v0 control bytes"},
+    {"id": "RB23_unexpected_json_file", "forge": "KILLED: folder membership and provenance-list assertions", "hygiene": "PASS: empty unpinned JSON has no hygiene-classified violation"}
+  ],
+  "not_claimed": [
+    "The six listed legacy operators were physically replayed against 3e8b250; RB17-RB20 are represented by their current corrected equivalents RB24-RB26 and the combined-v1 controls, not by applying obsolete source-context patches.",
+    "Passing the harness and model controls does not establish deployed validator behavior or resolve combined-v1 open questions."
+  ]
+}

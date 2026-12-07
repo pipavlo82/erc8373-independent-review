@@ -1,0 +1,71 @@
+{
+  "publication_directory": "erc8004-combined-profile-followup-3e8b250-20261207",
+  "repository": "https://github.com/pipavlo82/erc8373-independent-review",
+  "source_repository": "https://github.com/achemperety/exactzk-zk-inference-escrow",
+  "source_commit": "3e8b2502406c28e6120c1ed7fb8196e8225630ed",
+  "upstream_credit": "achemperety",
+  "scoped_verdict": "APPROVE_SCOPED_WITH_OPEN_COMBINED_V1_QUESTIONS",
+  "foundry_result": "21/21 PASS",
+  "mutation_summary": "RB24/RB25 semantic kills; RB26 runtime survivor with static-hygiene detection only",
+  "combined_v1_status": "MODEL_CONFORMANT / IMPLEMENTATION_NOT_ESTABLISHED",
+  "windows_wsl_target_byte_identity": "12/12",
+  "crlf_shell_limitation": true,
+  "production_verdict": "HOLD",
+  "evidence_archive": {
+    "path": "ERC8004_COMBINED_PROFILE_FOLLOWUP_3E8B250_EVIDENCE_20261207.zip",
+    "sha256": "dee940eb32571dd1b4e70fecd4ddad735243651ea733a29029a59b8452d8217d",
+    "bytes": 356044
+  },
+  "files": [
+    {
+      "path": "ASSERTION_AND_COUNTEREXAMPLE_AUDIT.json",
+      "sha256": "c7ccab3073ff7ba37ba0ab0c68c560c4261ffc0e830cb2c2af5dc6747d006a78",
+      "bytes": 4847
+    },
+    {
+      "path": "CLEAN_EXTRACTION_VERIFICATION.json",
+      "sha256": "86585ff69200b172c0fabe428fe196c52f69e88c2365a49ba7775dd02f47137a",
+      "bytes": 467
+    },
+    {
+      "path": "ERC8004_COMBINED_PROFILE_FOLLOWUP_3E8B250_EVIDENCE_20261207.zip",
+      "sha256": "dee940eb32571dd1b4e70fecd4ddad735243651ea733a29029a59b8452d8217d",
+      "bytes": 356044
+    },
+    {
+      "path": "FOLLOW_UP_REPORT_EN.md",
+      "sha256": "5c43008f6ab455cbbe19e2adef19521710478e9ac5f5bf4679b4972c98283081",
+      "bytes": 6294
+    },
+    {
+      "path": "oracle/independent_v1_oracle.py",
+      "sha256": "213a4c98e83c8f5248c4ce5ead8deded42b23ec54af02fad60f8d9677bbc8af1",
+      "bytes": 5863
+    },
+    {
+      "path": "README.md",
+      "sha256": "6402e3e8123724e768c2573f68c2aabed9fef78b329f450ff9439a5e15c8250c",
+      "bytes": 1482
+    },
+    {
+      "path": "REPRODUCE.md",
+      "sha256": "f6543c90bb26e91ebef62ce307a9536c6632ea75c95cf1feed2cdb0e4b19df5a",
+      "bytes": 4402
+    },
+    {
+      "path": "RESULTS.json",
+      "sha256": "db83e301d38183d3d59a7e4e15a621d8163ac720813dfe6bf68434859beb69fe",
+      "bytes": 4006
+    },
+    {
+      "path": "SOURCE_PINS.json",
+      "sha256": "2b18ecabee9a23c6868986ccb906e92566f68f2ea8e83bb042c0d71d46f8f879",
+      "bytes": 3673
+    },
+    {
+      "path": "verify_package.py",
+      "sha256": "cfdd00e7a0a4009adb4027cc544ff7b624409c329e9b6d32cdd9baf4e47ffe7e",
+      "bytes": 1869
+    }
+  ]
+}

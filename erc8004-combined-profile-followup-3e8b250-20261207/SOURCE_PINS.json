@@ -1,0 +1,44 @@
+{
+  "repository": "https://github.com/achemperety/exactzk-zk-inference-escrow",
+  "reviewed_commit": "3e8b2502406c28e6120c1ed7fb8196e8225630ed",
+  "parent_commit": "9bd81c04fe599df806acc7affe3c38bd3911b481",
+  "review_mode": "read-only, isolated checkout; upstream not modified",
+  "foundry_image": {
+    "image": "ghcr.io/foundry-rs/foundry:stable",
+    "digest": "sha256:043752653d5be351c71709091b3db97c4421c907eb40ea294195e7f532aadf46",
+    "forge_version": "1.5.1-stable",
+    "forge_commit": "b0a9dd9ceda36f63e2326ce530c10e6916f4b8a2",
+    "solc_used_by_forge": "0.8.28",
+    "solc_cli_in_image": "NOT_AVAILABLE"
+  },
+  "submodules": {
+    "lib/commerce-payments": "6b0a5ef3f0df973857f558e2d6b5dd645b5e97f9",
+    "lib/erc-8004-contracts": "b9e466c250744a7e06b13dff9d3c2844ed64f825",
+    "lib/forge-std": "bf647bd6046f2f7da30d0c2bf435e5c76a780c1b",
+    "lib/openzeppelin-contracts": "cab19933c33c2ad1d4c7a84864a3601dddfd16f3",
+    "lib/openzeppelin-contracts-upgradeable": "e725abddf1e01cf05ace496e950fc8e243cc7cab"
+  },
+  "review_files": {
+    "foundry.toml": "dbb4c97a0adbd1c2f20c7752efcdd4f4d54af1835ebf0fb9962471e2da7f5423",
+    "test/erc8004-request-binding/RequestBindingVectors.t.sol": "a0772b5b22b0ae0b9c3ebb8211c7e7bd9f24a62f8238196684344ab1749b9cd8",
+    "test/erc8004-request-binding/CanonicalDocumentReader.sol": "5d31c64ae8298c7d9657e2bcb9f1d8190808318167361bf8bc1e1c5e6a78a31e",
+    "scripts/hygiene_scan.sh": "ffdb98cee117f1e7e5ceb027fd1c5900f6bddfaddbca0c916b9887aba50ea3c0",
+    "provenance/TEST_VECTORS.sha256": "a41438e8f04d3aaf559fddf0c8b31ceccbcc4978dc02a5cda69d0308939c9c89",
+    "docs/test-vectors/erc8004-request-binding/combined-v1/combined-v1.json": "bddf5e7d5504985f4aefedf7240d38762504a66118dba646054a4feaf439bc7f",
+    "docs/test-vectors/erc8004-request-binding/combined-v1/combined-v1-controls.json": "8dab212e9100f428d070963da8cbab73395645f2e704cf148b5fc0a9a4b16f60"
+  },
+  "frozen_corpus_sha256": {
+    "docs/test-vectors/erc8004-request-binding/01-copied-hash-same-validator.json": "c3c24389fa112cc91dcad0bec68735bd79c91a58c730c259e1d063cca0085b1a",
+    "docs/test-vectors/erc8004-request-binding/02-copier-chosen-validator.json": "035f5c8f41e45f07d04c787c79d4511c6ef92e91326ef2cfdfd97671dfb125cf",
+    "docs/test-vectors/erc8004-request-binding/03-distinct-hash-recovers.json": "41ac6684d469f1fbaad53f708aacfec34408f0f8e96f9ba4db4bcb2d14c2c010",
+    "docs/test-vectors/erc8004-request-binding/04-open-registration.json": "e4ea9b3d88b061c3a136b3c420835565ac1ab4709d92d549a4886533e19664bc",
+    "docs/test-vectors/erc8004-request-binding/05-missing-agent-id.json": "a10f4749d61e8c2d4b715c79765fe0e2b73b57e4959f5503d4554338399ad026",
+    "docs/test-vectors/erc8004-request-binding/06-mismatched-chain-id.json": "dc488d72f7ff6ea3ccfd6524300c9b231e164e4d4d96c126a9dae706cbed918d",
+    "docs/test-vectors/erc8004-request-binding/07-mismatched-validator.json": "0b164497f20e6d1cb4951a63364efbc5c1b4e4983fe7656fbc227f4fa868fb71",
+    "docs/test-vectors/erc8004-request-binding/combined-v0/combined-v0-controls.json": "73ab833fc1c089d44cc77e1189491210e6b6ed7018bd2587d9142b8ce4cf4b0f",
+    "docs/test-vectors/erc8004-request-binding/combined-v0/combined-v0.json": "644395f25953775ee4e77169611246846e890658435cef448479700b8c343aa8",
+    "docs/test-vectors/erc8004-request-binding/combined-v1/combined-v1-controls.json": "8dab212e9100f428d070963da8cbab73395645f2e704cf148b5fc0a9a4b16f60",
+    "docs/test-vectors/erc8004-request-binding/combined-v1/combined-v1.json": "bddf5e7d5504985f4aefedf7240d38762504a66118dba646054a4feaf439bc7f",
+    "provenance/TEST_VECTORS.sha256": "a41438e8f04d3aaf559fddf0c8b31ceccbcc4978dc02a5cda69d0308939c9c89"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "overall_scoped_verdict": "APPROVE_SCOPED_WITH_OPEN_COMBINED_V1_QUESTIONS",
+  "production_verdict": "HOLD",
+  "source": {
+    "head": "3e8b2502406c28e6120c1ed7fb8196e8225630ed",
+    "parent": "9bd81c04fe599df806acc7affe3c38bd3911b481",
+    "working_tree_upstream_changes": "none",
+    "combined_v0_and_seven_vectors": "BYTE_IDENTICAL",
+    "provenance_TEST_VECTORS_sha256": "CHANGED_ONLY_TO_ADD_COMBINED_V1_PINS"
+  },
+  "regression": {
+    "forge_image": "ghcr.io/foundry-rs/foundry:stable@sha256:043752653d5be351c71709091b3db97c4421c907eb40ea294195e7f532aadf46",
+    "forge": "1.5.1-stable b0a9dd9ceda36f63e2326ce530c10e6916f4b8a2",
+    "solc": "0.8.28 selected by foundry",
+    "command": "forge test --match-path test/erc8004-request-binding/RequestBindingVectors.t.sol -vvv",
+    "result": "21 passed, 0 failed, 0 skipped",
+    "covered": ["seven original vectors", "10 combined-v0 controls", "7 combined-v1 controls", "two integrity paths", "folder/profile/path/provenance guards"]
+  },
+  "independent_model": {
+    "script": "oracle/independent_v1_oracle.py",
+    "control_result": "7/7 expected decisions matched",
+    "boundary_controls": "14 model-level fixtures exercised",
+    "implementation_status": "MODEL_ORACLE_ONLY"
+  },
+  "integrity_mutations": [
+    {
+      "id": "RB24",
+      "operator": "remove _runVector vectorSha256 assertion; append one ASCII space to vector 01",
+      "runtime": "KILLED_SEMANTIC_BY_SECOND_FORGE_INTEGRITY_PATH",
+      "forge": "20 passed, 1 failed; test_vector_files_match_provenance_pins",
+      "static_hygiene": "KILLED: pinned vector byte mismatch",
+      "classification": "KILLED_SEMANTIC"
+    },
+    {
+      "id": "RB25",
+      "operator": "remove provenance comparison; append one ASCII space to vector 01",
+      "runtime": "KILLED_SEMANTIC_BY_COMBINED_V0_VECTOR_HASH",
+      "forge": "20 passed, 1 failed; test_01_copied_hash_same_validator",
+      "static_hygiene": "KILLED: pinned vector byte mismatch",
+      "classification": "KILLED_SEMANTIC"
+    },
+    {
+      "id": "RB26",
+      "operator": "remove both Forge integrity assertions; append one ASCII space to vector 01",
+      "runtime": "SURVIVED_FORGE_RUNTIME_ONLY",
+      "forge": "21 passed, 0 failed, 0 skipped",
+      "static_hygiene": "KILLED: pinned vector byte mismatch",
+      "classification": "SURVIVED_RUNTIME; KILLED_STATIC_HYGIENE",
+      "nonclaim": "This is not a semantic Forge kill; the static path detects the mutation."
+    }
+  ],
+  "legacy_physical_counterexamples": {
+    "RB11": "KILLED by mixed path separator assertion",
+    "RB12": "KILLED by N3 no-chain-id expected decision",
+    "RB14": "KILLED by cross-agent attribution assertions",
+    "RB21": "KILLED by expected-result/provenance assertions; hygiene also failed",
+    "RB22": "KILLED by control-count/provenance assertions; hygiene also failed",
+    "RB23": "KILLED by folder membership and provenance-list assertions; hygiene passed because the empty unpinned JSON was not a hygiene-classified violation"
+  },
+  "platform": {
+    "autocrlf": true,
+    "native_windows_vs_wsl_target_files": "12/12 SHA-256 identical",
+    "target_vector_and_pin_files": "protected by .gitattributes -text",
+    "non_target_shell_and_solidity_files": "CRLF under autocrlf=true; exact bash hygiene invocation requires LF normalization in the Linux container"
+  },
+  "open_combined_v1_questions": [
+    "duplicate optional root members",
+    "duplicates inside nested objects",
+    "first-versus-last value when an open duplicate is accepted",
+    "numbers above 2^53-1 in JavaScript implementations",
+    "EIP-55 checksum requirement",
+    "BOM, invalid UTF-8 and lone-surrogate policy",
+    "serialization policy beyond exact-byte hashing",
+    "maximum nesting depth"
+  ],
+  "not_established": [
+    "deployed implementation conformance",
+    "complete combined-v1 normative semantics",
+    "common-oracle independence for all implementation columns",
+    "production readiness",
+    "historical-state completeness"
+  ]
+}

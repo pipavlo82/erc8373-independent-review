@@ -1,0 +1,11 @@
+{
+  "zip": "ERC8004_COMBINED_PROFILE_FOLLOWUP_3E8B250_EVIDENCE_20261207.zip",
+  "crc_testzip": null,
+  "zip_payload_entries": 60,
+  "manifest_entries": 59,
+  "exact_manifest_coverage": true,
+  "extracted_payload_set_matches_manifest": true,
+  "all_sha256_verified": true,
+  "sha256_failures": [],
+  "publication_note": "The local extraction path was redacted from this diagnostic copy; source, test, oracle, mutation and manifest payloads are otherwise preserved."
+}
