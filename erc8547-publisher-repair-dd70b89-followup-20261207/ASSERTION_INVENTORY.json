@@ -1,0 +1,731 @@
+{
+  "expected_groups": {
+    "anchor": [
+      "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender",
+      "anchor: tx is on Robinhood Chain and calls FlyLogRoots.post",
+      "anchor: post(day, root, count) carries this day, this root and 24 flies",
+      "anchor: the transaction succeeded, in the pinned block",
+      "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+      "anchor: the receipt's bloom contains the contract, the event and the day",
+      "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+    ],
+    "attestations": [
+      "attestations: 24 logs, one per fly",
+      "fly 2: canonical message",
+      "fly 2: trade lines hash to the signed root",
+      "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 34: canonical message",
+      "fly 34: trade lines hash to the signed root",
+      "fly 34: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 85: canonical message",
+      "fly 85: trade lines hash to the signed root",
+      "fly 85: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 95: canonical message",
+      "fly 95: trade lines hash to the signed root",
+      "fly 95: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 96: canonical message",
+      "fly 96: trade lines hash to the signed root",
+      "fly 96: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 126: canonical message",
+      "fly 126: trade lines hash to the signed root",
+      "fly 126: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 137: canonical message",
+      "fly 137: trade lines hash to the signed root",
+      "fly 137: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 392: canonical message",
+      "fly 392: trade lines hash to the signed root",
+      "fly 392: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 472: canonical message",
+      "fly 472: trade lines hash to the signed root",
+      "fly 472: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 483: canonical message",
+      "fly 483: trade lines hash to the signed root",
+      "fly 483: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 496: canonical message",
+      "fly 496: trade lines hash to the signed root",
+      "fly 496: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 502: canonical message",
+      "fly 502: trade lines hash to the signed root",
+      "fly 502: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 565: canonical message",
+      "fly 565: trade lines hash to the signed root",
+      "fly 565: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 615: canonical message",
+      "fly 615: trade lines hash to the signed root",
+      "fly 615: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 716: canonical message",
+      "fly 716: trade lines hash to the signed root",
+      "fly 716: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 720: canonical message",
+      "fly 720: trade lines hash to the signed root",
+      "fly 720: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 805: canonical message",
+      "fly 805: trade lines hash to the signed root",
+      "fly 805: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 820: canonical message",
+      "fly 820: trade lines hash to the signed root",
+      "fly 820: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 839: canonical message",
+      "fly 839: trade lines hash to the signed root",
+      "fly 839: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 849: canonical message",
+      "fly 849: trade lines hash to the signed root",
+      "fly 849: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 911: canonical message",
+      "fly 911: trade lines hash to the signed root",
+      "fly 911: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 963: canonical message",
+      "fly 963: trade lines hash to the signed root",
+      "fly 963: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 968: canonical message",
+      "fly 968: trade lines hash to the signed root",
+      "fly 968: ML-DSA-65 signature (FIPS 204, empty context)",
+      "fly 988: canonical message",
+      "fly 988: trade lines hash to the signed root",
+      "fly 988: ML-DSA-65 signature (FIPS 204, empty context)"
+    ],
+    "bitcoin": [
+      "bitcoin: the stamped file names this root and the contract",
+      "bitcoin: block 979011's 80-byte header hashes to the pinned block hash",
+      "bitcoin: the header's merkle root, previous block and time are the ones recorded",
+      "bitcoin: the header meets its own proof-of-work target",
+      "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+      "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+    ],
+    "manifest_and_lf": [
+      "files: every data file matches SHA256SUMS",
+      "files: the stamped file has LF line endings (a CRLF copy changes its hash; use git or an unconverted copy)"
+    ],
+    "tree_and_proofs": [
+      "day tree: leaf format is pq-leaf-v1, ordered by fly id",
+      "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+      "day tree: root 0xecf21339c70a... recomputed",
+      "day tree: proof for fly 2 (position 0)",
+      "day tree: proof for fly 34 (position 1)",
+      "day tree: proof for fly 85 (position 2)",
+      "day tree: proof for fly 95 (position 3)",
+      "day tree: proof for fly 96 (position 4)",
+      "day tree: proof for fly 126 (position 5)",
+      "day tree: proof for fly 137 (position 6)",
+      "day tree: proof for fly 392 (position 7)",
+      "day tree: proof for fly 472 (position 8)",
+      "day tree: proof for fly 483 (position 9)",
+      "day tree: proof for fly 496 (position 10)",
+      "day tree: proof for fly 502 (position 11)",
+      "day tree: proof for fly 565 (position 12)",
+      "day tree: proof for fly 615 (position 13)",
+      "day tree: proof for fly 716 (position 14)",
+      "day tree: proof for fly 720 (position 15)",
+      "day tree: proof for fly 805 (position 16)",
+      "day tree: proof for fly 820 (position 17)",
+      "day tree: proof for fly 839 (position 18)",
+      "day tree: proof for fly 849 (position 19)",
+      "day tree: proof for fly 911 (position 20)",
+      "day tree: proof for fly 963 (position 21)",
+      "day tree: proof for fly 968 (position 22)",
+      "day tree: proof for fly 988 (position 23)"
+    ]
+  },
+  "independent": {
+    "original": {
+      "executed": 164,
+      "failed": [],
+      "missing": [],
+      "unexpected": []
+    },
+    "typed": {
+      "executed": 164,
+      "failed": [],
+      "missing": [],
+      "unexpected": []
+    }
+  },
+  "old_assertion_count": 107,
+  "publisher_executed_assertions": [
+    {
+      "detail": "",
+      "id": "files: every data file matches SHA256SUMS",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "files: the stamped file has LF line endings (a CRLF copy changes its hash; use git or an unconverted copy)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "attestations: 24 logs, one per fly",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 2: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 2: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 34: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 34: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 34: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 85: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 85: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 85: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 95: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 95: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 95: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 96: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 96: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 96: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 126: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 126: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 126: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 137: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 137: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 137: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 392: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 392: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 392: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 472: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 472: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 472: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 483: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 483: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 483: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 496: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 496: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 496: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 502: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 502: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 502: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 565: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 565: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 565: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 615: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 615: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 615: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 716: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 716: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 716: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 720: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 720: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 720: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 805: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 805: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 805: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 820: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 820: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 820: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 839: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 839: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 839: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 849: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 849: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 849: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 911: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 911: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 911: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 963: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 963: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 963: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 968: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 968: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 968: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 988: canonical message",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 988: trade lines hash to the signed root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "fly 988: ML-DSA-65 signature (FIPS 204, empty context)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: leaf format is pq-leaf-v1, ordered by fly id",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: root 0xecf21339c70a... recomputed",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 2 (position 0)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 34 (position 1)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 85 (position 2)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 95 (position 3)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 96 (position 4)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 126 (position 5)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 137 (position 6)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 392 (position 7)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 472 (position 8)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 483 (position 9)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 496 (position 10)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 502 (position 11)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 565 (position 12)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 615 (position 13)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 716 (position 14)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 720 (position 15)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 805 (position 16)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 820 (position 17)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 839 (position 18)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 849 (position 19)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 911 (position 20)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 963 (position 21)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 968 (position 22)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "day tree: proof for fly 988 (position 23)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "anchor: tx is on Robinhood Chain and calls FlyLogRoots.post",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "anchor: post(day, root, count) carries this day, this root and 24 flies",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "anchor: the transaction succeeded, in the pinned block",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "anchor: the receipt's bloom contains the contract, the event and the day",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "bitcoin: the stamped file names this root and the contract",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "bitcoin: block 979011's 80-byte header hashes to the pinned block hash",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "bitcoin: the header's merkle root, previous block and time are the ones recorded",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "bitcoin: the header meets its own proof-of-work target",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "id": "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header",
+      "ok": true
+    }
+  ],
+  "publisher_gate": {
+    "assertion_count": 115,
+    "classification": "ACCEPTED",
+    "exit": 0,
+    "failed": [],
+    "reported_not_run": [],
+    "skipped": [],
+    "strict_115_gate": true
+  },
+  "publisher_raw": "logs/initial/baseline.stdout"
+}

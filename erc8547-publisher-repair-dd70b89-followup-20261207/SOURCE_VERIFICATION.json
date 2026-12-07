@@ -1,0 +1,173 @@
+{
+  "changed": [
+    "README.md",
+    "SHA256SUMS",
+    "verify.py"
+  ],
+  "manifest_rows_changed": [
+    "README.md",
+    "verify.py"
+  ],
+  "new_blobs": {
+    "README.md": {
+      "blob": "291ce00ddf389d7120d62cff53685232031f5729",
+      "sha256": "1653bbb00266b6cd24707fc93fe15312b3fc51e8862645d73c6f7b79ebe5a62a",
+      "size": 5072
+    },
+    "SHA256SUMS": {
+      "blob": "31bd72eebd872a28caab317ab1945a131e62943f",
+      "sha256": "670c38cfef2ee0b9623fd667dd093da4d438dbfbdbc2d6b6baf53b2b0baf47f7",
+      "size": 1029
+    },
+    "anchor/block.json": {
+      "blob": "6f08346c98d27ce8ea5eaff852080519dd8d20ac",
+      "sha256": "178706de15366dec36138045face34f31585a2b681869cdd280b4246a71d2f26",
+      "size": 488
+    },
+    "anchor/receipt.json": {
+      "blob": "5ef1c77dcf9db308999cd4f47ce0a0c1ba9649f2",
+      "sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+      "size": 1825
+    },
+    "anchor/rootOf-call.json": {
+      "blob": "2eb35175782fb5deab87f9b598a32fea47ae7681",
+      "sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+      "size": 354
+    },
+    "anchor/tx.json": {
+      "blob": "86556cf29b5cedfca275cbabf10a8b131fa4102e",
+      "sha256": "15014deb24e9c3ce04132d4719fc8d246432998b756084f019403fa0ec2f9685",
+      "size": 987
+    },
+    "attestations.json": {
+      "blob": "68c18d7f6000a122e3e88f095b9a10b1e0fb0592",
+      "sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+      "size": 278055
+    },
+    "bitcoin/2026-12-04.txt": {
+      "blob": "141101098037cf0aee96fc08e30dfcbd558e6923",
+      "sha256": "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e",
+      "size": 259
+    },
+    "bitcoin/2026-12-04.txt.ots": {
+      "blob": "fd18e019ddbe32875698c5464a6c9adfe0320606",
+      "sha256": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+      "size": 2648
+    },
+    "bitcoin/block-979011.header.hex": {
+      "blob": "c67f0c0346d9264750ddb23af2423131014e86e3",
+      "sha256": "f887369aa4331a410041b16218f0272daaddfc37c27dea25a02548762ac225b9",
+      "size": 160
+    },
+    "bitcoin/block-979011.json": {
+      "blob": "c2f737ffc6e991d80db96142db1be08aba20131f",
+      "sha256": "e9ded14a1faff2f398d854701ff97e1e5612fcacc1cbcb52e7d9b23f98390599",
+      "size": 302
+    },
+    "day-tree.json": {
+      "blob": "d09665278f4bc5b7bd1515ede82f6c842e36bebf",
+      "sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+      "size": 16639
+    },
+    "verify.py": {
+      "blob": "b5f575b892a6826b0eab49514e6d8a80be41a7ca",
+      "sha256": "ebb91e4b57f693c119bc2684890513777620501fac528099bac15875c8c269ac",
+      "size": 15881
+    }
+  },
+  "old_blobs": {
+    "README.md": {
+      "blob": "eefe66321e056f4aeb5085c6dc6f5012bc05c6b2",
+      "sha256": "429ab10759d9fedb83d75e2d3323354d7744acaf3bdc53ba9d544cbd18f82fc5",
+      "size": 3159
+    },
+    "SHA256SUMS": {
+      "blob": "45273fa88b369e7fff09eacd192c2e48df801b65",
+      "sha256": "cd1549c8bb5b6232c01f2dbf9ff43172973d942cc574f351531cd01e6b2c6894",
+      "size": 1029
+    },
+    "anchor/block.json": {
+      "blob": "6f08346c98d27ce8ea5eaff852080519dd8d20ac",
+      "sha256": "178706de15366dec36138045face34f31585a2b681869cdd280b4246a71d2f26",
+      "size": 488
+    },
+    "anchor/receipt.json": {
+      "blob": "5ef1c77dcf9db308999cd4f47ce0a0c1ba9649f2",
+      "sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+      "size": 1825
+    },
+    "anchor/rootOf-call.json": {
+      "blob": "2eb35175782fb5deab87f9b598a32fea47ae7681",
+      "sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+      "size": 354
+    },
+    "anchor/tx.json": {
+      "blob": "86556cf29b5cedfca275cbabf10a8b131fa4102e",
+      "sha256": "15014deb24e9c3ce04132d4719fc8d246432998b756084f019403fa0ec2f9685",
+      "size": 987
+    },
+    "attestations.json": {
+      "blob": "68c18d7f6000a122e3e88f095b9a10b1e0fb0592",
+      "sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+      "size": 278055
+    },
+    "bitcoin/2026-12-04.txt": {
+      "blob": "141101098037cf0aee96fc08e30dfcbd558e6923",
+      "sha256": "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e",
+      "size": 259
+    },
+    "bitcoin/2026-12-04.txt.ots": {
+      "blob": "fd18e019ddbe32875698c5464a6c9adfe0320606",
+      "sha256": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+      "size": 2648
+    },
+    "bitcoin/block-979011.header.hex": {
+      "blob": "c67f0c0346d9264750ddb23af2423131014e86e3",
+      "sha256": "f887369aa4331a410041b16218f0272daaddfc37c27dea25a02548762ac225b9",
+      "size": 160
+    },
+    "bitcoin/block-979011.json": {
+      "blob": "c2f737ffc6e991d80db96142db1be08aba20131f",
+      "sha256": "e9ded14a1faff2f398d854701ff97e1e5612fcacc1cbcb52e7d9b23f98390599",
+      "size": 302
+    },
+    "day-tree.json": {
+      "blob": "d09665278f4bc5b7bd1515ede82f6c842e36bebf",
+      "sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+      "size": 16639
+    },
+    "verify.py": {
+      "blob": "625e915ab869d4a59c3680919f9ed8700c111659",
+      "sha256": "1ae223c94eb794b8377988d4801ff923281479f4da94da266088c621d948fda9",
+      "size": 6930
+    }
+  },
+  "pins": {
+    "changed_paths": [
+      "M\tevidence/2026-12-04/README.md",
+      "M\tevidence/2026-12-04/SHA256SUMS",
+      "M\tevidence/2026-12-04/verify.py"
+    ],
+    "new": "dd70b898e9806e53d8ec336036fcba796608267e",
+    "old": "ce98c4e03fd70c9670ce5eefd3b5b66ea922926e",
+    "parent": "ce98c4e03fd70c9670ce5eefd3b5b66ea922926e",
+    "pr2319_context": "40812cd1497dd38cfb8f30c98505e1dcbe382612",
+    "repository": "https://github.com/alextitonis/flyai-sdk",
+    "research_public_head_observed": "b33f970b6f348574df0257e498dde9067b6ca18d"
+  },
+  "publisher_manifest_entries_each": 12,
+  "source_diff_apply": "PASS",
+  "source_diff_sha256": "0a91411f6c1d449441bf7b352133ac30aa3adc75937fcebf8359fab46091fde9",
+  "unchanged_data": [
+    "anchor/block.json",
+    "anchor/receipt.json",
+    "anchor/rootOf-call.json",
+    "anchor/tx.json",
+    "attestations.json",
+    "bitcoin/2026-12-04.txt",
+    "bitcoin/2026-12-04.txt.ots",
+    "bitcoin/block-979011.header.hex",
+    "bitcoin/block-979011.json",
+    "day-tree.json"
+  ]
+}

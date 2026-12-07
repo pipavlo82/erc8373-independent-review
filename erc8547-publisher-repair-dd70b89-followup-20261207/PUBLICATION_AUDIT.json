@@ -1,0 +1,48 @@
+{
+  "closed_historical_cases": 8,
+  "exact_named_baseline_count": 115,
+  "historical_negatives": 25,
+  "publisher_assertion_source_sections": {
+    "bloom_ok": [
+      268,
+      275
+    ],
+    "check": [
+      54,
+      58
+    ],
+    "event_ok": [
+      256,
+      261
+    ],
+    "guarded": [
+      61,
+      68
+    ],
+    "recover": [
+      157,
+      165
+    ],
+    "rlp": [
+      115,
+      121
+    ],
+    "sums_ok": [
+      169,
+      180
+    ],
+    "tx_hash_ok": [
+      233,
+      240
+    ]
+  },
+  "unchanged_data_blobs": 10,
+  "verified_scratch_source_mutants": {
+    "constant_predicate_same_id": "4518a8200fe8f6f20ac3a88c5fec66bf6e2d6e780a40e1da0c0bc5229f64bd4c",
+    "dependency_skip": "a93aeacf33e454a5d252d129f6bcb87bb53d53682632375752cf5b9fee7a018f",
+    "duplicate_id_same_count": "008fbd619cc10b04ac25994642034602f037b462c3052a149ea702e5d221403e",
+    "forced_exit_success": "bc1772d57eb7ec2da729b7f340fee97adab641372144dcf76c35c9b7b4e9104f",
+    "omit_assertion": "644bf33efaa28851c3013d1574830a158d26f3d6574d2bec81ad5aefc2215253",
+    "summary_only_success": "1a83e8632f174385cc3ba8b8236635ecf01ce9dc23799fa6a4b45b7f10521607"
+  }
+}

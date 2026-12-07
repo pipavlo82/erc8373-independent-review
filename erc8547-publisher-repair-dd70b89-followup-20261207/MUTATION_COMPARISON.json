@@ -1,0 +1,1512 @@
+{
+  "counts": {
+    "new_frozen_manifest": {
+      "NAMED_FAILURE": 25
+    },
+    "new_semantic": {
+      "NAMED_FAILURE": 25
+    },
+    "old": {
+      "ACCEPTED": 8,
+      "CRASHED": 1,
+      "NAMED_FAILURE": 16
+    }
+  },
+  "expected_equivalent_survivor": "unordered_signed_record_rows",
+  "negative_count": 25,
+  "previous_acceptances": {
+    "call_height": "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root",
+    "call_target": "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root",
+    "event_data": "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+    "event_day": "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+    "event_log_index": "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+    "leaf_version": "day tree: leaf format is pq-leaf-v1, ordered by fly id",
+    "proof_row_position_swap": "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+    "transaction_type2_nonce": "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+  },
+  "raw_log": "logs/initial/historical.stdout",
+  "trials": [
+    {
+      "changes": [
+        {
+          "after_sha256": "bbd892aeda7096d8f37890639b699c6b30ab72bd6a1f14a2000f6978f175e060",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "[0].trades[0] append space",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "line_edit",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: trade lines hash to the signed root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: trade lines hash to the signed root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: trade lines hash to the signed root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.entry_root",
+        "fly.2.signature"
+      ],
+      "sandbox_manifest_sha256": "a74146e47c6a57595069845d47bfb257f2b329f8dcd04e82864e5de3f043da09"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "cba82dcd3339fc8c95cc5b41e2811eaddb8d83d58cdf6f87d46e9528031c121f",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "[0].message append space",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "stored_message_edit",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: canonical message",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+          "day tree: root 0x57b826c10f3b... recomputed",
+          "day tree: proof for fly 2 (position 0)",
+          "day tree: proof for fly 34 (position 1)",
+          "day tree: proof for fly 85 (position 2)",
+          "day tree: proof for fly 95 (position 3)",
+          "day tree: proof for fly 96 (position 4)",
+          "day tree: proof for fly 126 (position 5)",
+          "day tree: proof for fly 137 (position 6)",
+          "day tree: proof for fly 392 (position 7)",
+          "day tree: proof for fly 472 (position 8)",
+          "day tree: proof for fly 483 (position 9)",
+          "day tree: proof for fly 496 (position 10)",
+          "day tree: proof for fly 502 (position 11)",
+          "day tree: proof for fly 565 (position 12)",
+          "day tree: proof for fly 615 (position 13)",
+          "day tree: proof for fly 716 (position 14)",
+          "day tree: proof for fly 720 (position 15)",
+          "day tree: proof for fly 805 (position 16)",
+          "day tree: proof for fly 820 (position 17)",
+          "day tree: proof for fly 839 (position 18)",
+          "day tree: proof for fly 849 (position 19)",
+          "day tree: proof for fly 911 (position 20)",
+          "day tree: proof for fly 963 (position 21)",
+          "day tree: proof for fly 968 (position 22)",
+          "day tree: proof for fly 988 (position 23)",
+          "anchor: post(day, root, count) carries this day, this root and 24 flies",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root",
+          "bitcoin: the stamped file names this root and the contract"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: canonical message",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+          "day tree: root 0x57b826c10f3b... recomputed",
+          "day tree: proof for fly 2 (position 0)",
+          "day tree: proof for fly 34 (position 1)",
+          "day tree: proof for fly 85 (position 2)",
+          "day tree: proof for fly 95 (position 3)",
+          "day tree: proof for fly 96 (position 4)",
+          "day tree: proof for fly 126 (position 5)",
+          "day tree: proof for fly 137 (position 6)",
+          "day tree: proof for fly 392 (position 7)",
+          "day tree: proof for fly 472 (position 8)",
+          "day tree: proof for fly 483 (position 9)",
+          "day tree: proof for fly 496 (position 10)",
+          "day tree: proof for fly 502 (position 11)",
+          "day tree: proof for fly 565 (position 12)",
+          "day tree: proof for fly 615 (position 13)",
+          "day tree: proof for fly 716 (position 14)",
+          "day tree: proof for fly 720 (position 15)",
+          "day tree: proof for fly 805 (position 16)",
+          "day tree: proof for fly 820 (position 17)",
+          "day tree: proof for fly 839 (position 18)",
+          "day tree: proof for fly 849 (position 19)",
+          "day tree: proof for fly 911 (position 20)",
+          "day tree: proof for fly 963 (position 21)",
+          "day tree: proof for fly 968 (position 22)",
+          "day tree: proof for fly 988 (position 23)",
+          "anchor: post(day, root, count) carries this day, this root and 24 flies",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root",
+          "bitcoin: the stamped file names this root and the contract"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: canonical message",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "day tree: leaves recomputed from the messages match the published ones",
+          "day tree: root 0x57b826c10f3b... recomputed",
+          "day tree: proof for fly 2",
+          "day tree: proof for fly 34",
+          "day tree: proof for fly 85",
+          "day tree: proof for fly 95",
+          "day tree: proof for fly 96",
+          "day tree: proof for fly 126",
+          "day tree: proof for fly 137",
+          "day tree: proof for fly 392",
+          "day tree: proof for fly 472",
+          "day tree: proof for fly 483",
+          "day tree: proof for fly 496",
+          "day tree: proof for fly 502",
+          "day tree: proof for fly 565",
+          "day tree: proof for fly 615",
+          "day tree: proof for fly 716",
+          "day tree: proof for fly 720",
+          "day tree: proof for fly 805",
+          "day tree: proof for fly 820",
+          "day tree: proof for fly 839",
+          "day tree: proof for fly 849",
+          "day tree: proof for fly 911",
+          "day tree: proof for fly 963",
+          "day tree: proof for fly 968",
+          "day tree: proof for fly 988",
+          "anchor: post(day, root, count) carries this day, this root and 24 flies",
+          "anchor: rootOf(20791) at the pinned block returns the root",
+          "bitcoin: the stamped file names this root and the contract"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.message"
+      ],
+      "sandbox_manifest_sha256": "6c20d7088457e4966b6beca4720223891b1c74663c51750d7d88f54a104f6818"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "446c035100c7296b7a30e35eab30645351fcca42ba40a9a078f88662ddc39a41",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "[0].signature last hex digit",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "signature_bit",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.signature"
+      ],
+      "sandbox_manifest_sha256": "28516604ede54c67db89bab24b1cc6346ce1c9c29d5e1b5d999a42e0e98714dd"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "7dbf714ec6c6a5140a9e3b3e09c21b4d9a9fc702f667b2d053f8629216093deb",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "[0].public_key last hex digit",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "key_bit",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.signature"
+      ],
+      "sandbox_manifest_sha256": "bbafe3e478fc1eee412df2320722e1b32297a7a3e2c64394bd005b179bcdae69"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "6f01d238b89518674dd16b69816c27f7dcc61846cfb95af64c438a294e53ff3c",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "[0].alg",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "algorithm_label",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.signature"
+      ],
+      "sandbox_manifest_sha256": "6be372bd06f4783f79291e6274bdfac280947fb5b2877f7a41ee4d077c6b4fac"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "ea8d75402204e30a4b1dc420f1a4f4021f96aa3f727fc27db2c06889d60120d6",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "swap signatures [0] <-> [1]",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "cross_record_signature",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.signature",
+        "fly.34.signature"
+      ],
+      "sandbox_manifest_sha256": "ed8399718d50bef6b407d1b038818233c543d8f974d4951e6926909398fd383c"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "ce16ab6ef5f8e89d84cb9199631eb41f1c86cb089a1db95aae3c3c7dc989be83",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "swap key and signature pairs [0] <-> [1]",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "coordinated_key_signature",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.signature",
+        "fly.34.signature"
+      ],
+      "sandbox_manifest_sha256": "e599c5ed770342588f6bded82b9303c3e7a3b7d56ffb42226ba583079fdd1c54"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "46377bd616f7b01c540415dc4e2ddab97c4dc9c3b89e49b7b7374f3779abf9c3",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "swap messages [0] <-> [1]",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "cross_record_message",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "fly 2: canonical message",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: canonical message",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)",
+          "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+          "day tree: root 0x169b7a6833b4... recomputed",
+          "day tree: proof for fly 2 (position 0)",
+          "day tree: proof for fly 34 (position 1)",
+          "day tree: proof for fly 85 (position 2)",
+          "day tree: proof for fly 95 (position 3)",
+          "day tree: proof for fly 96 (position 4)",
+          "day tree: proof for fly 126 (position 5)",
+          "day tree: proof for fly 137 (position 6)",
+          "day tree: proof for fly 392 (position 7)",
+          "day tree: proof for fly 472 (position 8)",
+          "day tree: proof for fly 483 (position 9)",
+          "day tree: proof for fly 496 (position 10)",
+          "day tree: proof for fly 502 (position 11)",
+          "day tree: proof for fly 565 (position 12)",
+          "day tree: proof for fly 615 (position 13)",
+          "day tree: proof for fly 716 (position 14)",
+          "day tree: proof for fly 720 (position 15)",
+          "day tree: proof for fly 805 (position 16)",
+          "day tree: proof for fly 820 (position 17)",
+          "day tree: proof for fly 839 (position 18)",
+          "day tree: proof for fly 849 (position 19)",
+          "day tree: proof for fly 911 (position 20)",
+          "day tree: proof for fly 963 (position 21)",
+          "day tree: proof for fly 968 (position 22)",
+          "day tree: proof for fly 988 (position 23)",
+          "anchor: post(day, root, count) carries this day, this root and 24 flies",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root",
+          "bitcoin: the stamped file names this root and the contract"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: canonical message",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: canonical message",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)",
+          "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+          "day tree: root 0x169b7a6833b4... recomputed",
+          "day tree: proof for fly 2 (position 0)",
+          "day tree: proof for fly 34 (position 1)",
+          "day tree: proof for fly 85 (position 2)",
+          "day tree: proof for fly 95 (position 3)",
+          "day tree: proof for fly 96 (position 4)",
+          "day tree: proof for fly 126 (position 5)",
+          "day tree: proof for fly 137 (position 6)",
+          "day tree: proof for fly 392 (position 7)",
+          "day tree: proof for fly 472 (position 8)",
+          "day tree: proof for fly 483 (position 9)",
+          "day tree: proof for fly 496 (position 10)",
+          "day tree: proof for fly 502 (position 11)",
+          "day tree: proof for fly 565 (position 12)",
+          "day tree: proof for fly 615 (position 13)",
+          "day tree: proof for fly 716 (position 14)",
+          "day tree: proof for fly 720 (position 15)",
+          "day tree: proof for fly 805 (position 16)",
+          "day tree: proof for fly 820 (position 17)",
+          "day tree: proof for fly 839 (position 18)",
+          "day tree: proof for fly 849 (position 19)",
+          "day tree: proof for fly 911 (position 20)",
+          "day tree: proof for fly 963 (position 21)",
+          "day tree: proof for fly 968 (position 22)",
+          "day tree: proof for fly 988 (position 23)",
+          "anchor: post(day, root, count) carries this day, this root and 24 flies",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root",
+          "bitcoin: the stamped file names this root and the contract"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "fly 2: canonical message",
+          "fly 2: ML-DSA-65 signature (FIPS 204, empty context)",
+          "fly 34: canonical message",
+          "fly 34: ML-DSA-65 signature (FIPS 204, empty context)",
+          "day tree: leaves recomputed from the messages match the published ones",
+          "day tree: root 0x169b7a6833b4... recomputed",
+          "day tree: proof for fly 2",
+          "day tree: proof for fly 34",
+          "day tree: proof for fly 85",
+          "day tree: proof for fly 95",
+          "day tree: proof for fly 96",
+          "day tree: proof for fly 126",
+          "day tree: proof for fly 137",
+          "day tree: proof for fly 392",
+          "day tree: proof for fly 472",
+          "day tree: proof for fly 483",
+          "day tree: proof for fly 496",
+          "day tree: proof for fly 502",
+          "day tree: proof for fly 565",
+          "day tree: proof for fly 615",
+          "day tree: proof for fly 716",
+          "day tree: proof for fly 720",
+          "day tree: proof for fly 805",
+          "day tree: proof for fly 820",
+          "day tree: proof for fly 839",
+          "day tree: proof for fly 849",
+          "day tree: proof for fly 911",
+          "day tree: proof for fly 963",
+          "day tree: proof for fly 968",
+          "day tree: proof for fly 988",
+          "anchor: post(day, root, count) carries this day, this root and 24 flies",
+          "anchor: rootOf(20791) at the pinned block returns the root",
+          "bitcoin: the stamped file names this root and the contract"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.message",
+        "fly.34.message"
+      ],
+      "sandbox_manifest_sha256": "f674769734ff1f067728af1bbc5d43a888102a6ed1b6de94747031b500172ba5"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "7d0fc096f1d3d62776762485a065ee09fa3330b3897fe0fa404fb5984b4f69e5",
+          "before_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "edit": ".leaves[0].proof[0].hash last hex digit",
+          "file": "day-tree.json"
+        }
+      ],
+      "id": "sibling_bit",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "day tree: proof for fly 2 (position 0)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: proof for fly 2 (position 0)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: proof for fly 2"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.proof_path",
+        "fly.2.proof_root"
+      ],
+      "sandbox_manifest_sha256": "355353374b9be3c3d183f559e89cdded0d39409f7b923e8f8204baa2141560e8"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "30df5a7f10c20ee957f3cd938ee53870ced3036089ea5109a21b0a942fceabcd",
+          "before_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "edit": ".leaves[0].proof[0].left",
+          "file": "day-tree.json"
+        }
+      ],
+      "id": "sibling_direction",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "day tree: proof for fly 2 (position 0)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: proof for fly 2 (position 0)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: proof for fly 2"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.proof_path",
+        "fly.2.proof_root"
+      ],
+      "sandbox_manifest_sha256": "15d24a59a591c403888aefb8352b77f0936cc6114e4bd5a6f516462c914de9b2"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "0a7195e9ea26019654c77377c038b4f87e19af2ba5aa30a70c02fd50d61561cb",
+          "before_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "edit": "swap complete leaf/proof rows [0] <-> [1]",
+          "file": "day-tree.json"
+        }
+      ],
+      "id": "proof_row_position_swap",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+          "day tree: proof for fly 34 (position 0)",
+          "day tree: proof for fly 2 (position 1)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: published leaves are in fly-id order and match the recomputed ones, row by row",
+          "day tree: proof for fly 34 (position 0)",
+          "day tree: proof for fly 2 (position 1)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "tree.order"
+      ],
+      "sandbox_manifest_sha256": "1c3835058347deb8f26903e0212baa2b99869b71fc24e89c5707d134b87291c7"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "2c3ca69e6394ec12e50e1b03dd604a47bba981a1a18d636e01867d8c3089f6ed",
+          "before_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "edit": "swap proofs of flies 2 and 34",
+          "file": "day-tree.json"
+        }
+      ],
+      "id": "proof_path_cross_swap",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "day tree: proof for fly 2 (position 0)",
+          "day tree: proof for fly 34 (position 1)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: proof for fly 2 (position 0)",
+          "day tree: proof for fly 34 (position 1)"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: proof for fly 2",
+          "day tree: proof for fly 34"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "fly.2.proof_root",
+        "fly.34.proof_root"
+      ],
+      "sandbox_manifest_sha256": "321f829c0ff2e7fcd3e146c73eebc51fc4415b074fc0bcb2f35e6b312f81f21c"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "5847911cdaf3b566083a3c08f197fec659a150afd0c272e3093798fac903cd1c",
+          "before_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "edit": ".root last hex digit",
+          "file": "day-tree.json"
+        }
+      ],
+      "id": "advertised_root",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "day tree: root 0xecf21339c70a... recomputed"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: root 0xecf21339c70a... recomputed"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: root 0xecf21339c70a... recomputed"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "tree.root"
+      ],
+      "sandbox_manifest_sha256": "75f92b0e2c25fb57e453a3550ebb88bbeba50c9a789afb260dfbe3db687bd6e0"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "3099ef3a1f58b315581f49466fcc6c979a01ef470423c1a5eaa65eebf0fc8def",
+          "before_sha256": "ac0919ed99521d097c06450cfdabcf482779ef93732c7a539cf354255bcee2b9",
+          "edit": ".leaf_format",
+          "file": "day-tree.json"
+        }
+      ],
+      "id": "leaf_version",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "day tree: leaf format is pq-leaf-v1, ordered by fly id"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "day tree: leaf format is pq-leaf-v1, ordered by fly id"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "tree.order"
+      ],
+      "sandbox_manifest_sha256": "f74c77ce465f85ec68e8d625a2770af90c4a9c78659f7792a5ac1a9110652bdd"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "7df199cd215f3354561ca7af99bc93c99e632d99b1f5b6e16025308b7a05a437",
+          "before_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "edit": ".logs[0].topics[1] day",
+          "file": "anchor/receipt.json"
+        }
+      ],
+      "id": "event_day",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "event.topic_emitter_day"
+      ],
+      "sandbox_manifest_sha256": "0e28bae18bad19f6a5805ebc127b4f55c37fe94d18f686c65b5d66299c4b8e6b"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "a5c81330e606cbcb6382c65fd4516b0323a232a196bd9d9424ed7d2e711b5c7d",
+          "before_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "edit": ".logs[0].logIndex",
+          "file": "anchor/receipt.json"
+        }
+      ],
+      "id": "event_log_index",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "event.position"
+      ],
+      "sandbox_manifest_sha256": "3980529a0c0a58da72f0f0b9982322935a097dad05dac47217baddcdd4b31336"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "953555af73aaee09fdc4e81c48b14676e6f791988db124d183307eb8b280b797",
+          "before_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "edit": ".logs[0].data root",
+          "file": "anchor/receipt.json"
+        }
+      ],
+      "id": "event_data",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "event.root_count"
+      ],
+      "sandbox_manifest_sha256": "1b861b9b1694556d777c340aec26ba813e9b1db3049ac959e88d07120c18a813"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "f717e2f59ad8da1f2cb10a31a6e1eaa66d6b799c4e6f41646a8f4fc43543e968",
+          "before_sha256": "15014deb24e9c3ce04132d4719fc8d246432998b756084f019403fa0ec2f9685",
+          "edit": ".nonce",
+          "file": "anchor/tx.json"
+        }
+      ],
+      "id": "transaction_type2_nonce",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "transaction.hash",
+        "transaction.sender"
+      ],
+      "sandbox_manifest_sha256": "992378af313868e9e03ee88423fb5092d44e4ce1df2d78fb9ba733923eeb1bf9"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "6423049306773d657cd22941d693c4ae86a895b2b146c291c2d04def43e95829",
+          "before_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "edit": ".block",
+          "file": "anchor/rootOf-call.json"
+        }
+      ],
+      "id": "call_height",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "state.call_binding"
+      ],
+      "sandbox_manifest_sha256": "5e7fb97c1749759dbff4d8aaa6450347c9d1abede1dfd84388efef0e590cb0b5"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "3125dcd3366b9df8f621fb3575b2483b6b88c73c4d4e4f9e6d7d307e1b17108f",
+          "before_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "edit": ".contract",
+          "file": "anchor/rootOf-call.json"
+        }
+      ],
+      "id": "call_target",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "state.call_binding"
+      ],
+      "sandbox_manifest_sha256": "6c7b52b8a8dc20525931079f8ab979e6f9a83150057d1dccf60cfeed9167a394"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "319fe2eca6ef96ed8fd0a403c6efd72c91ab8e06ddcb83b0bc78701994f8b573",
+          "before_sha256": "e41ca42af4125d4617d813dc90f9da8325505d92ed5074d2f0d0c7a2c4049c6e",
+          "edit": "append one LF to original",
+          "file": "bitcoin/2026-12-04.txt"
+        }
+      ],
+      "id": "stamped_document",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof is for SHA-256 of the stamped file"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "ots.document"
+      ],
+      "sandbox_manifest_sha256": "fa0526e3bded2fd88d46c0352089afa4ee37348397f95ff6d7baf68f61e4b4b0"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "ee5a7236b99d1529562641a1df572a55807a51fbbecbdaa4c9a46fb306784fad",
+          "before_sha256": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+          "edit": "append 00 to detached timestamp",
+          "file": "bitcoin/2026-12-04.txt.ots"
+        }
+      ],
+      "id": "ots_trailing_byte",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 105,
+        "classification": "CRASHED",
+        "exit": 1,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "ots.document"
+      ],
+      "sandbox_manifest_sha256": "50ae0b85788cae7928aff9d66297448eb0a1f6178df5d163f2aab733bbc98c36"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "bbd1d3da71c33656383294945dcd3d1f2a5038dfc92a9894d90a4ffa24267c84",
+          "before_sha256": "a79d0bd6b8fcd780c9013685397bffa56bec64e5d4d0b588311403cfc8dbfbcd",
+          "edit": "flip bit at detached document digest offset 33",
+          "file": "bitcoin/2026-12-04.txt.ots"
+        }
+      ],
+      "id": "ots_stamped_digest",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "ots.document"
+      ],
+      "sandbox_manifest_sha256": "d0d3930c15b01e2f0661b84f557e8d2764496cf829ab3e48b60fb98e2c2480d4"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "cbf0394cbd1aa44065225ee29005d3dee617f108229dd9c1a907756926910185",
+          "before_sha256": "f887369aa4331a410041b16218f0272daaddfc37c27dea25a02548762ac225b9",
+          "edit": "flip first nibble of merkle root field",
+          "file": "bitcoin/block-979011.header.hex"
+        }
+      ],
+      "id": "ots_bitcoin_merkle",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "bitcoin: block 979011's 80-byte header hashes to the pinned block hash",
+          "bitcoin: the header's merkle root, previous block and time are the ones recorded",
+          "bitcoin: the header meets its own proof-of-work target",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: block 979011's 80-byte header hashes to the pinned block hash",
+          "bitcoin: the header's merkle root, previous block and time are the ones recorded",
+          "bitcoin: the header meets its own proof-of-work target",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: block 979011's header hashes to its block hash",
+          "bitcoin: the header's merkle root is the one recorded",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "ots.roots"
+      ],
+      "sandbox_manifest_sha256": "06092976e7834c194826e1d685122aa03b8b2da96a4b59d99a1c947afdc83a6c"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "953555af73aaee09fdc4e81c48b14676e6f791988db124d183307eb8b280b797",
+          "before_sha256": "ca4a4c0b37c5fa62da00f090750f34adf5cf400ec9f27f1c12e66ebbee24e9bd",
+          "edit": ".logs[0].data root replaced with zero",
+          "file": "anchor/receipt.json"
+        },
+        {
+          "after_sha256": "f5f0f1a3c232b25650f65f49215ee2f909763572b9c6018bff3799ec80191509",
+          "before_sha256": "cb58b0e8d873b12092dba9664a1bf0794b63bcca54b7d296598ca73c123d700d",
+          "edit": ".result set to zero",
+          "file": "anchor/rootOf-call.json"
+        }
+      ],
+      "id": "coordinated_event_and_state",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS",
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index",
+          "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "anchor: rootOf(20791) at the pinned block returns the root"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [
+        "event.root_count",
+        "state.result"
+      ],
+      "sandbox_manifest_sha256": "3af1dea91b0f0ee5634d3c694f5231494243a9431f119711d968e975f975f774"
+    },
+    {
+      "changes": [
+        {
+          "after_sha256": "6ad96641f50f3cac5c3eefb16679a83493a544faf39fb8ced05260fde43fb79b",
+          "before_sha256": "d8a4fdaed19e831e754f3ffb1668075cbf3558a78d6d27126b4adcd21e1012b5",
+          "edit": "reverse all signed records; tree uses fly IDs",
+          "file": "attestations.json"
+        }
+      ],
+      "id": "unordered_signed_record_rows",
+      "new_frozen_manifest": {
+        "assertion_count": 115,
+        "classification": "NAMED_FAILURE",
+        "exit": 1,
+        "failed": [
+          "files: every data file matches SHA256SUMS"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "new_semantic": {
+        "assertion_count": 115,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": true
+      },
+      "old": {
+        "assertion_count": 107,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "prior_independent_witnesses": [],
+      "sandbox_manifest_sha256": "7a59f262ab369cf67dbedb91e954f870b701f91a5ed5c56f9aa3eaefddf3d9a9"
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "crypto": {
+    "published_log_topic": "0x82e8e67be9e3deee44ce4d86f652a88bba40b9c2726e3ff2ad58ac96de00beb5",
+    "sender": "0x86c7faa0d873bab52f793e75fe34304b7a4c0f89",
+    "signing_hash": "0x39d8e3c467f4333426d3ce160b3080755c11fa4e19d508697536368394a59ad3",
+    "transaction_hash": "0xa00bb1a24e2ee1521aaa8daa22107062c00dc228af3af322ccdc40b125de0484"
+  },
+  "dependencies": {
+    "dilithium-py": {
+      "new": {
+        "assertion_count": 1,
+        "classification": "CONTROLLED_DEPENDENCY_FAILURE",
+        "exit": 1,
+        "failed": [
+          "missing library: dilithium_py. pip install pycryptodome dilithium-py opentimestamps"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 0,
+        "classification": "CRASHED",
+        "exit": 1,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      }
+    },
+    "opentimestamps": {
+      "new": {
+        "assertion_count": 115,
+        "classification": "CONTROLLED_DEPENDENCY_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 105,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [
+          "skip bitcoin .ots check: pip install opentimestamps (or run `ots verify bitcoin/2026-12-04.txt.ots`)"
+        ],
+        "strict_115_gate": false
+      }
+    },
+    "pycryptodome": {
+      "new": {
+        "assertion_count": 1,
+        "classification": "CONTROLLED_DEPENDENCY_FAILURE",
+        "exit": 1,
+        "failed": [
+          "missing library: Crypto. pip install pycryptodome dilithium-py opentimestamps"
+        ],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 0,
+        "classification": "CRASHED",
+        "exit": 1,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [],
+        "strict_115_gate": false
+      }
+    },
+    "pycryptodomex": {
+      "new": {
+        "assertion_count": 115,
+        "classification": "CONTROLLED_DEPENDENCY_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 105,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [
+          "skip bitcoin .ots check: pip install opentimestamps (or run `ots verify bitcoin/2026-12-04.txt.ots`)"
+        ],
+        "strict_115_gate": false
+      }
+    },
+    "python-bitcoinlib": {
+      "new": {
+        "assertion_count": 115,
+        "classification": "CONTROLLED_DEPENDENCY_FAILURE",
+        "exit": 1,
+        "failed": [
+          "bitcoin: the .ots proof (read to its last byte) is for SHA-256 of the stamped file",
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "reported_not_run": [
+          "bitcoin: a Bitcoin attestation at height 979011 whose merkle root matches the header"
+        ],
+        "skipped": [],
+        "strict_115_gate": false
+      },
+      "old": {
+        "assertion_count": 105,
+        "classification": "ACCEPTED",
+        "exit": 0,
+        "failed": [],
+        "reported_not_run": [],
+        "skipped": [
+          "skip bitcoin .ots check: pip install opentimestamps (or run `ots verify bitcoin/2026-12-04.txt.ots`)"
+        ],
+        "strict_115_gate": false
+      }
+    }
+  },
+  "healthy_publisher_assertions": 115,
+  "helper_gaps": [
+    "no_curve_point_at_x",
+    "parity_two",
+    "short_digest"
+  ],
+  "historical_negative_results": {
+    "new_frozen_manifest": {
+      "NAMED_FAILURE": 25
+    },
+    "new_semantic": {
+      "NAMED_FAILURE": 25
+    },
+    "old": {
+      "ACCEPTED": 8,
+      "CRASHED": 1,
+      "NAMED_FAILURE": 16
+    }
+  },
+  "malformed_tx_json": {
+    "assertion_count": 102,
+    "classification": "CRASHED",
+    "exit": 1,
+    "failed": [],
+    "reported_not_run": [],
+    "skipped": [],
+    "strict_115_gate": false
+  },
+  "manifest_omission_accepted": true,
+  "source_mutations": {
+    "constant_predicate_same_id": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "duplicate_ids": [],
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "dependency_skip": {
+      "assertion_count": 114,
+      "classification": "NAMED_FAILURE",
+      "duplicate_ids": [],
+      "exit": 1,
+      "failed": [
+        "all 115 checks ran"
+      ],
+      "reported_not_run": [],
+      "skipped": [
+        "skip OTS control: unavailable dependency"
+      ],
+      "strict_115_gate": false
+    },
+    "duplicate_id_same_count": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "duplicate_ids": [
+        "files: every data file matches SHA256SUMS"
+      ],
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "forced_exit_success": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "duplicate_ids": [],
+      "exit": 0,
+      "failed": [
+        "anchor: rootOf(20791), called on the pinned contract and chain at the pinned block (after the post), returns the root"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "omit_assertion": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "duplicate_ids": [],
+      "exit": 1,
+      "failed": [
+        "all 115 checks ran"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "summary_only_success": {
+      "assertion_count": 0,
+      "classification": "ACCEPTED",
+      "duplicate_ids": [],
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    }
+  },
+  "supplemental": {
+    "call_chain_id_float": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "event_block_number": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "event_removed_numeric_zero": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "event_transaction_index": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "event_wrong_transaction_hash": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "receipt_bloom_extra_bit": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "receipt_bloom_zero": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the receipt's bloom contains the contract, the event and the day"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "receipt_wrong_type": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "tx_high_s": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_inconsistent_v": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "tx_invalid_chain_id": {
+      "assertion_count": 103,
+      "classification": "CRASHED",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_missing_gas": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_missing_input": {
+      "assertion_count": 102,
+      "classification": "CRASHED",
+      "exit": 1,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_noncanonical_nonce": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "tx_null_access_list": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_numeric_nonce": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_r_at_curve_order": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_r_without_curve_point": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_truncated_hex_destination": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender",
+        "anchor: tx is on Robinhood Chain and calls FlyLogRoots.post"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_wrong_receipt_sender": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_wrong_y_parity": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_y_parity_out_of_domain": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_zero_r": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    },
+    "tx_zero_s": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the signed EIP-1559 transaction re-encodes to its pinned hash and recovers its sender"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    }
+  },
+  "typed_mutations": {
+    "historical_call_chain_id": {
+      "assertion_count": 115,
+      "classification": "ACCEPTED",
+      "exit": 0,
+      "failed": [],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": true
+    },
+    "receipt_removed": {
+      "assertion_count": 115,
+      "classification": "NAMED_FAILURE",
+      "exit": 1,
+      "failed": [
+        "anchor: the receipt has one Posted(day, root, flies) event with this day, root and count at the pinned log index"
+      ],
+      "reported_not_run": [],
+      "skipped": [],
+      "strict_115_gate": false
+    }
+  }
+}

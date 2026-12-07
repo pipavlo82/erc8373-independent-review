@@ -1,0 +1,13 @@
+{
+  "changed_paths": [
+    "M\tevidence/2026-12-04/README.md",
+    "M\tevidence/2026-12-04/SHA256SUMS",
+    "M\tevidence/2026-12-04/verify.py"
+  ],
+  "new": "dd70b898e9806e53d8ec336036fcba796608267e",
+  "old": "ce98c4e03fd70c9670ce5eefd3b5b66ea922926e",
+  "parent": "ce98c4e03fd70c9670ce5eefd3b5b66ea922926e",
+  "pr2319_context": "40812cd1497dd38cfb8f30c98505e1dcbe382612",
+  "repository": "https://github.com/alextitonis/flyai-sdk",
+  "research_public_head_observed": "b33f970b6f348574df0257e498dde9067b6ca18d"
+}
