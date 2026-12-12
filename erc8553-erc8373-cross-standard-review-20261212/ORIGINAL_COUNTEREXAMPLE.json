@@ -1,0 +1,647 @@
+{
+  "parent": "e7070a85650f31489802039135c05ef654466720b2aa49aeffecd04083c7b388",
+  "source_sha256": "b830c4f1cf2030c7a2a91483eb8e3dbd6219ddbdda24449693c977c47f3c3a66",
+  "command": "python -B run.py",
+  "timeline": [
+    {
+      "id": "A",
+      "A": 100,
+      "B": 100,
+      "key": "A",
+      "prev": null
+    },
+    {
+      "id": "B",
+      "A": 150,
+      "B": 170,
+      "key": "B",
+      "prev": "A",
+      "recovery": {
+        "at": 140,
+        "epoch": 1,
+        "current": 1,
+        "consumed": 0,
+        "commit": true,
+        "route": true
+      }
+    },
+    {
+      "id": "C",
+      "A": 250,
+      "B": 280,
+      "key": "C",
+      "prev": "B",
+      "recovery": {
+        "at": 240,
+        "epoch": 2,
+        "current": 2,
+        "consumed": 1,
+        "commit": true,
+        "route": true
+      }
+    }
+  ],
+  "incidents": [
+    {
+      "at": 120,
+      "type": "incident",
+      "authority": "verified"
+    },
+    {
+      "at": 230,
+      "type": "incident",
+      "authority": "verified"
+    }
+  ],
+  "queries": [
+    {
+      "id": "cycle_two_250",
+      "at": 250,
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false
+      },
+      "old": {
+        "id": "cycle_two_250",
+        "input_sha256": "ca6a758b6cc4da6b12606724d698640ad946df17c010377132f1e3bac871c2e3",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                250,
+                0,
+                0
+              ],
+              "binding": "B",
+              "state": "in_force",
+              "reason": "valid_companion",
+              "eligible": true
+            }
+          ],
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+          "reason": "earliest_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": [
+            {
+              "event": "p",
+              "key": "B",
+              "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+              "valid": true
+            }
+          ]
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "t": 250,
+            "resolution": "in_force",
+            "diagnostic": null,
+            "binding": "B",
+            "admission": "admitted"
+          }
+        ],
+        "crypto": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true,
+            "ordinal": 41,
+            "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+            "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+          }
+        ]
+      },
+      "repaired": {
+        "id": "cycle_two_250",
+        "input_sha256": "ca6a758b6cc4da6b12606724d698640ad946df17c010377132f1e3bac871c2e3",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                250,
+                0,
+                0
+              ],
+              "binding": null,
+              "state": "authority_revoked",
+              "reason": "incident_unlifted",
+              "eligible": false
+            }
+          ],
+          "decision": "UNANNOUNCED",
+          "selected": null,
+          "key0": null,
+          "reason": "none_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": []
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "t": 250,
+            "resolution": "authority_revoked",
+            "diagnostic": "incident_unlifted",
+            "binding": null,
+            "admission": "admitted"
+          }
+        ],
+        "crypto": []
+      },
+      "old_failed_fields": [
+        "calls",
+        "decision",
+        "events",
+        "key0",
+        "reason",
+        "selected"
+      ]
+    },
+    {
+      "id": "cycle_two_260",
+      "at": 260,
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              260,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false
+      },
+      "old": {
+        "id": "cycle_two_260",
+        "input_sha256": "fd01834e4a22ddb2d837a926ca8f5e4d1d18b3473b4580f192d50a789624a379",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                260,
+                0,
+                0
+              ],
+              "binding": "B",
+              "state": "in_force",
+              "reason": "valid_companion",
+              "eligible": true
+            }
+          ],
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+          "reason": "earliest_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": [
+            {
+              "event": "p",
+              "key": "B",
+              "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+              "valid": true
+            }
+          ]
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              260,
+              0,
+              0
+            ],
+            "t": 260,
+            "resolution": "in_force",
+            "diagnostic": null,
+            "binding": "B",
+            "admission": "admitted"
+          }
+        ],
+        "crypto": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true,
+            "ordinal": 42,
+            "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+            "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+          }
+        ]
+      },
+      "repaired": {
+        "id": "cycle_two_260",
+        "input_sha256": "fd01834e4a22ddb2d837a926ca8f5e4d1d18b3473b4580f192d50a789624a379",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                260,
+                0,
+                0
+              ],
+              "binding": null,
+              "state": "authority_revoked",
+              "reason": "incident_unlifted",
+              "eligible": false
+            }
+          ],
+          "decision": "UNANNOUNCED",
+          "selected": null,
+          "key0": null,
+          "reason": "none_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": []
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              260,
+              0,
+              0
+            ],
+            "t": 260,
+            "resolution": "authority_revoked",
+            "diagnostic": "incident_unlifted",
+            "binding": null,
+            "admission": "admitted"
+          }
+        ],
+        "crypto": []
+      },
+      "old_failed_fields": [
+        "calls",
+        "decision",
+        "events",
+        "key0",
+        "reason",
+        "selected"
+      ]
+    },
+    {
+      "id": "cycle_two_279",
+      "at": 279,
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              279,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false
+      },
+      "old": {
+        "id": "cycle_two_279",
+        "input_sha256": "3af6704d9b9ef680bf4942b8dc62c157bfff834416e1c756974460c0c22920e2",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                279,
+                0,
+                0
+              ],
+              "binding": "B",
+              "state": "in_force",
+              "reason": "valid_companion",
+              "eligible": true
+            }
+          ],
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+          "reason": "earliest_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": [
+            {
+              "event": "p",
+              "key": "B",
+              "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+              "valid": true
+            }
+          ]
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              279,
+              0,
+              0
+            ],
+            "t": 279,
+            "resolution": "in_force",
+            "diagnostic": null,
+            "binding": "B",
+            "admission": "admitted"
+          }
+        ],
+        "crypto": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true,
+            "ordinal": 43,
+            "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+            "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+          }
+        ]
+      },
+      "repaired": {
+        "id": "cycle_two_279",
+        "input_sha256": "3af6704d9b9ef680bf4942b8dc62c157bfff834416e1c756974460c0c22920e2",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                279,
+                0,
+                0
+              ],
+              "binding": null,
+              "state": "authority_revoked",
+              "reason": "incident_unlifted",
+              "eligible": false
+            }
+          ],
+          "decision": "UNANNOUNCED",
+          "selected": null,
+          "key0": null,
+          "reason": "none_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": []
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              279,
+              0,
+              0
+            ],
+            "t": 279,
+            "resolution": "authority_revoked",
+            "diagnostic": "incident_unlifted",
+            "binding": null,
+            "admission": "admitted"
+          }
+        ],
+        "crypto": []
+      },
+      "old_failed_fields": [
+        "calls",
+        "decision",
+        "events",
+        "key0",
+        "reason",
+        "selected"
+      ]
+    },
+    {
+      "id": "cycle_two_280",
+      "at": 280,
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false
+      },
+      "old": {
+        "id": "cycle_two_280",
+        "input_sha256": "e16d6a7fd4bebe8e8ede8021908753870f19428714af12ba0a3517e2b0f39a9e",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                280,
+                0,
+                0
+              ],
+              "binding": "C",
+              "state": "in_force",
+              "reason": "valid_companion",
+              "eligible": true
+            }
+          ],
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+          "reason": "earliest_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": [
+            {
+              "event": "p",
+              "key": "C",
+              "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+              "valid": true
+            }
+          ]
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "t": 280,
+            "resolution": "in_force",
+            "diagnostic": null,
+            "binding": "C",
+            "admission": "admitted"
+          }
+        ],
+        "crypto": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true,
+            "ordinal": 44,
+            "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+            "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+          }
+        ]
+      },
+      "repaired": {
+        "id": "cycle_two_280",
+        "input_sha256": "e16d6a7fd4bebe8e8ede8021908753870f19428714af12ba0a3517e2b0f39a9e",
+        "actual": {
+          "events": [
+            {
+              "event": "p",
+              "position": [
+                31337,
+                280,
+                0,
+                0
+              ],
+              "binding": "C",
+              "state": "in_force",
+              "reason": "valid_companion",
+              "eligible": true
+            }
+          ],
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+          "reason": "earliest_eligible",
+          "recovery": "admitted",
+          "execution": false,
+          "calls": [
+            {
+              "event": "p",
+              "key": "C",
+              "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+              "valid": true
+            }
+          ]
+        },
+        "steps": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "t": 280,
+            "resolution": "in_force",
+            "diagnostic": null,
+            "binding": "C",
+            "admission": "admitted"
+          }
+        ],
+        "crypto": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true,
+            "ordinal": 41,
+            "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+            "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+          }
+        ]
+      },
+      "old_failed_fields": []
+    }
+  ]
+}

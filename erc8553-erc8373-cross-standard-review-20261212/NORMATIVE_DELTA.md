@@ -1,0 +1,27 @@
+# Frozen normative delta
+
+Read the included [ERC-8553](sources/erc-8553.md), [ERC-8373](sources/erc-8373.md), [parent diff](sources/announcement.diff) and [source identities](SOURCE_PINS.json). Line numbers refer to the original frozen files. Both PRs were open at collection. The comparison is conditional on the texts as pinned.
+
+| Source | Requirement and effect |
+|---|---|
+| [ERC-8553 #2347, 301–311](https://github.com/ethereum/ERCs/blob/f0061f7c5686d261847b17ae7f6c087b4769b5f4/ERCS/erc-8553.md#L301-L311) | A link is optional. The artifact names schema chained_wots.v1, chainId, verifier, account and key0. Reliance always requires its valid companion. The pre-cutoff classical acceptance rule of 8373 alone is insufficient. |
+| [8553, 311–315](https://github.com/ethereum/ERCs/blob/f0061f7c5686d261847b17ae7f6c087b4769b5f4/ERCS/erc-8553.md#L311-L315) | New relative to 78f4200f515db26b411ba81418973c29fba93e1b. Resolve at the anchor. Ignore the record outside in_force, including unverifiable resolution. No attempt using an earlier binding. |
+| 8553, 315–327 | Retained. Enumerate the identity's anchoring-contract events from its first binding to a finalized checkpoint on the chain named in the announcement. Select the earliest qualifying record for chain, verifier and account. State how completeness was established. A list alone is insufficient. Incomplete coverage requires unannounced. |
+| 8553, 327–330 | New clarification in 327–329. Unannounced is evidence only. A later announcement cannot replace the origin. Read the account for the current key and use account recovery to replace a lost chain. |
+| 8553, 101–123, 131–132, 230–244, 247–279, 402–414 | Key context and digest bind the protected operation. A key use advances the index before external calls. A recovery closes the old index. The optional registry has its own read and release conditions. A signer must keep the index and digest record, avoid a second digest and fail closed on uncertain freshness. |
+| [ERC-8373 #2361, 95–133](https://github.com/ethereum/ERCs/blob/faf01463e31d5b9174f61fb0e491384856d90e91/ERCS/erc-8373.md#L95-L133) | Recompute the artifact identifier and verify its 32 raw bytes in pure mode with empty context under the governing authenticated key. The general direct binding-statement preimage and the artifact route are separate. |
+| 8373, 159–176, 188–200, 324–335 | The model selects pq_key_binding.v2 for as-of semantics. Consider authenticated relevant history through t. Activation B is inclusive. At R authority ends. A malformed chain is unverifiable in scope. No predecessor reactivation. Profile v1 has a different malformation scope. No v1 equivalence is assumed. General artifact decisions report the applied profile and cutoffs. This study outputs only the optional link relation. |
+| [8373, 202–213](https://github.com/ethereum/ERCs/blob/faf01463e31d5b9174f61fb0e491384856d90e91/ERCS/erc-8373.md#L202-L213) | Establish terminal history. Apply unverifiable authority, verified owner retirement, unknown subtype, unlifted incident, held rotation, then ordinary state in that order. Set aside refuted records. Equality in anchor time is on the ended side. |
+| 8373, 233–253, 269–271 | Strict incident, recovery and binding ordering. The designated route, commitment, current unconsumed epoch and different predecessor key are necessary. Only admission coupled with activation lifts the incident for a later artifact. Refusal leaves the prior state in place. The lab exercises a subset of admission predicates. |
+| [8373, 285–309](https://github.com/ethereum/ERCs/blob/faf01463e31d5b9174f61fb0e491384856d90e91/ERCS/erc-8373.md#L285-L309) | Terminal authority is judged at the record's position. The classical-only terminal_incident route depends on the correct tip, authenticated owner transaction and prior qualifying independent fleet designation. A failed PQ signature cannot be retried as classical-only. This exception concerns a terminal record. It never waives an announcement companion. |
+| 8373, 291 and 297 | Chain IDs must agree before comparing block, transaction and log indices. Finality of relied-on records and decision-bearing anchors is required. Reorganized inclusions require fresh positions. |
+
+## Three independent vocabularies
+
+1. Ordinary resolved states are pre_baseline, in_force and authority_revoked. A null state in the model means no usable resolution, or that the candidate was excluded before resolution.
+2. Refuted or unverifiable evidence may govern a step without becoming a fourth binding state. ANNOUNCED and UNANNOUNCED are local labels for the link outcome. They carry no grant.
+3. terminal_history_unverifiable, terminal_authority_unverifiable, terminal_subtype_unknown, rotation_ownership_unverifiable, position_not_final and anchor_not_final are diagnostics. Additional local reason strings in the matrix identify test branches. No reason string determines a state.
+
+## Interaction between position and time
+
+Matching tuples provide the same within-chain event order. The use differs. ERC-8373 uses positions for particular authority comparisons, while ordinary activation and terminal applicability use anchor time. In same_time_terminal_later_log the incident's transaction is later in the block yet its timestamp equals t. The frozen time-inclusive rule ends authority. Clarify the position wording before importing a log-prefix interpretation. This is a draft-alignment question.

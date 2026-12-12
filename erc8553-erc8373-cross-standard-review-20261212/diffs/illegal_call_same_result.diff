@@ -1,0 +1,10 @@
+--- model.py
++++ model.py
+@@ -86,6 +86,7 @@
+                     if not ok and b['prev'] is not None:
+                         pass  # sole permitted binding already tried
+             elif s is None:
++                if e['signature'] and x['bindings']:verify(e,x['bindings'][0]['key'])
+                 unknown.append(pos)
+         elif r=='position_not_final':unknown.append(None)
+         out.append(dict(event=e['id'],position=list(pos),binding=b and b['id'],state=s,reason=r,eligible=ok))

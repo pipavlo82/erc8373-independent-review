@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -79,7 +79,7 @@
+             recovery=admit or recovery
+             steps.append(dict(event=e['id'],position=pos,t=e['time'],resolution=s,diagnostic=r,binding=b and b['id'],admission=admit))
+             if s=='in_force':
+-                if e['signature'] is None:r='companion_missing'
++                if e['signature'] is None:r='companion_missing';ok=True
+                 else:
+                     ok=verify(e,b['key'])
+                     r='valid_companion' if ok else 'invalid_companion'

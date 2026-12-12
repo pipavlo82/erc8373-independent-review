@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -128,7 +128,7 @@
+         else:raise ValueError(op)
+         steps.append(dict(op=op,material=tag,index=idx,generation=gen,known=fresh,spent=len(ledger),message=msg,cached=bool(cache)))
+     pair=(tag,idx)
+-    if not fresh:d='HOLD_STALE'
++    if not fresh:d='ALLOW_SIGN' if hint=='UNANNOUNCED' else 'HOLD_STALE'
+     elif race:d='ONE_RESERVATION'
+     elif pair not in ledger:d='READY_TO_RESERVE'
+     elif ledger[pair]!=msg:d='HOLD_CHANGED_DIGEST'

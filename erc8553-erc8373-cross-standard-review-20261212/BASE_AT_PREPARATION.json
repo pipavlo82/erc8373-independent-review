@@ -1,0 +1,10 @@
+{
+  "repo": "https://github.com/pipavlo82/erc8373-independent-review",
+  "main": "3cf887a1d6c5a9a221a62509a1aeeef61132f7fb",
+  "tree": "0d2218d89b499ab4d75a02609cbedf01ac7a42c1",
+  "tracked": 245,
+  "checked_at": "2026-12-12T20:25:18.797081+00:00",
+  "initial_evidence_snapshot": "2c32cec87da8994b1e51777e0380228aad413852",
+  "intervening_additions": 18,
+  "scope": "Local candidate on the later clean base. The archive retains the earlier repository observation. The two ERC source commits are unchanged."
+}

@@ -1,0 +1,10 @@
+{
+  "local_order_observation": "2026-12-12T20:12:16.375876+00:00",
+  "files": {
+    "derive.py": "73aa12c1190663a5aea5db13844f162b9217275173d815ae44eb05cd584b4682",
+    "INDEPENDENT_EXPECTED_RESULTS.json": "85e4234bf36ce46143bd9cb2b8a8f528e4476e76d3b2fabd7b9c46169d73f6ed",
+    "CASES.json": "d372ae622c03572363960a508a4acd3aa572ecf04eb5eca1694ae411f00a17cf",
+    "COMPANIONS.json": "3e61df8204f992192fe81f6fe811194d034eda4bc9bb4a9d33cc69d81e49c64f"
+  },
+  "delta": "After first comparison, correct different_key0 and add different_key0_before. Original snapshot retained under history. No independent timestamp."
+}

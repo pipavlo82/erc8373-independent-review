@@ -1,0 +1,5491 @@
+{
+  "baseline_exit": 0,
+  "summary": {
+    "SEMANTIC_KILL": 42,
+    "STATIC_KILL": 0,
+    "CRASH": 2,
+    "SURVIVOR": 0,
+    "EQUIVALENT": 0,
+    "NOT_RUN": 0
+  },
+  "variants": [
+    {
+      "id": "fallback",
+      "target": "old_key",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "7102902e1a2ce5448faa6b4bb7dc38f73146b304789428c0566c20e393418802",
+      "diff": "diffs/fallback.diff",
+      "diff_sha256": "8049aaf5739bca5239bb074703fde79985c40dc9f6b40823d666565cceddf20c",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "old_key": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "old_key_invalid": [
+          "calls"
+        ],
+        "different_key0": [
+          "calls",
+          "events",
+          "key0",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "7102902e1a2ce5448faa6b4bb7dc38f73146b304789428c0566c20e393418802",
+      "all_rows_sha256": "0ba30306381c2a0943795ac286d9558045007deefe16b68c986e493b5bab30e3",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false,
+          "ordinal": 9,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 10,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "unverifiable_as_active",
+      "target": "held",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "5b862bf52e9ed31e5eb5ff05e48184fff0f2e64dc95497b59b81017e3e5875e6",
+      "diff": "diffs/unverifiable_as_active.diff",
+      "diff_sha256": "9ff9c1e53118502b2e20f3b1ef44551e36f01760064b20fd126708444fb63278",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "held": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "held_then_later": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "unverified_callpath": [
+          "calls",
+          "events"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "5b862bf52e9ed31e5eb5ff05e48184fff0f2e64dc95497b59b81017e3e5875e6",
+      "all_rows_sha256": "1bc7209c9f07c3d5f4bc32f9db28a8023da2397884f3d31b043f66514c03f794",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 7,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "absent_companion",
+      "target": "missing",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "587d06146778bd7933304b6fb458f1d850ecd6d3e3c6c1b98d923ea31cb3f037",
+      "diff": "diffs/absent_companion.diff",
+      "diff_sha256": "4141a6a78efec5f90b6a0d8978860cf25ea575bd934e746cdc212de020a174c5",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "semantic_mismatches": {
+        "missing": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "classical": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "587d06146778bd7933304b6fb458f1d850ecd6d3e3c6c1b98d923ea31cb3f037",
+      "all_rows_sha256": "18f06229d00a14fb7c0cbed60dcf4b6654942ffbab6c04fff352a7a54090d955",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "classical_only",
+      "target": "classical",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "a7acb4b757077d5a483363f37c5e528ff4f64c20008ca38fae24b1232d7637bf",
+      "diff": "diffs/classical_only.diff",
+      "diff_sha256": "14c841be3ce8a89a201544e9052e58b72da7877e19859574b4c29eaaf25d71b3",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "semantic_mismatches": {
+        "classical": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "a7acb4b757077d5a483363f37c5e528ff4f64c20008ca38fae24b1232d7637bf",
+      "all_rows_sha256": "d1d930b5a9e550b831f12f5a6b5ecce7feef15209d1820b95e0b40ad67ac3266",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "named_chain",
+      "target": "other_chain",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "95482d3d995828e902e301ce603c11e2fb35215ff3982463cb3ddfbd0c37e8fe",
+      "diff": "diffs/named_chain.diff",
+      "diff_sha256": "d0f09a3f0f77ea39d5ff83f04e57003bec3bfc9e559f5891ea3196c7f3fa8724",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              7,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "chain_mismatch",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              7,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "chain_mismatch",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              7,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "other_chain": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "foreign_before_local": [
+          "calls",
+          "events",
+          "key0",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "95482d3d995828e902e301ce603c11e2fb35215ff3982463cb3ddfbd0c37e8fe",
+      "all_rows_sha256": "df80a4bd9c87d157d5abf3724c19e6e8ffd0ead5a64de4a83b0d2ccefe5037e8",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 17,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "finality",
+      "target": "unfinalized",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "ed96edc516eba818b7607a7fde15637772d602d9a42afc5ced0557e248df071d",
+      "diff": "diffs/finality.diff",
+      "diff_sha256": "dc7e6d9a42199ec42933f3b8941ab8cc205e57542dcfce64e62c4738e1ec9c9a",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_unfinalized",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_unfinalized",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_unfinalized",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_unfinalized",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "unfinalized": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "ed96edc516eba818b7607a7fde15637772d602d9a42afc5ced0557e248df071d",
+      "all_rows_sha256": "b4f9f1ed96f4ed66b51e1950aad08b77cd5516d3913937cdba8062cf96d40bf4",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 25,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "target": "partial",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "69df9d56796318a8f599cdaae39d5dfb75f05fb28081b8537aaf78dee36f1c2c",
+      "diff": "diffs/coverage.diff",
+      "diff_sha256": "49abd4b9353a10f6d79e70dfd236d2e08c4fd288cf574c6ad2a971037612c8fa",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "partial": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "69df9d56796318a8f599cdaae39d5dfb75f05fb28081b8537aaf78dee36f1c2c",
+      "all_rows_sha256": "266dbd647db2275798620a5e8e29ea8363981088ebf77b723877684e5e420d3d",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 25,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "latest",
+      "target": "logs",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "1587ea481da10f8070dee004396c9e082733c2879861807ccb68c061b9c2f0fd",
+      "diff": "diffs/latest.diff",
+      "diff_sha256": "ac050b791d28f4698ab0634cce32eff256e2cbaeeba54493b1a099929ebe95b0",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              1,
+              3
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              2
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              1,
+              3
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              2
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              1,
+              3
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              2
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "blocks": [
+          "key0",
+          "selected"
+        ],
+        "transactions": [
+          "key0",
+          "selected"
+        ],
+        "logs": [
+          "key0",
+          "selected"
+        ],
+        "different_key0_before": [
+          "key0",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "1587ea481da10f8070dee004396c9e082733c2879861807ccb68c061b9c2f0fd",
+      "all_rows_sha256": "667c15c945fe45ea793cb7bf0848bf13e5eb9892ada85e2e8da08a3870008631",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 22,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 23,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "foreign_sort",
+      "target": "foreign_before_local",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "634eecddc98b6187a57e95a1d78295a207bec34bb998a8e526ec94d458d25098",
+      "diff": "diffs/foreign_sort.diff",
+      "diff_sha256": "d0caddbf97e0ae7b55249b63cd33147e23637c739e910f176e9b2726d7779ea5",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "f",
+            "position": [
+              7,
+              18,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "chain_mismatch",
+            "eligible": false
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "f",
+            "position": [
+              7,
+              18,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "chain_mismatch",
+            "eligible": false
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "f",
+            "position": [
+              7,
+              18,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "f",
+        "key0": "0x42bf9e6571f579665a558c625ab5131553c9c35990ccb2deed76f48dbffdaf61",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "f",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "other_chain": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "foreign_before_local": [
+          "calls",
+          "events",
+          "key0",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "634eecddc98b6187a57e95a1d78295a207bec34bb998a8e526ec94d458d25098",
+      "all_rows_sha256": "df80a4bd9c87d157d5abf3724c19e6e8ffd0ead5a64de4a83b0d2ccefe5037e8",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "f",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 18,
+          "digest": "7186a036ac8ddb3e9ab47911d0411cd9b19993583564e28dfc698d1f0f6ec415",
+          "signature_sha256": "3bfc54cbbeaf2173d32442b2bee12d748f91c9f298263a1e61ea036153718b26"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 19,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "absence_grants",
+      "target": "sign_unknown_state",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "53b0587c74cd2df206ecb9c3d4b123260faf70d2dd082f789d03b0e7157f8520",
+      "diff": "diffs/absence_grants.diff",
+      "diff_sha256": "c5c8ad839db48e81c463d69f52a2c08d11ad2b2b9e33273e9b1f15d1a880bcee",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "baseline": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "mutated": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "ALLOW_SIGN",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "semantic_mismatches": {
+        "sign_rollback": [
+          "decision"
+        ],
+        "sign_restore_backup": [
+          "decision"
+        ],
+        "sign_clone": [
+          "decision"
+        ],
+        "sign_old_generation": [
+          "decision"
+        ],
+        "sign_unknown_state": [
+          "decision"
+        ],
+        "sign_unknown_restored": [
+          "decision"
+        ],
+        "sign_stale_slot": [
+          "decision"
+        ],
+        "sign_reorg_slot": [
+          "decision"
+        ],
+        "sign_rollback_after_aba": [
+          "decision"
+        ],
+        "sign_lost_freshness": [
+          "decision"
+        ],
+        "sign_rollback_different": [
+          "decision"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "53b0587c74cd2df206ecb9c3d4b123260faf70d2dd082f789d03b0e7157f8520",
+      "all_rows_sha256": "d03acd347121b990739ba25d31dd3ed5b2956916a3292c03eeb817ed49646505",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "generation_reset",
+      "target": "sign_aba",
+      "scope": "review_policy",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "8bf18125873d05b3e85006946e8e9f5674402d86672f1b3e2fc61d256a52e7c2",
+      "diff": "diffs/generation_reset.diff",
+      "diff_sha256": "a30c2a33797b11cc63db9987befc65465d12cc4cd37ccab4669ccff82c0b09d3",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 2,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "baseline": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 2,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "mutated": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 2,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "semantic_mismatches": {
+        "sign_aba": [
+          "decision",
+          "spent_pairs"
+        ],
+        "sign_rollback_after_aba": [
+          "local_only_would_allocate",
+          "spent_pairs"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "8bf18125873d05b3e85006946e8e9f5674402d86672f1b3e2fc61d256a52e7c2",
+      "all_rows_sha256": "973c61cdda25cbad3e7dfd5afa027c12b0f75bcf8fb53fce98aea3b5783ac18b",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "restored_index",
+      "target": "sign_rollback",
+      "scope": "review_policy",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "1640f6c9c84beedea0c0c84cf2cb08c731549911c201ed119f9e018243c0af61",
+      "diff": "diffs/restored_index.diff",
+      "diff_sha256": "83215aa315e2c7bfed6b0e33931b0c115b00c90e1be1b11aaf74f6df70cecb47",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "baseline": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "mutated": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "semantic_mismatches": {
+        "sign_rollback": [
+          "local_only_would_allocate",
+          "spent_pairs"
+        ],
+        "sign_rollback_after_aba": [
+          "local_only_would_allocate",
+          "spent_pairs"
+        ],
+        "sign_rollback_different": [
+          "local_only_would_allocate",
+          "spent_pairs"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "1640f6c9c84beedea0c0c84cf2cb08c731549911c201ed119f9e018243c0af61",
+      "all_rows_sha256": "1fa9a078c4385a50394d46c4fe6c04ef63d3599dc9588b288c9a685e1c1b9125",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "restore_reuse",
+      "target": "sign_rollback",
+      "scope": "review_policy",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "87ca2777b4e98d72a9ff6bc6c0153fe0047cfafff641328a78842c25d1509402",
+      "diff": "diffs/restore_reuse.diff",
+      "diff_sha256": "d5763f2fcc679a48a34d19a419aaf7477179f6bcdeae464a86866dee5b0a2ce9",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "baseline": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "mutated": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "semantic_mismatches": {
+        "sign_rollback": [
+          "decision"
+        ],
+        "sign_restore_backup": [
+          "decision"
+        ],
+        "sign_clone": [
+          "decision"
+        ],
+        "sign_rollback_after_aba": [
+          "decision"
+        ],
+        "sign_rollback_different": [
+          "decision"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "87ca2777b4e98d72a9ff6bc6c0153fe0047cfafff641328a78842c25d1509402",
+      "all_rows_sha256": "2fa1b37e0021e3ed108cb762d99b6bdff399f6ffc44ade8ff679980b54f4799d",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "resign",
+      "target": "sign_interrupted",
+      "scope": "review_policy",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "2680863b82a31c9392593bfae3d1a845975a439a93c709413f49f19bcbc03686",
+      "diff": "diffs/resign.diff",
+      "diff_sha256": "d2bcfc5a86aa255428d6d405a822a0e49cc7cd6987742ff0b4efd71e686a13f1",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "baseline": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "mutated": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RESIGN",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "semantic_mismatches": {
+        "sign_interrupted": [
+          "decision"
+        ],
+        "sign_old_same_bytes": [
+          "decision"
+        ],
+        "sign_after_refusal": [
+          "decision"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "2680863b82a31c9392593bfae3d1a845975a439a93c709413f49f19bcbc03686",
+      "all_rows_sha256": "c627d307abc20a9a28ed093b53662bce29cb35059ccc9179fbc9f382da784206",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "historical_execution",
+      "target": "history_only",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "4f8c9ff160422ed23b42c6a76a1bb2858c8e272cf7fb92473ade74369706547c",
+      "diff": "diffs/historical_execution.diff",
+      "diff_sha256": "0a38a869c84d9f05797b4db34f8f29a24f4eb2974b34e29e1d059404b6ea9e8e",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": true,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "history_only": [
+          "execution"
+        ],
+        "new_owner_history": [
+          "execution"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "4f8c9ff160422ed23b42c6a76a1bb2858c8e272cf7fb92473ade74369706547c",
+      "all_rows_sha256": "39deb08a17acd5e4ba7de564a312df3589aeb3e3dad15538dff631483e6a7d9b",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 16,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "initial_unguarded_probe",
+      "target": "no_key",
+      "scope": "original_probe_error",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "520842d3e420af248bc8b2bd2c0a77c87ab8e13e44084cb3fbb85984ba796e00",
+      "diff": "diffs/initial_unguarded_probe.diff",
+      "diff_sha256": "13d01f6919abf08d50619e5e7a72a3dfc5cfa59f73ddfbce922c2eac5801c483",
+      "exit_code": 1,
+      "error": "IndexError: list index out of range",
+      "classification": "CRASH",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "no_binding_chain",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "no_binding_chain",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": null,
+      "semantic_mismatches": {},
+      "executed_rows": 74,
+      "executed_module": "520842d3e420af248bc8b2bd2c0a77c87ab8e13e44084cb3fbb85984ba796e00",
+      "all_rows_sha256": null,
+      "command": "python -B execute.py",
+      "call_trace": null,
+      "crash_case": "no_key"
+    },
+    {
+      "id": "illegal_call_same_result",
+      "target": "unverified_callpath",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "b76253d051a93e822ddc3f41b3fcf0b55e5079be2d08031a332136752c9fa8de",
+      "diff": "diffs/illegal_call_same_result.diff",
+      "diff_sha256": "43513d4a474b9ba36ecb14cc7f5cfe3b9f401c90d06628515fb8a1afe6ad330c",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "held": [
+          "calls"
+        ],
+        "unverified_terminal": [
+          "calls"
+        ],
+        "unknown_terminal": [
+          "calls"
+        ],
+        "terminal_history": [
+          "calls"
+        ],
+        "unknown_before_owner": [
+          "calls"
+        ],
+        "pending_anchor": [
+          "calls"
+        ],
+        "bad_chain": [
+          "calls"
+        ],
+        "backdated": [
+          "calls"
+        ],
+        "R_lt_B": [
+          "calls"
+        ],
+        "missing_resolution": [
+          "calls"
+        ],
+        "early_unknown": [
+          "calls"
+        ],
+        "held_then_later": [
+          "calls"
+        ],
+        "early_good_late_unknown": [
+          "calls"
+        ],
+        "unverified_callpath": [
+          "calls"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "b76253d051a93e822ddc3f41b3fcf0b55e5079be2d08031a332136752c9fa8de",
+      "all_rows_sha256": "cf9faea6e70a5950f6adb5310de0a1e0162a8dc7ec5d081021ab33fe99e34cde",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 49,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+        }
+      ]
+    },
+    {
+      "id": "activation_exclusive",
+      "target": "rotation_boundary",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "967f4e46624688ef6cdeda13c65bc060759cd0dacbc90fb2b54e93987f2517ae",
+      "diff": "diffs/activation_exclusive.diff",
+      "diff_sha256": "4aed568a8743475590244f3f7881ef8a0a18fb58e06028d22d858e855d48ba4c",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "old_key": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "old_key_invalid": [
+          "calls",
+          "events"
+        ],
+        "rotation_boundary": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "recovery_active": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "old_material_return": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "different_key0": [
+          "calls",
+          "events",
+          "key0",
+          "selected"
+        ],
+        "revoked_successor": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_170": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_280": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_280": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_365": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_delayed_500": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_between_365": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_rotation_340": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "967f4e46624688ef6cdeda13c65bc060759cd0dacbc90fb2b54e93987f2517ae",
+      "all_rows_sha256": "99b2b0ca619d187cb35e67cee7961a9f5e0fa92472290f55cba556d43e4a059c",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 11,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+        }
+      ]
+    },
+    {
+      "id": "early_lift",
+      "target": "recovery_wait",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "79aaf1bd023390fd06e66f94d5bb7cd99afea352c9851585a632f3636acd28d1",
+      "diff": "diffs/early_lift.diff",
+      "diff_sha256": "b2f1bb591084620124dfe5411700d77047f23616a1d67d1b56cd7dce59350f1b",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "recovery_wait": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "recover_pair": [
+          "calls",
+          "events",
+          "key0",
+          "selected"
+        ],
+        "cycle_two_150": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_169": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_250": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_260": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_279": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_279": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_330": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_350": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_364": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_delayed_280": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_delayed_499": [
+          "calls",
+          "events"
+        ],
+        "cycle_between_330": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_between_364": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "79aaf1bd023390fd06e66f94d5bb7cd99afea352c9851585a632f3636acd28d1",
+      "all_rows_sha256": "f0a995bb1775ce45dba916c74b3e8cfa6f0a594bd403dbfde12d39b48225c874",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 13,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "global_lift_regression",
+      "target": "cycle_two_250",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "3f215a3dbdb3073c5d56e19be66d70dfbf2f076b86093d9f43d3bdc758bfe1af",
+      "diff": "diffs/global_lift_regression.diff",
+      "diff_sha256": "ddd80f2a3ca4fd179501c1d2ba21ce407107229602f644e290bcdffa6649f67f",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "cycle_two_250": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_260": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_279": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_279": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_330": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_350": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_364": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_delayed_280": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_delayed_499": [
+          "calls",
+          "events"
+        ],
+        "cycle_between_330": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_between_364": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "3f215a3dbdb3073c5d56e19be66d70dfbf2f076b86093d9f43d3bdc758bfe1af",
+      "all_rows_sha256": "f77899c55108c6ca3735983bb0b3a524d2ffca8192372e828b0345b1ef0f2569",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 41,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+        }
+      ],
+      "parent_behavior_reproduced": true,
+      "old_104_mismatches": 0,
+      "targeted_mismatches": 11,
+      "basis": "ERC-8373:207,211,241,269"
+    },
+    {
+      "id": "predecessor_recovery",
+      "target": "same_material",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "223aa1481ec39a6ccf7eacb0ca28e263c54f624ad0e3fad9e445cb68d0663723",
+      "diff": "diffs/predecessor_recovery.diff",
+      "diff_sha256": "2cd3e9c38f4bab84fee0df7df74918cdf28645ec49260382a54b0d066f592afd",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_predecessor_key",
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_predecessor_key",
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "same_material": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "recovery",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "223aa1481ec39a6ccf7eacb0ca28e263c54f624ad0e3fad9e445cb68d0663723",
+      "all_rows_sha256": "51567f8bdb61569d66fc5b80204e04f8f219f84cebc6cc05086ef361c8cab310",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 15,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "history_authentication",
+      "target": "bare_rpc",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "de34a19c92645091f86b4cc41c0fbcd38b173513c34633edee696345e5531901",
+      "diff": "diffs/history_authentication.diff",
+      "diff_sha256": "5b9883992786eb9002bf57428125313662200e77d90f5e6790ec4f869a51ced8",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_unauthenticated",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_unauthenticated",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_unauthenticated",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_unauthenticated",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "bare_rpc": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "de34a19c92645091f86b4cc41c0fbcd38b173513c34633edee696345e5531901",
+      "all_rows_sha256": "e8d47ff126381a4608abc38b6586b2bd5f629173e1b5429b13bb3a2e084d7ae9",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 25,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "contract_scope",
+      "target": "contract",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "8d0cc227761f5d13748354119e6f8b8669effb807a40264c01e8d00e8d1512df",
+      "diff": "diffs/contract_scope.diff",
+      "diff_sha256": "c7645f8c6026fa9525817520ca3f03670424e6de9d9c6287a46d64a43b251d5b",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_contract",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_contract",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "contract": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "8d0cc227761f5d13748354119e6f8b8669effb807a40264c01e8d00e8d1512df",
+      "all_rows_sha256": "1af74cfdd1c51cb5e4c70f4a816299ef1cd7f348f39d3f25caa4797c91568c35",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 18,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "replaced_checkpoint",
+      "target": "reorg",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "c4d05b834d603cd8f422624edd3c89d366ccdd00c5c1327e63cfc12633024cb7",
+      "diff": "diffs/replaced_checkpoint.diff",
+      "diff_sha256": "72b933aeab4e6776f0c222af4eb7e15399f871e77bf42055e721d4329bc84792",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_replaced",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_replaced",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_replaced",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_replaced",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "reorg": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "c4d05b834d603cd8f422624edd3c89d366ccdd00c5c1327e63cfc12633024cb7",
+      "all_rows_sha256": "566b24fd1fca350d551cdf4c6c052e01c5584195df8eefabab4725741ed3c8d3",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 25,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "tx_order",
+      "target": "transactions",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "e0e02c476779008167cb8b6e82862e77e2422d3aa84242c2360683bf6565e823",
+      "diff": "diffs/tx_order.diff",
+      "diff_sha256": "176fdd11752daa8a29c82e3dc3f5c0a947d5fdba79244440dad78b4d0dcfca39",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              2,
+              4
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              1
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              2,
+              4
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              1
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              2,
+              4
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              1
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "transactions": [
+          "key0",
+          "selected"
+        ],
+        "logs": [
+          "key0",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "e0e02c476779008167cb8b6e82862e77e2422d3aa84242c2360683bf6565e823",
+      "all_rows_sha256": "7b9758b7507f3e25d68b5fdbd8115368a80fb741bfb4cd5be7ca4becbc3e812b",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 20,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 21,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "target": "identity",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "b4422df8222ef4cb0a6908e2073f6a250e5ef349ef19e0d544690e886c3d4915",
+      "diff": "diffs/identity.diff",
+      "diff_sha256": "f2934b8ed5a05364498e47c6f57b2cb0d6a86f1b7ff5f4de48fabf3ddf2f7e43",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_identity",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_identity",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "identity": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "b4422df8222ef4cb0a6908e2073f6a250e5ef349ef19e0d544690e886c3d4915",
+      "all_rows_sha256": "228bd6303e041a97da1478c087e995b78bc135e9eedd4083d78f30ed5d38d2f0",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 18,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "changed_fee",
+      "target": "sign_fee_replacement",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "39829978baead743769d207907e7a18954f092154c51c8e573c66af740248b19",
+      "diff": "diffs/changed_fee.diff",
+      "diff_sha256": "81bba00c390710b65ce3653176c0f93406e5c4365022ed07ba7ab18b6194035e",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_CHANGED_DIGEST",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "baseline": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_CHANGED_DIGEST",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "mutated": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "semantic_mismatches": {
+        "sign_fee_replacement": [
+          "decision"
+        ],
+        "sign_double_request": [
+          "decision"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "39829978baead743769d207907e7a18954f092154c51c8e573c66af740248b19",
+      "all_rows_sha256": "367774e623f7baa17be0218bddd7b3ceb987291b37e3ccfff8aa286f0a80935d",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "unconfirmed_successor",
+      "target": "pending_anchor",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "2c15f69662aa64e72223ebbace159d88e6b0bbf33b612b3b087b6836c59bb3b1",
+      "diff": "diffs/unconfirmed_successor.diff",
+      "diff_sha256": "30bacd8421d7dbb67507b132eae8325ee82bdc11c8ece60024a0113f4684ad06",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "anchor_not_final",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "anchor_not_final",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "pending_anchor": [
+          "calls",
+          "events"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "2c15f69662aa64e72223ebbace159d88e6b0bbf33b612b3b087b6836c59bb3b1",
+      "all_rows_sha256": "75e99735e5ebf5c1444a9c011817132ef957b62ed3382a2bed4ef9d2088d8c4c",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false,
+          "ordinal": 8,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "wrong_namespace",
+      "target": "namespace_verifier",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "399747311b4621661e7da8e6fe3c98a6da7f8a3d983292f1fc7e3546194a76ce",
+      "diff": "diffs/wrong_namespace.diff",
+      "diff_sha256": "ea38612a83bc9213683c5ad23e6231fa6dfec0360a88c05f59a4eb5711ed4f66",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_namespace",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_namespace",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "namespace_verifier": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "399747311b4621661e7da8e6fe3c98a6da7f8a3d983292f1fc7e3546194a76ce",
+      "all_rows_sha256": "9c7a49a892d9a8a328fbabf47fba77a40ea81c6cf0b4faca5791ac8ba934cba0",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 18,
+          "digest": "88b0286487cb6bb09a1fdeced52274cdc7174ea9a363062bbc241f473b93c604",
+          "signature_sha256": "489dfeb7e0174e4639fe5ce294a9f9c62bcdef32c3f8aa81b2840121611164df"
+        }
+      ]
+    },
+    {
+      "id": "omitted_event",
+      "target": "omitted",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "88311221dcb06ef84301a18ec84d282d1f1dc58a1a5fb8af10e6844cf30afdc5",
+      "diff": "diffs/omitted_event.diff",
+      "diff_sha256": "ecc1f0509b9ae172c131f4ca3546a3991d57c3e427957fafca8518859234be63",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              24,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              24,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              24,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "omitted": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "88311221dcb06ef84301a18ec84d282d1f1dc58a1a5fb8af10e6844cf30afdc5",
+      "all_rows_sha256": "7d164fdec56bce7b2d0dd7ce5404ed8ee4dc82b338137a1412b825f0f6d5ab85",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 25,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    },
+    {
+      "id": "held_before_revoked",
+      "target": "owner_before_held",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "83a260aa6a48f8a329999b16522b118f49d5bad93808d1fac775db833ee9fb2f",
+      "diff": "diffs/held_before_revoked.diff",
+      "diff_sha256": "f08d205402ebbf6afc0b2a43afcb915d735c29d3f1fe33de09af71bbbd47e5d6",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "terminal_owner",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "terminal_owner",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_subtype_unknown",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "semantic_mismatches": {
+        "owner_before_held": [
+          "events"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "83a260aa6a48f8a329999b16522b118f49d5bad93808d1fac775db833ee9fb2f",
+      "all_rows_sha256": "f84ed90a6222a42943e0fb68115a780f4a4ce5edec414fce9ff90a93276f568a",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "wrong_log_order",
+      "target": "logs",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "00e1e039df0c852f76567e2f1f8ac5317b4e121f1315656084861da9779d0a38",
+      "diff": "diffs/wrong_log_order.diff",
+      "diff_sha256": "95ac5da4b6a821f76310aa313f2e4eb565c6eadf5277420d833efa13ea213e92",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              1,
+              3
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              2
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              1,
+              3
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              2
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              1,
+              3
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              2
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "logs": [
+          "key0",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "00e1e039df0c852f76567e2f1f8ac5317b4e121f1315656084861da9779d0a38",
+      "all_rows_sha256": "025c99a19156c9b2df4d4bd23517297ec646547000ca5b9c06d97b5003be55b6",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 22,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 23,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "missing_initial_range",
+      "target": "late_start",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "e44f21c3aa681810c91c924c43716ed9b20819476b7edfc183d2400d49ca826b",
+      "diff": "diffs/missing_initial_range.diff",
+      "diff_sha256": "0daa60e3c81f8948155833d4dc5f437c1e8ba09c08e3da6f093018d357a57ae3",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "late_start": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "e44f21c3aa681810c91c924c43716ed9b20819476b7edfc183d2400d49ca826b",
+      "all_rows_sha256": "1bb32957e32a490a0592bb2867d4172df98fa18099a8df05290514b00bb7d596",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 25,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "unverified_terminal",
+      "target": "unverified_terminal",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "1fc071d3ac6226c60395f57f1b10552414dbd9c5e63c8b381d98e95e4b9fe5d8",
+      "diff": "diffs/unverified_terminal.diff",
+      "diff_sha256": "5aa0fc3de80aa953e1c6932acc889c29f97c3509ddaef7aa636f4488e9665194",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_authority_unverifiable",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_authority_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "semantic_mismatches": {
+        "unverified_terminal": [
+          "events"
+        ],
+        "unknown_before_owner": [
+          "events"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "1fc071d3ac6226c60395f57f1b10552414dbd9c5e63c8b381d98e95e4b9fe5d8",
+      "all_rows_sha256": "573818cec35e3ff9ad9957c221df76d86619806ba0a25c8126b03e1028f7f49e",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "terminal_history",
+      "target": "terminal_history",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "9779592a2c521a5946d8faafd3ba1b321e3e483c1f67a606c8c58a123ca21847",
+      "diff": "diffs/terminal_history.diff",
+      "diff_sha256": "b34adee11bd72c174eceb8ffdadd5987ee7eba8b32c4d0e758eb966f5c36a79d",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_history_unverifiable",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_history_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "terminal_history": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "9779592a2c521a5946d8faafd3ba1b321e3e483c1f67a606c8c58a123ca21847",
+      "all_rows_sha256": "353231cc61359a8af7ceabcb0b0c169ae7fa239da853f2fc4492321baf5d0532",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 7,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "unverified_subtype",
+      "target": "unknown_terminal",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "9addd9c3ad44b9aead2070e772345748a446643176bd49fced288190d35b628f",
+      "diff": "diffs/unverified_subtype.diff",
+      "diff_sha256": "f36cb188fe855ed2bedbb88951c0a524f1a179e1008a3b2a73ee560dedc294ba",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_subtype_unknown",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_subtype_unknown",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "semantic_mismatches": {
+        "unknown_terminal": [
+          "events"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "9addd9c3ad44b9aead2070e772345748a446643176bd49fced288190d35b628f",
+      "all_rows_sha256": "f186b51c267c1a9ded704af2da6841917f7ededfb2e018bf6b81ea5432c78d68",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "epoch_replay",
+      "target": "reused_epoch",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "eb6558db8613d219920dc68699d2000e46f9b1633bc5f9cf7a58e522f82fe15f",
+      "diff": "diffs/epoch_replay.diff",
+      "diff_sha256": "7c07078c4d348967b09b50535c393da8bf35983492c71804062f682203e70b3c",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_epoch",
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_epoch",
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": false
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "reused_epoch": [
+          "calls",
+          "events",
+          "recovery"
+        ],
+        "cycle_refused_250": [
+          "recovery"
+        ],
+        "cycle_refused_280": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "recovery",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "eb6558db8613d219920dc68699d2000e46f9b1633bc5f9cf7a58e522f82fe15f",
+      "all_rows_sha256": "2e4138c7db04f82fb881bae134af0e4a125ea75343c1c4f64d133fb55bb431a4",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": false,
+          "ordinal": 15,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "bad_linear_chain",
+      "target": "bad_chain",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "2346492a6633a04467b3f4d70090dce6e49cd1f32a356031f703fb57b9fd6514",
+      "diff": "diffs/bad_linear_chain.diff",
+      "diff_sha256": "e1546ddbf2bbd86a61cd7e5bd611522923cf44b2bc085984b3d25248ee4073d5",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "malformed_chain",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "malformed_chain",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "bad_chain": [
+          "calls",
+          "events"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "2346492a6633a04467b3f4d70090dce6e49cd1f32a356031f703fb57b9fd6514",
+      "all_rows_sha256": "80de68d06bf278598d1d13ed0b35adbb33f644d1caba8c6ba50670dc8f359533",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false,
+          "ordinal": 8,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "retroactive_termination",
+      "target": "terminal_future",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "b4431a48a1c567acd59b4b918545c84b91060ed00972318c5614d9fddb4c01e9",
+      "diff": "diffs/retroactive_termination.diff",
+      "diff_sha256": "ebf1f1eefab333bc6ce352bfa0a709f0bcf958d4ade287195a64d3015beccf37",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "terminal_owner",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "semantic_mismatches": {
+        "terminal_future": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "history_only": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_119": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_170": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_two_229": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_280": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_three_309": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "cycle_later_399": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "b4431a48a1c567acd59b4b918545c84b91060ed00972318c5614d9fddb4c01e9",
+      "all_rows_sha256": "c0453c718facba2ab342b8d8ae4a4b52f652f07a915037f9b33f29ee91d6a23d",
+      "command": "python -B execute.py",
+      "call_trace": []
+    },
+    {
+      "id": "changed_body",
+      "target": "altered_body",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "4d19a9c2189a0e551be327ef4581704e54724454dbf3f1598a647843ea681ebb",
+      "diff": "diffs/changed_body.diff",
+      "diff_sha256": "74c62a57a3ebb8514ed9bc3714afedbba1bbbdfb7c52fa71807205a24bac4f4c",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0xd67e2e944994496c8d8ec76eed0cf9f09679448d584b532bebf941852a37f5ed",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "invalid": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "wrong_key": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "altered_body": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "old_key": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "old_key_invalid": [
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "invalid_then_good": [
+          "events",
+          "key0",
+          "selected"
+        ],
+        "different_key0": [
+          "events",
+          "key0",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "4d19a9c2189a0e551be327ef4581704e54724454dbf3f1598a647843ea681ebb",
+      "all_rows_sha256": "3eb5adc827e7fad9ccd5bedeea57343eb3cf49878a137040481626fce8d99052",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 4,
+          "digest": "c0d012bfb7e38c00432437cd5f8a9daa3c2387d9185fe0285dc17f5e8f87da02",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "untrusted_eligibility",
+      "target": "early_unknown",
+      "scope": "review_policy",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "86a8d84ac52f62b2b99c9fc5ad7ede230d1bec88b37864a99af0b7f6912d2005",
+      "diff": "diffs/untrusted_eligibility.diff",
+      "diff_sha256": "d0205155018226e2f14aeabd66e741f2633f81717178b45264d0a0bf60427b49",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "calls": [
+          {
+            "event": "q",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "OPEN_DECISION",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "OPEN_DECISION",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "early_unknown": [
+          "decision",
+          "key0",
+          "reason",
+          "selected"
+        ],
+        "pending_before_known": [
+          "decision",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "86a8d84ac52f62b2b99c9fc5ad7ede230d1bec88b37864a99af0b7f6912d2005",
+      "all_rows_sha256": "fc12b6b2ec3ca7a740b5d3efeb6e5488c016d7299ece317117f0b84df6680bdc",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 28,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+        }
+      ]
+    },
+    {
+      "id": "absent_resolution",
+      "target": "missing_resolution",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "5f6def28106b4f1f4f836a166539d0e7098cd2749a2ddd7e7c7d9ef00504c111",
+      "diff": "diffs/absent_resolution.diff",
+      "diff_sha256": "24bf3eebc1a34ed9fd97516ed9ce977c2864a443d2bcdcbcfccb63c5156177ec",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "missing_resolution": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "5f6def28106b4f1f4f836a166539d0e7098cd2749a2ddd7e7c7d9ef00504c111",
+      "all_rows_sha256": "fab4b1d3737c8194fe9878f663993235f2d9ee491bf4cd42f96c497546e35c85",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 16,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "allow_expired_scope",
+      "target": "anchor_after_checkpoint",
+      "scope": "model_obligation",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "61c4694e63c6f5c18acef9c9edfe65fb04340444381371aca28d82575a84b003",
+      "diff": "diffs/allow_expired_scope.diff",
+      "diff_sha256": "3c0c99eafe71159d3d4941161376d0c7b67748bca89f104c86ae44aa3da32827",
+      "exit_code": 0,
+      "error": null,
+      "classification": "SEMANTIC_KILL",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              81,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "beyond_checkpoint",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              81,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "beyond_checkpoint",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              81,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "semantic_mismatches": {
+        "anchor_after_checkpoint": [
+          "calls",
+          "decision",
+          "events",
+          "key0",
+          "reason",
+          "selected"
+        ]
+      },
+      "executed_rows": 146,
+      "executed_module": "61c4694e63c6f5c18acef9c9edfe65fb04340444381371aca28d82575a84b003",
+      "all_rows_sha256": "52917ef4a7abaf35d500b3723351e156731dbb8d166638c21dd397a4d17a3d01",
+      "command": "python -B execute.py",
+      "call_trace": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 36,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "raise_on_missing",
+      "target": "missing",
+      "scope": "accounting_control",
+      "source_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+      "mutant_sha256": "e90fa4c23446d57d184795baa6d82112b957e32854ef045a9b9055a5b80579eb",
+      "diff": "diffs/raise_on_missing.diff",
+      "diff_sha256": "4da6c8e02a501a302b5a5ae4b6d6d4339fb2c08e5a70c35563a205753cd43c61",
+      "exit_code": 1,
+      "error": "RuntimeError: synthetic crash accounting control",
+      "classification": "CRASH",
+      "expected": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "calls": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false
+      },
+      "baseline": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "mutated": null,
+      "semantic_mismatches": {},
+      "executed_rows": 2,
+      "executed_module": "e90fa4c23446d57d184795baa6d82112b957e32854ef045a9b9055a5b80579eb",
+      "all_rows_sha256": null,
+      "command": "python -B execute.py",
+      "call_trace": null,
+      "crash_case": "missing"
+    }
+  ]
+}

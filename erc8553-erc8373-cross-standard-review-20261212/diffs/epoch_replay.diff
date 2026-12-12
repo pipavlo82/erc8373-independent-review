@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -29,7 +29,7 @@
+                 r=b.get('recovery')
+                 if not r or not r['route'] or not r['commit']:rec='refused_evidence';continue
+                 if not incident<r['at']<b['A']:rec='refused_order';continue
+-                if r['epoch']!=r['current'] or r['epoch']<=r['consumed']:rec='refused_epoch';continue
++                if r['epoch']!=r['current']:rec='refused_epoch';continue
+                 if b['key']==prior['key']:rec='refused_predecessor_key';continue
+                 rec='admitted';lift=incident
+                 admitted_lifts.append((incident,b))  # b carries this recovery and activation

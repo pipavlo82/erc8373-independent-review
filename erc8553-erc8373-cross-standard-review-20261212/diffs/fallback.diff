@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -84,7 +84,7 @@
+                     ok=verify(e,b['key'])
+                     r='valid_companion' if ok else 'invalid_companion'
+                     if not ok and b['prev'] is not None:
+-                        pass  # sole permitted binding already tried
++                        ok=verify(e,b['prev'])
+             elif s is None:
+                 unknown.append(pos)
+         elif r=='position_not_final':unknown.append(None)

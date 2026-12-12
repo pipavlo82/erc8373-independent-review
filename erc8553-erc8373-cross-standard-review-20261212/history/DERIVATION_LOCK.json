@@ -1,0 +1,10 @@
+{
+  "local_order_observation": "2026-12-12T20:10:48.309074+00:00",
+  "files": {
+    "CASES.json": "f40f1a167a936d811fa0c89d72f2987e3c02b3ad6f381b48d7ceba86c7443e9f",
+    "derive.py": "353e0c5eb62e6b9ab9e671c5b621bc474514bcc4c7bbb53dacbc1be8ccb30b0a",
+    "INDEPENDENT_EXPECTED_RESULTS.json": "bac814c7c4dd7b56a7242720adbe6d399809e5593987c3981af1c0f6a58465f0",
+    "COMPANIONS.json": "3e61df8204f992192fe81f6fe811194d034eda4bc9bb4a9d33cc69d81e49c64f"
+  },
+  "pre_execution": "local snapshot before model.py, no trusted external timestamp"
+}

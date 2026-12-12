@@ -1,0 +1,130 @@
+{
+  "PRs": {
+    "2347": {
+      "head": "f0061f7c5686d261847b17ae7f6c087b4769b5f4",
+      "observed_head": "f0061f7c5686d261847b17ae7f6c087b4769b5f4",
+      "base": "ac05c913439b0f837329ba8f5b78a945aa0c6015",
+      "observed_at": "2026-12-12T20:05:53.337614+00:00",
+      "status": "open",
+      "merged_at": null,
+      "source": "https://github.com/ethereum/ERCs/blob/f0061f7c5686d261847b17ae7f6c087b4769b5f4/ERCS/erc-8553.md",
+      "sha256": "9387e222a30fc6e86784a61db4be66690a934dc73f724b51bf9bf81d615962e9",
+      "blob": "704b4525f921a85d3d9e07323796e52df67895a1",
+      "parent": "78f4200f515db26b411ba81418973c29fba93e1b",
+      "parent_sha256": "e2bba5e42581293b7ed1f4879771dd4f97870f43e78752f5d3f05c4bccfa5ea7",
+      "parent_blob": "a76579a8b9b510fe90a77e2c0a293f5fc15624e2",
+      "author_line": "author: Alexandros Titonis (@alextitonis)"
+    },
+    "2361": {
+      "head": "faf01463e31d5b9174f61fb0e491384856d90e91",
+      "observed_head": "faf01463e31d5b9174f61fb0e491384856d90e91",
+      "base": "12421954397f6cc0c74f90d1d571bf9e6e2de8a4",
+      "observed_at": "2026-12-12T20:05:54.239705+00:00",
+      "status": "open",
+      "merged_at": null,
+      "source": "https://github.com/ethereum/ERCs/blob/faf01463e31d5b9174f61fb0e491384856d90e91/ERCS/erc-8373.md",
+      "sha256": "271565fd5e00bcbe7c637d46848b8884e38e35c577ea64b962f140ee1704cd32",
+      "blob": "fb0bd462262783e1875c307e08814c90a0c2d9d7",
+      "parent": "f5088a7d6d6c48fcea50ca320b77955a58bba5de",
+      "parent_sha256": "dd2f0c576ce5ea00337d5f15dea1ac24b9097bed22ad8e1ceec3f19917e87edc",
+      "parent_blob": "3f924b4e616204784a8faaf25a71330c6b02e33d",
+      "author_line": "author: Tiago Merlini (@TMerlini), babyblueviper (@babyblueviper1), Pavlo Tvardovskyi (@pipavlo82), Matthias Hauser (@0x2kNJ), Faisal Firdani (@zexoverz)"
+    }
+  },
+  "public_discussion": [
+    {
+      "url": "https://ethereum-magicians.org/t/erc-8553-chained-winternitz-one-time-keys/30693/19",
+      "post": 19,
+      "username": "alextitonis",
+      "time": "2026-12-12T17:31:57.287Z",
+      "cooked_sha256": "a4b7f6210b17f7805778c5b7b0944136898252e9e158e24fc296ab8fa4cee7af",
+      "snapshot": {
+        "url": "https://ethereum-magicians.org/t/30693.json",
+        "sha256": "6501aa96b9394e7423b1b7dd9ac4783f4cdddf41d94681d669573650324535cf",
+        "time": "2026-12-12T20:05:56.006976+00:00"
+      },
+      "posts": 20
+    },
+    {
+      "url": "https://ethereum-magicians.org/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/30740",
+      "post": 1,
+      "username": "jcp",
+      "time": "2026-12-12T13:19:59.357Z",
+      "cooked_sha256": "f42cc5bb66c7dd02a0b01246ee0c1b612e3fde87f0e5680b6239ec4557bcfcea",
+      "snapshot": {
+        "url": "https://ethereum-magicians.org/t/30740.json",
+        "sha256": "bbb920c33216821a040090d7e9714ff95f404366c59341b65e1446c3ddb5e487",
+        "time": "2026-12-12T20:05:56.768863+00:00"
+      },
+      "posts": 9
+    }
+  ],
+  "erc8528": {
+    "commit": "261a81321002f709cfdfa55ec330a1c7f4bcfb6d",
+    "sha256": "deb5ae88c769ec8e015218abdf0a63fca7f294d4fc49907cff8014fd28a88908"
+  },
+  "prior_lifecycle_zip_sha256": "9cb84ddad66188cc253db7716525af78d9639555f2f6007779dcad8621d516f4",
+  "repository_base": {
+    "repo": "https://github.com/pipavlo82/erc8373-independent-review",
+    "main": "2c32cec87da8994b1e51777e0380228aad413852",
+    "observed": "2026-12-12T20:05:52.905674+00:00",
+    "tree": "69e136e1d6ffe17b0119dff38799c6c3f47cac91",
+    "tracked": 227,
+    "status": ""
+  },
+  "admission_scope": "Frozen drafts only. No merge inferred.",
+  "runtime": {
+    "python": "3.12.10 local, 3.12.3 Linux replay",
+    "node": "22.15.0 local, 20.19.5 Linux replay",
+    "cryptography": "51.0.1 private independent check",
+    "disposable_key_scope": "ML-DSA-65 only, empty context, public material only"
+  },
+  "vendor": {
+    "@noble/hashes": {
+      "version": "2.5.0",
+      "integrity": "sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==",
+      "url": "https://registry.npmjs.org/@noble/hashes/-/hashes-2.5.0.tgz",
+      "terms": "MIT"
+    },
+    "@noble/post-quantum": {
+      "version": "0.8.0",
+      "integrity": "sha512-9ce7fJde2iItyW7zUS4GH3d3xhOshmLs9+a7Lv1nKyNELuLs0ylq9+wT6ASuERGjac0wH0MqaNlMcCAJRDYAtw==",
+      "url": "https://registry.npmjs.org/@noble/post-quantum/-/post-quantum-0.8.0.tgz",
+      "terms": "MIT"
+    }
+  },
+  "upstream_asset_inventory": {
+    "tree": "db64efc998003872eb6f1db0a5bf77ff904574d7",
+    "under": "assets/eip-8553/",
+    "items": [
+      {
+        "path": "assets/eip-8553/QuantumAccount.sol",
+        "blob": "6d16f3828b67c86a7ccf9bd6e108482d0259c87a"
+      },
+      {
+        "path": "assets/eip-8553/QuantumAccount.t.sol",
+        "blob": "8b7eb1dfb7f3b7c0196a4edac3cba8a6b1a04a31"
+      },
+      {
+        "path": "assets/eip-8553/QuantumAccountFactory.sol",
+        "blob": "f33835cc6ee9e5df674aadfe7c29b0f5d532369f"
+      },
+      {
+        "path": "assets/eip-8553/Wots.sol",
+        "blob": "d6b844e5bbf0903b90bc89cbba8a02c858bed818"
+      },
+      {
+        "path": "assets/eip-8553/account-vectors.json",
+        "blob": "63e0a9990139a11ff68be9700bbd8f31fcf4d4b2"
+      },
+      {
+        "path": "assets/eip-8553/digest-vectors.json",
+        "blob": "8f3da8ea21c56fe58b6d02f306c67550bc1da6aa"
+      },
+      {
+        "path": "assets/eip-8553/wots-vectors.json",
+        "blob": "52d940b0f6ebda7ae48b4d0fc42b228735ad73e1"
+      }
+    ]
+  }
+}

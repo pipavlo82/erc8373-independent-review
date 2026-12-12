@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -35,7 +35,7 @@
+                 admitted_lifts.append((incident,b))  # b carries this recovery and activation
+         admitted.append(b)
+     if any(r['type']=='owner' for r in terminal):return 'authority_revoked',None,'terminal_owner',rec
+-    if any(r['type']!='incident' for r in terminal):return None,None,'terminal_subtype_unknown',rec
++    if False:return None,None,'terminal_subtype_unknown',rec
+     active=[b for b in admitted if b['B']<=t]
+     # ERC-8373 terminal rule 4. A later mark cannot borrow an earlier activation.
+     lifted=max((mark for mark,successor in admitted_lifts if successor['B']<=t),default=-1)

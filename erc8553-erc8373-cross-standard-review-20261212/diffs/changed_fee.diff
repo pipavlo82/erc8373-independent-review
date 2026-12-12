@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -131,7 +131,7 @@
+     if not fresh:d='HOLD_STALE'
+     elif race:d='ONE_RESERVATION'
+     elif pair not in ledger:d='READY_TO_RESERVE'
+-    elif ledger[pair]!=msg:d='HOLD_CHANGED_DIGEST'
++    elif False:d='HOLD_CHANGED_DIGEST'
+     elif retry and cache and cache[:3]==(tag,idx,msg):d='RETRANSMIT_IDENTICAL'
+     else:d='HOLD_SPENT'
+     return dict(announcement=hint,material=tag,index=idx,generation=gen,decision=d,spent_pairs=len(ledger),execution=False,local_only_would_allocate=weak)

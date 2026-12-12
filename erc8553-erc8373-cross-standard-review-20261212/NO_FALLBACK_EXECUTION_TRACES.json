@@ -1,0 +1,4779 @@
+[
+  {
+    "id": "valid",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 1,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "invalid",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "invalid_companion",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": false,
+        "ordinal": 2,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "missing",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "companion_missing",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "classical",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "companion_missing",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "wrong_key",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "invalid_companion",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": false,
+        "ordinal": 3,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "a44571f191685abb56619c67facf3726d522655841d7ca045be155211f9e9f4c"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "altered_body",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "invalid_companion",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": false,
+        "ordinal": 4,
+        "digest": "c0d012bfb7e38c00432437cd5f8a9daa3c2387d9185fe0285dc17f5e8f87da02",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "pre",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "pre_baseline",
+        "reason": "before_activation",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "pre_baseline",
+        "diagnostic": "before_activation",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "revoked",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "revoked_at_anchor",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "revoked_at_anchor",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "before_R",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 5,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "owner",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "terminal_owner",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "terminal_owner",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "incident",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "terminal_equal",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "terminal_future",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 6,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "held",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "rotation_ownership_unverifiable",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "rotation_ownership_unverifiable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "unverified_terminal",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "terminal_authority_unverifiable",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "terminal_authority_unverifiable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "unknown_terminal",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "terminal_subtype_unknown",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "terminal_subtype_unknown",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "terminal_history",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "terminal_history_unverifiable",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "terminal_history_unverifiable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "refuted_terminal",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 7,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "owner_before_held",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "terminal_owner",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "terminal_owner",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "unknown_before_owner",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "terminal_authority_unverifiable",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "terminal_authority_unverifiable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "pending_anchor",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "anchor_not_final",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "anchor_not_final",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "pending_position",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "position_not_final",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "bad_chain",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "malformed_chain",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "malformed_chain",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "backdated",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "malformed_chain",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "malformed_chain",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "R_lt_B",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "malformed_chain",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "malformed_chain",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "future_malformed",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 8,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "old_key",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "invalid_companion",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": false,
+        "ordinal": 9,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "old_key_invalid",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "invalid_companion",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": false,
+        "ordinal": 10,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "rotation_boundary",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": true,
+        "ordinal": 11,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "before_rotation",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 12,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "t": 190,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "revocation_gap",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "revoked_at_anchor",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "t": 190,
+        "resolution": "authority_revoked",
+        "diagnostic": "revoked_at_anchor",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "recovery_wait",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "t": 190,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "recovery_active",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 13,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "after_recovery",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "binding": "D",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "D",
+        "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+        "valid": true,
+        "ordinal": 14,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "t": 220,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "D",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "post_lift_incident",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "t": 220,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "same_material",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "refused_predecessor_key"
+      }
+    ]
+  },
+  {
+    "id": "reused_epoch",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "refused_epoch"
+      }
+    ]
+  },
+  {
+    "id": "late_recovery",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "refused_order"
+      }
+    ]
+  },
+  {
+    "id": "old_material_return",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 15,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "missing_resolution",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "resolution_unavailable",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "resolution_unavailable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "history_only",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 16,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "other_chain",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          7,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "chain_mismatch",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "other_chain_named",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          7,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "wrong_namespace",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "wrong_name",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "wrong_namespace",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "foreign_before_local",
+    "position_checks": [
+      {
+        "event": "f",
+        "position": [
+          7,
+          18,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "chain_mismatch",
+        "eligible": false
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 17,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "contract",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "wrong_contract",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "identity",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "wrong_identity",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "namespace_verifier",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "wrong_namespace",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "namespace_account",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "wrong_namespace",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "blocks",
+    "position_checks": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "q",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 18,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+      },
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 19,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "t": 210,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "transactions",
+    "position_checks": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          20,
+          2,
+          4
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          1,
+          1
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "q",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 20,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+      },
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 21,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          20,
+          2,
+          4
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          1,
+          1
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "logs",
+    "position_checks": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          20,
+          1,
+          3
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          1,
+          2
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "q",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 22,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+      },
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 23,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          20,
+          1,
+          3
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          1,
+          2
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "duplicated",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "duplicate_copy",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 24,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "position_conflict",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "position_conflict",
+        "eligible": false
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "position_conflict",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "omitted",
+    "position_checks": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          24,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "history_not_exhaustive",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "partial",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "history_not_exhaustive",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "late_start",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "history_not_exhaustive",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "bare_rpc",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "checkpoint_unauthenticated",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "unfinalized",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "checkpoint_unfinalized",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "reorg",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "checkpoint_replaced",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "reorg_rebound",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          25,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 25,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          25,
+          0,
+          0
+        ],
+        "t": 250,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "empty",
+    "position_checks": [],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "invalid_then_good",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "invalid_companion",
+        "eligible": false
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": false,
+        "ordinal": 26,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+      },
+      {
+        "event": "q",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 27,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "t": 220,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "early_unknown",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "resolution_unavailable",
+        "eligible": false
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "q",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": true,
+        "ordinal": 28,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "resolution_unavailable",
+        "binding": null,
+        "admission": null
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "t": 220,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "held_then_later",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "rotation_ownership_unverifiable",
+        "eligible": false
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "rotation_ownership_unverifiable",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "rotation_ownership_unverifiable",
+        "binding": null,
+        "admission": null
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "t": 220,
+        "resolution": null,
+        "diagnostic": "rotation_ownership_unverifiable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "early_good_late_unknown",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "resolution_unavailable",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 29,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "t": 220,
+        "resolution": null,
+        "diagnostic": "resolution_unavailable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "same_time_terminal_later_log",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "recover_pair",
+    "position_checks": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [
+      {
+        "event": "q",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 30,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "f623a0a52c5f7b15bf4b0a6a13849299da31329f6a5f6f35abf1d0a7de9ee36a"
+      }
+    ],
+    "path": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "t": 210,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      },
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "t": 190,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "different_key0",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "invalid_companion",
+        "eligible": false
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": false,
+        "ordinal": 31,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      },
+      {
+        "event": "q",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": true,
+        "ordinal": 32,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "t": 210,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "new_owner_history",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          16,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 33,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          16,
+          0,
+          0
+        ],
+        "t": 160,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "classical_incident_accepted",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "classical_incident_refuted",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 34,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "unverified_callpath",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "rotation_ownership_unverifiable",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "rotation_ownership_unverifiable",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "pending_before_known",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "position_not_final",
+        "eligible": false
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "q",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 35,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+      }
+    ],
+    "path": [
+      {
+        "event": "q",
+        "position": [
+          31337,
+          22,
+          0,
+          0
+        ],
+        "t": 220,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "no_key",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "no_binding_chain",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": null,
+        "diagnostic": "no_binding_chain",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "revoked_successor",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "revoked_at_anchor",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "authority_revoked",
+        "diagnostic": "revoked_at_anchor",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "history_complete_no_method",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "history_not_exhaustive",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "anchor_after_checkpoint",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          81,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": null,
+        "reason": "beyond_checkpoint",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": []
+  },
+  {
+    "id": "different_key0_before",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 36,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      },
+      {
+        "event": "q",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": true,
+        "ordinal": 37,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          19,
+          0,
+          0
+        ],
+        "t": 199,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "t": 210,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_119",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          119,
+          0,
+          0
+        ],
+        "binding": "A",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "A",
+        "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+        "valid": true,
+        "ordinal": 38,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          119,
+          0,
+          0
+        ],
+        "t": 119,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "A",
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_120",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          120,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          120,
+          0,
+          0
+        ],
+        "t": 120,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_140",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          140,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          140,
+          0,
+          0
+        ],
+        "t": 140,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": null
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_150",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          150,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          150,
+          0,
+          0
+        ],
+        "t": 150,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_169",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          169,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          169,
+          0,
+          0
+        ],
+        "t": 169,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_170",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          170,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": true,
+        "ordinal": 39,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          170,
+          0,
+          0
+        ],
+        "t": 170,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_229",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          229,
+          0,
+          0
+        ],
+        "binding": "B",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": true,
+        "ordinal": 40,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          229,
+          0,
+          0
+        ],
+        "t": 229,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_230",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          230,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          230,
+          0,
+          0
+        ],
+        "t": 230,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_240",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          240,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          240,
+          0,
+          0
+        ],
+        "t": 240,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_249",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          249,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          249,
+          0,
+          0
+        ],
+        "t": 249,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_250",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          250,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          250,
+          0,
+          0
+        ],
+        "t": 250,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_260",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          260,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          260,
+          0,
+          0
+        ],
+        "t": 260,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_279",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          279,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          279,
+          0,
+          0
+        ],
+        "t": 279,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_280",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 41,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "t": 280,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_two_281",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          281,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 42,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          281,
+          0,
+          0
+        ],
+        "t": 281,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_279",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          279,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          279,
+          0,
+          0
+        ],
+        "t": 279,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_280",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 43,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "t": 280,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_309",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          309,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 44,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          309,
+          0,
+          0
+        ],
+        "t": 309,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_310",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          310,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          310,
+          0,
+          0
+        ],
+        "t": 310,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_320",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          320,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          320,
+          0,
+          0
+        ],
+        "t": 320,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_329",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          329,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          329,
+          0,
+          0
+        ],
+        "t": 329,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_330",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          330,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          330,
+          0,
+          0
+        ],
+        "t": 330,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_350",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          350,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          350,
+          0,
+          0
+        ],
+        "t": 350,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_364",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          364,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          364,
+          0,
+          0
+        ],
+        "t": 364,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_365",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          365,
+          0,
+          0
+        ],
+        "binding": "D",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "D",
+        "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+        "valid": true,
+        "ordinal": 45,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          365,
+          0,
+          0
+        ],
+        "t": 365,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "D",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_three_366",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          366,
+          0,
+          0
+        ],
+        "binding": "D",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "D",
+        "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+        "valid": true,
+        "ordinal": 46,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          366,
+          0,
+          0
+        ],
+        "t": 366,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "D",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_delayed_280",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "t": 280,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_delayed_499",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          499,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          499,
+          0,
+          0
+        ],
+        "t": 499,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_delayed_500",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          500,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 47,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          500,
+          0,
+          0
+        ],
+        "t": 500,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_between_265",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          265,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          265,
+          0,
+          0
+        ],
+        "t": 265,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_between_280",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "t": 280,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_between_329",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          329,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          329,
+          0,
+          0
+        ],
+        "t": 329,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_between_330",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          330,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          330,
+          0,
+          0
+        ],
+        "t": 330,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_between_364",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          364,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          364,
+          0,
+          0
+        ],
+        "t": 364,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_between_365",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          365,
+          0,
+          0
+        ],
+        "binding": "D",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "D",
+        "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+        "valid": true,
+        "ordinal": 48,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          365,
+          0,
+          0
+        ],
+        "t": 365,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "D",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_later_399",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          399,
+          0,
+          0
+        ],
+        "binding": "D",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "D",
+        "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+        "valid": true,
+        "ordinal": 49,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          399,
+          0,
+          0
+        ],
+        "t": 399,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "D",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_later_400",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          400,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          400,
+          0,
+          0
+        ],
+        "t": 400,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_later_401",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          401,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          401,
+          0,
+          0
+        ],
+        "t": 401,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_refused_250",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          250,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          250,
+          0,
+          0
+        ],
+        "t": 250,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "refused_epoch"
+      }
+    ]
+  },
+  {
+    "id": "cycle_refused_280",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "binding": null,
+        "state": "authority_revoked",
+        "reason": "incident_unlifted",
+        "eligible": false
+      }
+    ],
+    "calls": [],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          280,
+          0,
+          0
+        ],
+        "t": 280,
+        "resolution": "authority_revoked",
+        "diagnostic": "incident_unlifted",
+        "binding": null,
+        "admission": "refused_epoch"
+      }
+    ]
+  },
+  {
+    "id": "cycle_rotation_339",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          339,
+          0,
+          0
+        ],
+        "binding": "C",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "C",
+        "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+        "valid": true,
+        "ordinal": 50,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          339,
+          0,
+          0
+        ],
+        "t": 339,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "C",
+        "admission": "admitted"
+      }
+    ]
+  },
+  {
+    "id": "cycle_rotation_340",
+    "position_checks": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          340,
+          0,
+          0
+        ],
+        "binding": "D",
+        "state": "in_force",
+        "reason": "valid_companion",
+        "eligible": true
+      }
+    ],
+    "calls": [
+      {
+        "event": "p",
+        "key": "D",
+        "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+        "valid": true,
+        "ordinal": 51,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+      }
+    ],
+    "path": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          340,
+          0,
+          0
+        ],
+        "t": 340,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "D",
+        "admission": "admitted"
+      }
+    ]
+  }
+]

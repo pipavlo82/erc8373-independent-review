@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -116,7 +116,7 @@
+         elif op=='original':msg='call'
+         elif op in ('stale','no_record','slot_unknown','slot_dropped'):fresh=False
+         elif op in ('old_backup','clone','restore'):
+-            if op=='restore':tag,idx,gen,local=backup
++            if op=='restore':tag,idx,gen,local=backup;ledger=dict(local)
+             else:local={}
+             weak=(tag,idx) not in local if ledger else None
+             fresh=False

@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -40,7 +40,7 @@
+     # ERC-8373 terminal rule 4. A later mark cannot borrow an earlier activation.
+     lifted=max((mark for mark,successor in admitted_lifts if successor['B']<=t),default=-1)
+     if any(v['at']>lifted for v in terminal):return 'authority_revoked',None,'incident_unlifted',rec
+-    if held:return None,None,'rotation_ownership_unverifiable',rec
++    if held:held=False
+     if not active:return 'pre_baseline',None,'before_activation',rec
+     b=active[-1]
+     if b.get('R',t+1)<=t:return 'authority_revoked',None,'revoked_at_anchor',rec

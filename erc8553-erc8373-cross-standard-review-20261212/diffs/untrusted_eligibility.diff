@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -92,7 +92,7 @@
+         if ok:wins.append(e)
+     choice=min(wins,key=lambda e:tuple(e['position'][1:])) if wins else None
+     reason=block or ('earliest_eligible' if choice else 'none_eligible')
+-    if choice and any(p is None or p[1:]<tuple(choice['position'][1:]) for p in unknown) and mode=='hold':
++    if choice and any(p is None or p[1:]<tuple(choice['position'][1:]) for p in unknown) and mode=='never':
+         choice=None;reason='OPEN_DECISION'
+     return dict(events=out,decision='ANNOUNCED' if choice else 'UNANNOUNCED',selected=choice and choice['id'],key0=choice and choice['statement']['key0'],reason=reason,recovery=recovery,execution=False)
+ 

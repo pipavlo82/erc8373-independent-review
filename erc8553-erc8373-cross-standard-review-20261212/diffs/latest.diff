@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -90,7 +90,7 @@
+         elif r=='position_not_final':unknown.append(None)
+         out.append(dict(event=e['id'],position=list(pos),binding=b and b['id'],state=s,reason=r,eligible=ok))
+         if ok:wins.append(e)
+-    choice=min(wins,key=lambda e:tuple(e['position'][1:])) if wins else None
++    choice=max(wins,key=lambda e:tuple(e['position'][1:])) if wins else None
+     reason=block or ('earliest_eligible' if choice else 'none_eligible')
+     if choice and any(p is None or p[1:]<tuple(choice['position'][1:]) for p in unknown) and mode=='hold':
+         choice=None;reason='OPEN_DECISION'

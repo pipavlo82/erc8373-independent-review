@@ -1,0 +1,7409 @@
+{
+  "exit": 0,
+  "module_sha256": "108f94e8132712cff369f7a3a850012370d6ce848db1e0636ec2a09af7942bda",
+  "call_count": 51,
+  "rows": [
+    {
+      "id": "valid",
+      "input_sha256": "2be490894772b27420c28091d6098c80ef01a015a974ffb8a2df26155eaff2ae",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 1,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "invalid",
+      "input_sha256": "aa722d213ad8f916a9db78523be49a1339a59dbd3bc93b1744fa4be732c68369",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 2,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "input_sha256": "da36a220931070eba28d3f2a02b4566b9dee591bb423375121dfd5bb15eb5e80",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "classical",
+      "input_sha256": "16172230f99daa4f191f0ed686046ede783fc2eed2373c422631cada75fa2f72",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "companion_missing",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "wrong_key",
+      "input_sha256": "2ebe069c21f7f43b8ebcfef73d36fb7f7a8d68d9a686ce3a5bd340c2c73c327b",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 3,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "a44571f191685abb56619c67facf3726d522655841d7ca045be155211f9e9f4c"
+        }
+      ]
+    },
+    {
+      "id": "altered_body",
+      "input_sha256": "37f80022b24da408c38301a3745ac91ab5861596c879329485125c04e414db6c",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 4,
+          "digest": "c0d012bfb7e38c00432437cd5f8a9daa3c2387d9185fe0285dc17f5e8f87da02",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "pre",
+      "input_sha256": "92eecb0cf2085fb92b921b541a4f19784c63c156b5204fb77d2ab5df081f3435",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "pre_baseline",
+            "reason": "before_activation",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "pre_baseline",
+          "diagnostic": "before_activation",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "revoked",
+      "input_sha256": "2bce78a464d4f685b2770909a9ad7bfd43b5a1f21efa889b6816bace52403b27",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "revoked_at_anchor",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "revoked_at_anchor",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "before_R",
+      "input_sha256": "52e1eea6f18abb3be905d2de032f7e9c769fe7783e07836959323429c1e7bfa0",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 5,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "owner",
+      "input_sha256": "329e2a7db89f7aa72234e84aaa8d59cfb48e2f58ca92ada7373a9fbcd83044d8",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "terminal_owner",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "terminal_owner",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "incident",
+      "input_sha256": "101ec3ce653e192806424918053c9b9c943fd2d76e6f94b0e41ec31e4e4a134b",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "terminal_equal",
+      "input_sha256": "dade5be0ecd54ab5aa98dbd3589fba04ddd80e3abbb54ee01cfe212e9560918a",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "terminal_future",
+      "input_sha256": "538a7af910d16b5dddcf12ad3a3702c32082f83ce9b6fd0ce0f3c3566df984fd",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 6,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "held",
+      "input_sha256": "221a0b494eb70ab56f6dd55edebf2d598aa9b53e403de01a927659271bd2a674",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "rotation_ownership_unverifiable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "unverified_terminal",
+      "input_sha256": "7393eecf93e71420ec120939ae545b8fddd428cf0fc3ea2b347b9827fc862cfc",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_authority_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "terminal_authority_unverifiable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "unknown_terminal",
+      "input_sha256": "5eb34307062a1d81ca561d8809a8eefbd1b1bad69639a1a3c6d4e37bbc1b4e2a",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_subtype_unknown",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "terminal_subtype_unknown",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "terminal_history",
+      "input_sha256": "c3ccfb8a1968b1a2bd254cf2e472dfcd785bf48f2702471e2fd94a8052c46ab3",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_history_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "terminal_history_unverifiable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "refuted_terminal",
+      "input_sha256": "2525eb4dbc7a5159a9849526d271a176080ff40f39b05a6d33aca5b3cb08ff7a",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 7,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "owner_before_held",
+      "input_sha256": "7d34af75d2d12f22bb8811ed615298b594dbdcc311bb34f6ac83182ca7992585",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "terminal_owner",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "terminal_owner",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "unknown_before_owner",
+      "input_sha256": "6c84accd7e6e3fe458f2ee66ac874c448dc9ec76a6af4fafb4871850b0ead399",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "terminal_authority_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "terminal_authority_unverifiable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "pending_anchor",
+      "input_sha256": "0311fc83f42339ecc565c28e3f6100ce2223d5216e0d4b2131d768542e1547f6",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "anchor_not_final",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "anchor_not_final",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "pending_position",
+      "input_sha256": "6af51f2826fd1deed43f919e2db13d7881e4728ebb4a79c1436064177ee4a4f4",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "position_not_final",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "bad_chain",
+      "input_sha256": "ff1a11402c260c28514670ea4868c5489a55765f60d3346b3510965c335200ca",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "malformed_chain",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "malformed_chain",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "backdated",
+      "input_sha256": "ffe0ea6d6dd7ddfdbcbde251d29dfc46220ef4abca070ed1b679912a6c9f6fef",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "malformed_chain",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "malformed_chain",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "R_lt_B",
+      "input_sha256": "917a45d4aed51fa8cb062d0a2d2d65cd2b77c233eb423308511ba465c70a23ec",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "malformed_chain",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "malformed_chain",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "future_malformed",
+      "input_sha256": "50bd8cb3bdc4f4a7003cd64e35eea4f062a79b98851f73bc8e9c6712a09b876d",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 8,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "old_key",
+      "input_sha256": "599cf17c0017a4fca6ec3ededd421accd81e0c46d195a9f33e1a63d4ed9a4883",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false,
+          "ordinal": 9,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "old_key_invalid",
+      "input_sha256": "bfbfc492df0da4d92ee3d6a099aa5fa52b2cfd28d25386f246d04199aa7ca1e5",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false,
+          "ordinal": 10,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+        }
+      ]
+    },
+    {
+      "id": "rotation_boundary",
+      "input_sha256": "8ff08f25cf4879e145e7a187168ae88b62a6d9455894e5240ff722c681a35447",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 11,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+        }
+      ]
+    },
+    {
+      "id": "before_rotation",
+      "input_sha256": "87ba3c2bb3a1c006e7b182c1ff8f44933345d869385ded2b3393243cd9497be2",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "t": 190,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 12,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "revocation_gap",
+      "input_sha256": "6ca35b47d455bbcc2885bff8cf7f2b4544104a5c22b7c70aa1d69ae49284651d",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "revoked_at_anchor",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "t": 190,
+          "resolution": "authority_revoked",
+          "diagnostic": "revoked_at_anchor",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "recovery_wait",
+      "input_sha256": "e8416a72d48164f1fc963375191cc567454b478ae8a5c38174964483b825f898",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "t": 190,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "recovery_active",
+      "input_sha256": "43d0812c2f953b6d42a7d9e10a1bed6bcdb4b5bf92e93c3e8abcecd3d3c0c488",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 13,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    },
+    {
+      "id": "after_recovery",
+      "input_sha256": "c0c1e3b6066a5c6515ac7a75a5d6f213702b8336dff7011617015fadc1fb0ec8",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": "D",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "D",
+            "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "D",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true,
+          "ordinal": 14,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ]
+    },
+    {
+      "id": "post_lift_incident",
+      "input_sha256": "5e7e9a1b75fd59f396ca8763a901f152482fb5ce8ce9c811d87ecc13ac2c84ae",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "same_material",
+      "input_sha256": "a2d3496dbaad57dff1e159b5261c56eeffd0cc7d0151f5b2974c7ccb8f1d8d2f",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_predecessor_key",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_predecessor_key"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "reused_epoch",
+      "input_sha256": "9235e6bebb11b343eab15573d0906555364d6d0c3d9b217878b2ddbec9bb504d",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_epoch",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_epoch"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "late_recovery",
+      "input_sha256": "2c3b5dcdb29f20cced4914e53cb722435eca99a141bd49890b9dc731fae2ae2b",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_order",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_order"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "old_material_return",
+      "input_sha256": "be48e46c291de625c22a7b4d0a696142d0d60bc33f793cc72a2732deb78b7f62",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 15,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "missing_resolution",
+      "input_sha256": "680f274085a10f8f87191ecc3b34fda43fded22aa954d671e84badf45e1facc4",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "resolution_unavailable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "history_only",
+      "input_sha256": "7b49640005efa56b9324a22ebd7c34ba18fef88c0b3fee9271bd5b65b3913890",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 16,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "other_chain",
+      "input_sha256": "18fdb20c2aca466b90ce1d6b881eea0346d02ff3fc770b05496c2636860e1e5c",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              7,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "chain_mismatch",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "other_chain_named",
+      "input_sha256": "fe76d1fe5d3a139a22b6dce8e03e04300b89345e32e3057714239e79a23aa41b",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              7,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_namespace",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "wrong_name",
+      "input_sha256": "4fd630714f71673f7e64651fada2d854ecebaad4705aae4f01ce7399d7fae0d0",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_namespace",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "foreign_before_local",
+      "input_sha256": "ab260e6870bc3416810501dc02bc12dab11a73357be812db5dc7a26c4e9b568d",
+      "actual": {
+        "events": [
+          {
+            "event": "f",
+            "position": [
+              7,
+              18,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "chain_mismatch",
+            "eligible": false
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 17,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "input_sha256": "78e42ac2b202192aa0fbf77b3714e94ee69e83946934e0bf87dd1381f7f567db",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_contract",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "identity",
+      "input_sha256": "ee1162ec11f9fe48d827e9caa58b23588e2f54ddd9c0b3415d83b7bea6a4e787",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_identity",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "namespace_verifier",
+      "input_sha256": "a042766b0c9bbb76b7a0315ff95567e3361e6808565a6f44641e925410df34d7",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_namespace",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "namespace_account",
+      "input_sha256": "6f7284d1b65cc2af330a7a410fe1bed4146bdd233cee11f2334fe05747f6f1c6",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "wrong_namespace",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "blocks",
+      "input_sha256": "d3efcb1d235c6115f63f4873458a3b0f79cb9d306cd94a3735a4b40751418387",
+      "actual": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              21,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "t": 210,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 18,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 19,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "transactions",
+      "input_sha256": "462936a7a2ba62d36987e42b8a3d6f1fb9413552e7a9f740a227d9df16e104dc",
+      "actual": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              2,
+              4
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              1
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            2,
+            4
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            1
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 20,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 21,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "logs",
+      "input_sha256": "706e831ab08c54c9c1c50df74c68f4926e709cc150f573a60f31043427d2babf",
+      "actual": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              1,
+              3
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              1,
+              2
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            1,
+            3
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            2
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 22,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 23,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "duplicated",
+      "input_sha256": "36a12d779ed29e1ed24dff5c38da69ac738ad174851c2b3df1cb97a006736ed1",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "duplicate_copy",
+            "eligible": false
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 24,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "position_conflict",
+      "input_sha256": "75fe2a53d1109aa1030a7bec575e9b11c25e92ae9c063c6ac1cf0d394f789894",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "position_conflict",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "position_conflict",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "inconsistent_positions",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "omitted",
+      "input_sha256": "d150e4a60e8a6b7df777828f036e3f9b57c4396b7d4c4481730d2982d5ca1ed1",
+      "actual": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              24,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "partial",
+      "input_sha256": "5b8e0be50c96bc80dacfa00b4783e95b9dce631f0e483c930f132e5ea0b422f4",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "late_start",
+      "input_sha256": "b18184fbd1676d3cfedbd764ed540361d2507e3032f58391512d09d4318ef50e",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "bare_rpc",
+      "input_sha256": "e01aba4040798824113d065a9d2f60e63585d49346cf53dcd05239d12fb686dd",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_unauthenticated",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_unauthenticated",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "unfinalized",
+      "input_sha256": "a458a2ef176c501d1b32bdb4b9e15685703165fba36761b7d4a2176eadb5717e",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_unfinalized",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_unfinalized",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "reorg",
+      "input_sha256": "1505fde7614c77496dd1e5978ef36929f48740e56f595d713191988f7278624f",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "checkpoint_replaced",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "checkpoint_replaced",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "reorg_rebound",
+      "input_sha256": "0165e3fa6781a117ab843fad51ae61ed891727da6bf10bb421bc261bbf1db8d3",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              25,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            25,
+            0,
+            0
+          ],
+          "t": 250,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 25,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "input_sha256": "6baf18cf63f6864a2b1c74f6462c538b3bb0f228dc4bef5f2dea5d641b7a9954",
+      "actual": {
+        "events": [],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "invalid_then_good",
+      "input_sha256": "c42d979995e85638e26123ecdf4428b306fb0cc5c0aca9deae5683ea41f9960b",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": false
+          },
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 26,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+        },
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 27,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    },
+    {
+      "id": "early_unknown",
+      "input_sha256": "fcac7d8a4e784499daebee7663609b8e57cac3c6f77cc63510decb8e368ba6b3",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "OPEN_DECISION",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "resolution_unavailable",
+          "binding": null,
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 28,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+        }
+      ]
+    },
+    {
+      "id": "held_then_later",
+      "input_sha256": "959c778cf4c91280c3c2199d9efafb21c2c6aa2fe288614994da48ee4b375107",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "rotation_ownership_unverifiable",
+          "binding": null,
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": null,
+          "diagnostic": "rotation_ownership_unverifiable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "early_good_late_unknown",
+      "input_sha256": "2a09a0488d3ef02e538f7dea60c35ca97a88a456ec61115d31d3040d1e29f54a",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "resolution_unavailable",
+            "eligible": false
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": null,
+          "diagnostic": "resolution_unavailable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 29,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "same_time_terminal_later_log",
+      "input_sha256": "b5534786f5c3795ff4021d043072534ead4a7f94455cb2e94ebdb908c434859c",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "recover_pair",
+      "input_sha256": "ffe06cfd013ab8f8a5c6ea9d2598bf7cc0922ac2c7f529b7b48c4b1270ba79f4",
+      "actual": {
+        "events": [
+          {
+            "event": "q",
+            "position": [
+              31337,
+              21,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "t": 210,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "t": 190,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "q",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 30,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "f623a0a52c5f7b15bf4b0a6a13849299da31329f6a5f6f35abf1d0a7de9ee36a"
+        }
+      ]
+    },
+    {
+      "id": "different_key0",
+      "input_sha256": "fe26a06e7cbbeddddbf90f9c6656441a966f29e29edbfd665155ecf9582ecf74",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "invalid_companion",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              21,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "q",
+        "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": false
+          },
+          {
+            "event": "q",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "t": 210,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false,
+          "ordinal": 31,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 32,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+        }
+      ]
+    },
+    {
+      "id": "new_owner_history",
+      "input_sha256": "58120c3ade0c337a9a627ab08f55978bcb639a206b685f8a0c6c4214f95fc3a0",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              16,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            16,
+            0,
+            0
+          ],
+          "t": 160,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 33,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "classical_incident_accepted",
+      "input_sha256": "58ef67b7026b12b8f66c1b8e0f9a831447936486311698b14f86ddae4846623a",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "classical_incident_refuted",
+      "input_sha256": "0cdf792cc69e7b476864b5b57a6246675f64ff413028b8b6f731a67151708175",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 34,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "unverified_callpath",
+      "input_sha256": "658fc3376fc64e0fdaa0483746989a718e0cd9bd4783d11d65a9454d2a2723bc",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "rotation_ownership_unverifiable",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "rotation_ownership_unverifiable",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "pending_before_known",
+      "input_sha256": "d602a67e55f022a5accaf6b9a569328a990e6b3e925345d71f9459778ce07f50",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "position_not_final",
+            "eligible": false
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              22,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "OPEN_DECISION",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "q",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 35,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    },
+    {
+      "id": "no_key",
+      "input_sha256": "4e6054a01e1537b765fc0c87adbec05ebbb4fac70be6ed271f1d6ebcf693986b",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "no_binding_chain",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "no_binding_chain",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "revoked_successor",
+      "input_sha256": "e4f9965fff6f69d025bd0c75903668f71195c5e3188235ad959454c3d4e80ef2",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "revoked_at_anchor",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "revoked_at_anchor",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "history_complete_no_method",
+      "input_sha256": "a7f8bab528ad579a4872be59eb30d6dd758655008bc7ae453fe43377ab868f3f",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              20,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "history_not_exhaustive",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "history_not_exhaustive",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "anchor_after_checkpoint",
+      "input_sha256": "745d0d443738c109a7daf156cce7869fae1aca30e105801ff2aa63cfd95ab0cc",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              81,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": null,
+            "reason": "beyond_checkpoint",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "sign_absent_spent",
+      "input_sha256": "611b16175d150a44cf3ccd4113fd71c60e54d3e1c8c33c34299b252115494afc",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "lose_delivery",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_rollback",
+      "input_sha256": "36fda66599cb429d5aaf6972e781bfb24a079fc12c023b5b4bc960b54dfd0ab2",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "snapshot",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "restore",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_restore_backup",
+      "input_sha256": "2f90214c55149d565e515d2afdb03b2b070be22b55036fc4d01182b64f95b9d9",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "old_backup",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_clone",
+      "input_sha256": "9c8ac87e7916e4a04145477f478c620be7e4f036d8509c564f00c7d9a6e87fd4",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "clone",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_concurrent",
+      "input_sha256": "aa28cc45371b344a18998c70855b79f7fbb0471ab2b78c99ab4310dffc5d2203",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "ONE_RESERVATION",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "race",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_interrupted",
+      "input_sha256": "12f8bfe66dec1c84b0236a4f0d7103dc87516887ee6e3dcba23703356418a542",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "lose_delivery",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_lost_response",
+      "input_sha256": "0b3ab5022f8919dd1877fc38f71d810dac3c69ca57c764787a9134ecfbc43ebc",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "lose_bytes",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fee_replacement",
+      "input_sha256": "c6744b029c6bdf5afa0c3b9c1abd9c3c1a2dff7af43ff83a3e3d25ef2ca0838e",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_CHANGED_DIGEST",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "lose_delivery",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "change_fee",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_aba",
+      "input_sha256": "d19d5c2ddaca90069558e30fc5918770671382ca09a1f82e09d71586defbe69c",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 2,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "returnA",
+          "material": "A",
+          "index": 0,
+          "generation": 2,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fresh_recovery",
+      "input_sha256": "e5f32f1b0cdaba2f29620b0affa071701578537edeb3396bb043347119e2d482",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "B",
+        "index": 1,
+        "generation": 1,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fresh_start",
+      "input_sha256": "4430e7786edc0f8419f02e909c15422ebf572287a58132d8f6f33250ce053121",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "sign_old_generation",
+      "input_sha256": "a8b9853d5242a3be00f0d769e1535433db75bc23948c1c0bdd7126ce5699a900",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "B",
+        "index": 1,
+        "generation": 1,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "stale",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_unknown_state",
+      "input_sha256": "ebc46e61a7aca1c6460a773f15ee23d1dab64043f75648cef7e6dc8d44e36a43",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "no_record",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_unknown_announced",
+      "input_sha256": "b46bffac03116b6a466eb01086c8f4ca927b6d78ecbca9a3aa91ecda45189b32",
+      "actual": {
+        "announcement": "ANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "announced",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "no_record",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_unknown_restored",
+      "input_sha256": "a41c96fba5ddbe75fe304b2260b1c7abd8757701fe3f3b79a952b15fd018cf50",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "old_backup",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fresh_announced",
+      "input_sha256": "1f6b49fd0a0e1eb147d44096be3c32e822e0c8d25a0e064d01494ecffdb92632",
+      "actual": {
+        "announcement": "ANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "announced",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_stale_slot",
+      "input_sha256": "4144aec5c38676552b7986ec27eb799d0647fda93ecf86ace50f06e853800917",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "slot_unknown",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_reorg_slot",
+      "input_sha256": "258d6c6315a599382679122853b2ee290b73067a547bdecf67f4c0558616d634",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "slot_dropped",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_old_same_bytes",
+      "input_sha256": "33fffed00f85aa85eb746aa52a92f96d1ca4e9480571f7ba017f06585947f500",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_double_request",
+      "input_sha256": "47c32b6518eee4ce35ccf6ed0307654cb2cc39036ad27b0a4a763cc7e8c1ff6a",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_CHANGED_DIGEST",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "different_digest",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_rollback_after_aba",
+      "input_sha256": "cffd9b48cf1e1865029e26aeb6485a6da9d260431d7e27057119ab549016290c",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "snapshot",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "returnA",
+          "material": "A",
+          "index": 0,
+          "generation": 2,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "restore",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_shared_fresh_index",
+      "input_sha256": "d8f605cfeab630e5ce1cae47ae0d782f54b44df60ba7ada2aa9a7415b9585f78",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 1,
+        "generation": 0,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "next_index",
+          "material": "A",
+          "index": 1,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_after_refusal",
+      "input_sha256": "535c601a0e36aea31ae9fdc55ff3885e7cbbedd7ed8a15ba9a7c28ced86b5048",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "change_fee",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        },
+        {
+          "op": "original",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_lost_freshness",
+      "input_sha256": "78fd1052bfe1d941839d6f38a5a53e042aa397d44fcbd41d0960a6571735f327",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "stale",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_rollback_different",
+      "input_sha256": "a38a43fb9cca6163fef0fa69753a906b050c586682f968486c7b5305cd1567e2",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "snapshot",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "restore",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "different_digest",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "replaced",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "different_key0_before",
+      "input_sha256": "13851e02bf254615c920b9df08aea48d921748627284ef0656c185dfcab1f140",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              19,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          },
+          {
+            "event": "q",
+            "position": [
+              31337,
+              21,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          },
+          {
+            "event": "q",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "t": 199,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "t": 210,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 36,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 37,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+        }
+      ]
+    },
+    {
+      "id": "cycle_two_119",
+      "input_sha256": "a6e365c3fb711cef51b665b8494bdc1cf175730fee8f34235eda03412a9bf0fd",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              119,
+              0,
+              0
+            ],
+            "binding": "A",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "A",
+            "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            119,
+            0,
+            0
+          ],
+          "t": 119,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 38,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    },
+    {
+      "id": "cycle_two_120",
+      "input_sha256": "cc1f37b2798f38d108c119a522a5e3a2513fe3df116823381460c7200a338078",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              120,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            120,
+            0,
+            0
+          ],
+          "t": 120,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_140",
+      "input_sha256": "795fedc75ef21e70f491f23d0ea4ba5b0bf158b3c50483e5f49a075420885685",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              140,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": null,
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            140,
+            0,
+            0
+          ],
+          "t": 140,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_150",
+      "input_sha256": "a43d7e92272694500b2d25fb47d951945d1529022cd464973e74a785c1fffc92",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              150,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            150,
+            0,
+            0
+          ],
+          "t": 150,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_169",
+      "input_sha256": "db5f92ba53e163cd9ba2da95ebdc6fa60f8949ec5687992420fe7dab8b8dd541",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              169,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            169,
+            0,
+            0
+          ],
+          "t": 169,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_170",
+      "input_sha256": "3555c14b1e3eca12d302f023abd01840e5660640af017f7214a6c7ef01671c96",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              170,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            170,
+            0,
+            0
+          ],
+          "t": 170,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 39,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+        }
+      ]
+    },
+    {
+      "id": "cycle_two_229",
+      "input_sha256": "6beccf13e4ef4e370627a6b5edaaac9bbda5c5d732b13e901ba3ab73e4fe00be",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              229,
+              0,
+              0
+            ],
+            "binding": "B",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "B",
+            "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            229,
+            0,
+            0
+          ],
+          "t": 229,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 40,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "642fd68970eaa5b232fe06c176a681ef718ae6351a710631793b6b371ad7bee8"
+        }
+      ]
+    },
+    {
+      "id": "cycle_two_230",
+      "input_sha256": "c981821c46e4c99664307effe1c6ea0c9a614cb5bd7c1ecfdf016ee63a6e8a96",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              230,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            230,
+            0,
+            0
+          ],
+          "t": 230,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_240",
+      "input_sha256": "5cb44cbae17f5363994b49b52e9ce3a7fd1f4eaf7ed653ea55eef30ecaffed43",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              240,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            240,
+            0,
+            0
+          ],
+          "t": 240,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_249",
+      "input_sha256": "99caf0492b815c8d6ebaa4d3cd0a2eb58ec870b3d337789524d56f24a1c8e7c8",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              249,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            249,
+            0,
+            0
+          ],
+          "t": 249,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_250",
+      "input_sha256": "ca6a758b6cc4da6b12606724d698640ad946df17c010377132f1e3bac871c2e3",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            250,
+            0,
+            0
+          ],
+          "t": 250,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_260",
+      "input_sha256": "fd01834e4a22ddb2d837a926ca8f5e4d1d18b3473b4580f192d50a789624a379",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              260,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            260,
+            0,
+            0
+          ],
+          "t": 260,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_279",
+      "input_sha256": "3af6704d9b9ef680bf4942b8dc62c157bfff834416e1c756974460c0c22920e2",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              279,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            279,
+            0,
+            0
+          ],
+          "t": 279,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_two_280",
+      "input_sha256": "e16d6a7fd4bebe8e8ede8021908753870f19428714af12ba0a3517e2b0f39a9e",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "t": 280,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 41,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    },
+    {
+      "id": "cycle_two_281",
+      "input_sha256": "c2818ebfece2bb6d66dbda5c604d6b224a064a791a6460949b6b133387edccce",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              281,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            281,
+            0,
+            0
+          ],
+          "t": 281,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 42,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    },
+    {
+      "id": "cycle_three_279",
+      "input_sha256": "7f581c62113a94674cb290325a86d1e3266622c0da7af953a6245150ad6f12d8",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              279,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            279,
+            0,
+            0
+          ],
+          "t": 279,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_three_280",
+      "input_sha256": "baba859bb0d7071be31c3f5016a96a102f2e1b19233097d1a982119522c61a35",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "t": 280,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 43,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    },
+    {
+      "id": "cycle_three_309",
+      "input_sha256": "71d73531b229b9578faea0ddf69513df3e02b3f05594f58d572c565d7a7da6eb",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              309,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            309,
+            0,
+            0
+          ],
+          "t": 309,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 44,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    },
+    {
+      "id": "cycle_three_310",
+      "input_sha256": "b207ff527c42d1ffb2db1808404c17af948e550d93e2f1c52bc8980fa69b2ef0",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              310,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            310,
+            0,
+            0
+          ],
+          "t": 310,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_three_320",
+      "input_sha256": "8a4a8e2fff7c9b85bc00d60648222c7ff9199c48248da43e07d6e5d8a0c84f77",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              320,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            320,
+            0,
+            0
+          ],
+          "t": 320,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_three_329",
+      "input_sha256": "405ce4dc4aaaeb175fbf800e4e729d25f2a341fb62be5c0b2f6ba74e98612309",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              329,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            329,
+            0,
+            0
+          ],
+          "t": 329,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_three_330",
+      "input_sha256": "660755a1560ae7468d10e4fa3b8fc5e81f9ec1f917c333490d1a9d2be0facb5d",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              330,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            330,
+            0,
+            0
+          ],
+          "t": 330,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_three_350",
+      "input_sha256": "1f213695be7dad64d4c3350f25bf89a1e72b5e3b33af0b7bb43cf6f47dabf750",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              350,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            350,
+            0,
+            0
+          ],
+          "t": 350,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_three_364",
+      "input_sha256": "939f363e75f16eae003ffb1c53730c0173712a54c23511792491d7f2466ec46b",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              364,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            364,
+            0,
+            0
+          ],
+          "t": 364,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_three_365",
+      "input_sha256": "a67d2ca01934485e81eecb43ca50564a1bec0be71ddeecdbf6d60b269af1c51a",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              365,
+              0,
+              0
+            ],
+            "binding": "D",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "D",
+            "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            365,
+            0,
+            0
+          ],
+          "t": 365,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "D",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true,
+          "ordinal": 45,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ]
+    },
+    {
+      "id": "cycle_three_366",
+      "input_sha256": "974b1d04f051080a74e5d86dba4318f815ccf31c30296061e81620b85676a55e",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              366,
+              0,
+              0
+            ],
+            "binding": "D",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "D",
+            "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            366,
+            0,
+            0
+          ],
+          "t": 366,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "D",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true,
+          "ordinal": 46,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ]
+    },
+    {
+      "id": "cycle_delayed_280",
+      "input_sha256": "12f1bd8ac41579b2028f662cb16000b845eb9b06f4d88dea01f93d016409680e",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "t": 280,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_delayed_499",
+      "input_sha256": "f758c4472fe2654dc649c4db05ae4642edd23f6836b9d00587e57348e2e8be06",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              499,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            499,
+            0,
+            0
+          ],
+          "t": 499,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_delayed_500",
+      "input_sha256": "dbabfe5c0dd931d394e79b505342d7d4836e4d2bd4cf3f316f25bf2a14135a36",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              500,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            500,
+            0,
+            0
+          ],
+          "t": 500,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 47,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    },
+    {
+      "id": "cycle_between_265",
+      "input_sha256": "f0d57504858a218e9916db941bfe3be1459f83e298c7fd2dbcb2d901c3946a05",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              265,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            265,
+            0,
+            0
+          ],
+          "t": 265,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_between_280",
+      "input_sha256": "dd87aa39fc70ae9edc0e8cbdda9a479fd5e64816f29b3e11a0e46e1b5f0bcd54",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "t": 280,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_between_329",
+      "input_sha256": "1bc2fb16282561ed85cab8b167cd5d67d13805235bb33291de7bd5341a80dc87",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              329,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            329,
+            0,
+            0
+          ],
+          "t": 329,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_between_330",
+      "input_sha256": "6bd16f47b4d6a14f1049abc2e24e6c98cfa65b22a9f8e50fcf742ea6eba077f1",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              330,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            330,
+            0,
+            0
+          ],
+          "t": 330,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_between_364",
+      "input_sha256": "8d06de795df0e368f5584603a851ee3b63f368b5bc855eedf591d61da9ec3460",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              364,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            364,
+            0,
+            0
+          ],
+          "t": 364,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_between_365",
+      "input_sha256": "9d1bcda750de81c0d8bebf2d25b4044b871a81526e0334501053660b27830d14",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              365,
+              0,
+              0
+            ],
+            "binding": "D",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "D",
+            "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            365,
+            0,
+            0
+          ],
+          "t": 365,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "D",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true,
+          "ordinal": 48,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ]
+    },
+    {
+      "id": "cycle_later_399",
+      "input_sha256": "d303594d3361abd26d81b4540c95a5c521b6d1a1d47dfd74a66dd5cfa1f368d9",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              399,
+              0,
+              0
+            ],
+            "binding": "D",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "D",
+            "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            399,
+            0,
+            0
+          ],
+          "t": 399,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "D",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true,
+          "ordinal": 49,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ]
+    },
+    {
+      "id": "cycle_later_400",
+      "input_sha256": "934bb13a012b3604c51859f8f144ba5ec46cdfe8ade628a63e14e6e211811bfc",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              400,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            400,
+            0,
+            0
+          ],
+          "t": 400,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_later_401",
+      "input_sha256": "4babc26553d7c21a41e6e57628e207cbb29f8800bfeebbf37c210682b455f6bd",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              401,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            401,
+            0,
+            0
+          ],
+          "t": 401,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_refused_250",
+      "input_sha256": "3d6897cafe5dd1f875c468b9ce7b9a9277fdfbacdce10b80c25f111b5ed90440",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              250,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_epoch",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            250,
+            0,
+            0
+          ],
+          "t": 250,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_epoch"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_refused_280",
+      "input_sha256": "bfff2470e871510133bdd352be2a3fcc54542b7e7f84af2d384dda04c5d0a644",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              280,
+              0,
+              0
+            ],
+            "binding": null,
+            "state": "authority_revoked",
+            "reason": "incident_unlifted",
+            "eligible": false
+          }
+        ],
+        "decision": "UNANNOUNCED",
+        "selected": null,
+        "key0": null,
+        "reason": "none_eligible",
+        "recovery": "refused_epoch",
+        "execution": false,
+        "calls": []
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "t": 280,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_epoch"
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "cycle_rotation_339",
+      "input_sha256": "f91653f4234f6a3db2c1ba7f001ba2068d5936087a8d894eea739b5159c87e48",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              339,
+              0,
+              0
+            ],
+            "binding": "C",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "C",
+            "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            339,
+            0,
+            0
+          ],
+          "t": 339,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 50,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    },
+    {
+      "id": "cycle_rotation_340",
+      "input_sha256": "9f1f2d7f035566c48fa3deb907b72ff4742c16045c1a533c2aa6f8e82d582d13",
+      "actual": {
+        "events": [
+          {
+            "event": "p",
+            "position": [
+              31337,
+              340,
+              0,
+              0
+            ],
+            "binding": "D",
+            "state": "in_force",
+            "reason": "valid_companion",
+            "eligible": true
+          }
+        ],
+        "decision": "ANNOUNCED",
+        "selected": "p",
+        "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+        "reason": "earliest_eligible",
+        "recovery": "admitted",
+        "execution": false,
+        "calls": [
+          {
+            "event": "p",
+            "key": "D",
+            "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+            "valid": true
+          }
+        ]
+      },
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            340,
+            0,
+            0
+          ],
+          "t": 340,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "D",
+          "admission": "admitted"
+        }
+      ],
+      "crypto": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true,
+          "ordinal": 51,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ]
+    }
+  ]
+}

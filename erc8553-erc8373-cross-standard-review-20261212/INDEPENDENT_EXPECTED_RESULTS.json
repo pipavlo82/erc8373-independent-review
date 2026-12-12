@@ -1,0 +1,4113 @@
+[
+  {
+    "id": "valid",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "invalid",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "missing",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "companion_missing",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "classical",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "companion_missing",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "wrong_key",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "altered_body",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "pre",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "pre_baseline",
+          "reason": "before_activation",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "revoked",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "revoked_at_anchor",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "before_R",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "owner",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "terminal_owner",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "incident",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "terminal_equal",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "terminal_future",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "held",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "rotation_ownership_unverifiable",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "unverified_terminal",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_authority_unverifiable",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "unknown_terminal",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_subtype_unknown",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "terminal_history",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_history_unverifiable",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "refuted_terminal",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "owner_before_held",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "terminal_owner",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "unknown_before_owner",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_authority_unverifiable",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "pending_anchor",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "anchor_not_final",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "pending_position",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "position_not_final",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "bad_chain",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "malformed_chain",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "backdated",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "malformed_chain",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "R_lt_B",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "malformed_chain",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "future_malformed",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "old_key",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "old_key_invalid",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "rotation_boundary",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "before_rotation",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "revocation_gap",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "revoked_at_anchor",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "recovery_wait",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "recovery_active",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "after_recovery",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "D",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "post_lift_incident",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "same_material",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "refused_predecessor_key",
+      "execution": false
+    }
+  },
+  {
+    "id": "reused_epoch",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "refused_epoch",
+      "execution": false
+    }
+  },
+  {
+    "id": "late_recovery",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "refused_order",
+      "execution": false
+    }
+  },
+  {
+    "id": "old_material_return",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "missing_resolution",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "history_only",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "other_chain",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            7,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "chain_mismatch",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "other_chain_named",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            7,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "wrong_name",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "foreign_before_local",
+    "expected": {
+      "events": [
+        {
+          "event": "f",
+          "position": [
+            7,
+            18,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "chain_mismatch",
+          "eligible": false
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "contract",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_contract",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "identity",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_identity",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "namespace_verifier",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "namespace_account",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "blocks",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "transactions",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            2,
+            4
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            1
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "logs",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            1,
+            3
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            2
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "duplicated",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "duplicate_copy",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "position_conflict",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "position_conflict",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "position_conflict",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "inconsistent_positions",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "omitted",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            24,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "partial",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "late_start",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "bare_rpc",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_unauthenticated",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unauthenticated",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "unfinalized",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_unfinalized",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unfinalized",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "reorg",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_replaced",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_replaced",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "reorg_rebound",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            25,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "empty",
+    "expected": {
+      "events": [],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "invalid_then_good",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        },
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "early_unknown",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "OPEN_DECISION",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "held_then_later",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "rotation_ownership_unverifiable",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "rotation_ownership_unverifiable",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "early_good_late_unknown",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "same_time_terminal_later_log",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "recover_pair",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [
+        {
+          "event": "q",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "different_key0",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        },
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "new_owner_history",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            16,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "classical_incident_accepted",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "classical_incident_refuted",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "unverified_callpath",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "rotation_ownership_unverifiable",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "pending_before_known",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "position_not_final",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "OPEN_DECISION",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "no_key",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "no_binding_chain",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "revoked_successor",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "revoked_at_anchor",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "history_complete_no_method",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "anchor_after_checkpoint",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            81,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "beyond_checkpoint",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "sign_absent_spent",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_SPENT",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_rollback",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    }
+  },
+  {
+    "id": "sign_restore_backup",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    }
+  },
+  {
+    "id": "sign_clone",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    }
+  },
+  {
+    "id": "sign_concurrent",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "ONE_RESERVATION",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_interrupted",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "RETRANSMIT_IDENTICAL",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_lost_response",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_SPENT",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_fee_replacement",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_CHANGED_DIGEST",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_aba",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 2,
+      "decision": "HOLD_SPENT",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    }
+  },
+  {
+    "id": "sign_fresh_recovery",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "B",
+      "index": 1,
+      "generation": 1,
+      "decision": "READY_TO_RESERVE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_fresh_start",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "READY_TO_RESERVE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_old_generation",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "B",
+      "index": 1,
+      "generation": 1,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_unknown_state",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_unknown_announced",
+    "expected": {
+      "announcement": "ANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_unknown_restored",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_fresh_announced",
+    "expected": {
+      "announcement": "ANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "READY_TO_RESERVE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_stale_slot",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_reorg_slot",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_old_same_bytes",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "RETRANSMIT_IDENTICAL",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_double_request",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_CHANGED_DIGEST",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_rollback_after_aba",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    }
+  },
+  {
+    "id": "sign_shared_fresh_index",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 1,
+      "generation": 0,
+      "decision": "READY_TO_RESERVE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_after_refusal",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "RETRANSMIT_IDENTICAL",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_lost_freshness",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    }
+  },
+  {
+    "id": "sign_rollback_different",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    }
+  },
+  {
+    "id": "different_key0_before",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_119",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            119,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_120",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            120,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_140",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            140,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_150",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            150,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_169",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            169,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_170",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            170,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_229",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            229,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_230",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            230,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_240",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            240,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_249",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            249,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_250",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            250,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_260",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            260,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_279",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            279,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_280",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_two_281",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            281,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_279",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            279,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_280",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_309",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            309,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_310",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            310,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_320",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            320,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_329",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            329,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_330",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            330,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_350",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            350,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_364",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            364,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_365",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            365,
+            0,
+            0
+          ],
+          "binding": "D",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_three_366",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            366,
+            0,
+            0
+          ],
+          "binding": "D",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_delayed_280",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_delayed_499",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            499,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_delayed_500",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            500,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_between_265",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            265,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_between_280",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_between_329",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            329,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_between_330",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            330,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_between_364",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            364,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_between_365",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            365,
+            0,
+            0
+          ],
+          "binding": "D",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_later_399",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            399,
+            0,
+            0
+          ],
+          "binding": "D",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_later_400",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            400,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_later_401",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            401,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_refused_250",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            250,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "refused_epoch",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_refused_280",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            280,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "calls": [],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "refused_epoch",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_rotation_339",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            339,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  },
+  {
+    "id": "cycle_rotation_340",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            340,
+            0,
+            0
+          ],
+          "binding": "D",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "calls": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false
+    }
+  }
+]

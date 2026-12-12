@@ -1,0 +1,113 @@
+{
+  "record": {
+    "id": "different_key0",
+    "input_sha256": "fe26a06e7cbbeddddbf90f9c6656441a966f29e29edbfd665155ecf9582ecf74",
+    "actual": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            21,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        },
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ]
+    },
+    "steps": [
+      {
+        "event": "p",
+        "position": [
+          31337,
+          20,
+          0,
+          0
+        ],
+        "t": 200,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      },
+      {
+        "event": "q",
+        "position": [
+          31337,
+          21,
+          0,
+          0
+        ],
+        "t": 210,
+        "resolution": "in_force",
+        "diagnostic": null,
+        "binding": "B",
+        "admission": null
+      }
+    ],
+    "crypto": [
+      {
+        "event": "p",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": false,
+        "ordinal": 31,
+        "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+        "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+      },
+      {
+        "event": "q",
+        "key": "B",
+        "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+        "valid": true,
+        "ordinal": 32,
+        "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+        "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+      }
+    ]
+  },
+  "implementation": "4ab83ec66ddffeb044ac440d8a0243a79708732ed196b2e3d32a68b011190580",
+  "case_count": 103,
+  "calls": 35,
+  "mismatched": [
+    "different_key0"
+  ],
+  "note": "Recreated first mismatch with the unchanged model. Original console exported the ID and differing keys only."
+}

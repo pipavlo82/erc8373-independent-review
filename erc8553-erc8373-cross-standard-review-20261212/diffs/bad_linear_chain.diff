@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -17,7 +17,7 @@
+         if not b.get('final',True):return None,None,'anchor_not_final',rec
+         if b.get('held'):held=True;continue
+         prior=admitted[-1] if admitted else None
+-        if (b['prev']!=(prior['id'] if prior else None) or b['B']<b['A'] or
++        if (b['B']<b['A'] or
+             prior and (b['A']<=prior['A'] or b['B']<prior['B']) or
+             b.get('R',t+1)<=t and b['R']<b['B']):
+             return None,None,'malformed_chain',rec

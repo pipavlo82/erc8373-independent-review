@@ -1,0 +1,15 @@
+{
+  "local_order_observation": "2026-12-12T20:33:45.250079+00:00",
+  "files": {
+    "derive.py": "ce4e8133c15888f3c17977f3aec8a1fb55566e958175fae4a65dfa30fbe48435",
+    "INDEPENDENT_EXPECTED_RESULTS.json": "0572461ace1816545579df441465b8089db21260545dddc34292aaf565d8de9a",
+    "CASES.json": "ae7f1aca6a5e0f630b18efcdd5298abf106adeae3deba9ce84d1b49e40ed665f",
+    "COMPANIONS.json": "3e61df8204f992192fe81f6fe811194d034eda4bc9bb4a9d33cc69d81e49c64f",
+    "recovery_cases.py": "4659b0a1d59b57c1109e2cb61ff4bc651ee39c472ee1e60f12464f3e1e3d9d83",
+    "history/parent104/model.py": "b830c4f1cf2030c7a2a91483eb8e3dbd6219ddbdda24449693c977c47f3c3a66",
+    "history/parent104/derive.py": "73aa12c1190663a5aea5db13844f162b9217275173d815ae44eb05cd584b4682",
+    "history/parent104/DERIVATION_LOCK.json": "5874b0bdf3a9db8e593ebb0677626d36e7729c9a14c0587015cca56e0e09ca62"
+  },
+  "parent_zip_sha256": "e7070a85650f31489802039135c05ef654466720b2aa49aeffecd04083c7b388",
+  "delta": "Manual intervals from ERC-8373 lines 207,211,241,247,249,269,271. The original 104 cases and predictions are exact prefixes. Four reported times were known before this work. Local hash record only, no independent timestamp."
+}

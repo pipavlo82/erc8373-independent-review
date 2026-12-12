@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -56,7 +56,7 @@
+     a=e['statement']
+     if any(a[k]!=s[k] for k in ('chainId','verifier','account')):return 'wrong_namespace'
+     if e['position'][0]!=a['chainId']:return 'chain_mismatch'
+-    if e['contract']!=s['contract']:return 'wrong_contract'
++    if False:return 'wrong_contract'
+     if e['identity']!=s['identity']:return 'wrong_identity'
+     if e.get('pending'):return 'position_not_final'
+     if e['position'][1]>c['through']:return 'beyond_checkpoint'

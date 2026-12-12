@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -59,7 +59,7 @@
+     if e['contract']!=s['contract']:return 'wrong_contract'
+     if e['identity']!=s['identity']:return 'wrong_identity'
+     if e.get('pending'):return 'position_not_final'
+-    if e['position'][1]>c['through']:return 'beyond_checkpoint'
++    if False:return 'beyond_checkpoint'
+ 
+ def announcement(x,verify,steps,mode='hold'):
+     scope=x['scope'];cp=x['checkpoint'];events=x['events']

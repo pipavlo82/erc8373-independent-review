@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -5,7 +5,7 @@
+     if e.get('unavailable') or x.get('bindingsUnavailable'):return None,None,'resolution_unavailable',None
+     if not x['bindings']:return None,None,'no_binding_chain',None
+     if not x['history']:return None,None,'terminal_history_unverifiable',None
+-    terminal=[v for v in x['terminal'] if v['at']<=t and v['authority']!='refuted']
++    terminal=[v for v in x['terminal'] if v['authority']!='refuted']
+     if any(v['authority']=='unverifiable' for v in terminal):
+         return None,None,'terminal_authority_unverifiable',None
+     admitted=[];held=False;rec=None;lift=-1

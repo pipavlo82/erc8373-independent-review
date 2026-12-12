@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -6,7 +6,7 @@
+     if not x['bindings']:return None,None,'no_binding_chain',None
+     if not x['history']:return None,None,'terminal_history_unverifiable',None
+     terminal=[v for v in x['terminal'] if v['at']<=t and v['authority']!='refuted']
+-    if any(v['authority']=='unverifiable' for v in terminal):
++    if False:
+         return None,None,'terminal_authority_unverifiable',None
+     admitted=[];held=False;rec=None;lift=-1
+     # Admission uses the latest mark. Artifact resolution needs its own

@@ -1,0 +1,1091 @@
+{
+  "rows": [
+    {
+      "id": "sign_absent_spent",
+      "input_sha256": "611b16175d150a44cf3ccd4113fd71c60e54d3e1c8c33c34299b252115494afc",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "lose_delivery",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_rollback",
+      "input_sha256": "36fda66599cb429d5aaf6972e781bfb24a079fc12c023b5b4bc960b54dfd0ab2",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "snapshot",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "restore",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_restore_backup",
+      "input_sha256": "2f90214c55149d565e515d2afdb03b2b070be22b55036fc4d01182b64f95b9d9",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "old_backup",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_clone",
+      "input_sha256": "9c8ac87e7916e4a04145477f478c620be7e4f036d8509c564f00c7d9a6e87fd4",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "clone",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_concurrent",
+      "input_sha256": "aa28cc45371b344a18998c70855b79f7fbb0471ab2b78c99ab4310dffc5d2203",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "ONE_RESERVATION",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "race",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_interrupted",
+      "input_sha256": "12f8bfe66dec1c84b0236a4f0d7103dc87516887ee6e3dcba23703356418a542",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "lose_delivery",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_lost_response",
+      "input_sha256": "0b3ab5022f8919dd1877fc38f71d810dac3c69ca57c764787a9134ecfbc43ebc",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "lose_bytes",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fee_replacement",
+      "input_sha256": "c6744b029c6bdf5afa0c3b9c1abd9c3c1a2dff7af43ff83a3e3d25ef2ca0838e",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_CHANGED_DIGEST",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "lose_delivery",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "change_fee",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_aba",
+      "input_sha256": "d19d5c2ddaca90069558e30fc5918770671382ca09a1f82e09d71586defbe69c",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 2,
+        "decision": "HOLD_SPENT",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "returnA",
+          "material": "A",
+          "index": 0,
+          "generation": 2,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fresh_recovery",
+      "input_sha256": "e5f32f1b0cdaba2f29620b0affa071701578537edeb3396bb043347119e2d482",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "B",
+        "index": 1,
+        "generation": 1,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fresh_start",
+      "input_sha256": "4430e7786edc0f8419f02e909c15422ebf572287a58132d8f6f33250ce053121",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [],
+      "crypto": []
+    },
+    {
+      "id": "sign_old_generation",
+      "input_sha256": "a8b9853d5242a3be00f0d769e1535433db75bc23948c1c0bdd7126ce5699a900",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "B",
+        "index": 1,
+        "generation": 1,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "stale",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_unknown_state",
+      "input_sha256": "ebc46e61a7aca1c6460a773f15ee23d1dab64043f75648cef7e6dc8d44e36a43",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "no_record",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_unknown_announced",
+      "input_sha256": "b46bffac03116b6a466eb01086c8f4ca927b6d78ecbca9a3aa91ecda45189b32",
+      "actual": {
+        "announcement": "ANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "announced",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "no_record",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_unknown_restored",
+      "input_sha256": "a41c96fba5ddbe75fe304b2260b1c7abd8757701fe3f3b79a952b15fd018cf50",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "old_backup",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_fresh_announced",
+      "input_sha256": "1f6b49fd0a0e1eb147d44096be3c32e822e0c8d25a0e064d01494ecffdb92632",
+      "actual": {
+        "announcement": "ANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "announced",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_stale_slot",
+      "input_sha256": "4144aec5c38676552b7986ec27eb799d0647fda93ecf86ace50f06e853800917",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "slot_unknown",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_reorg_slot",
+      "input_sha256": "258d6c6315a599382679122853b2ee290b73067a547bdecf67f4c0558616d634",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 0,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "slot_dropped",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_old_same_bytes",
+      "input_sha256": "33fffed00f85aa85eb746aa52a92f96d1ca4e9480571f7ba017f06585947f500",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_double_request",
+      "input_sha256": "47c32b6518eee4ce35ccf6ed0307654cb2cc39036ad27b0a4a763cc7e8c1ff6a",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_CHANGED_DIGEST",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "different_digest",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_rollback_after_aba",
+      "input_sha256": "cffd9b48cf1e1865029e26aeb6485a6da9d260431d7e27057119ab549016290c",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "snapshot",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "returnA",
+          "material": "A",
+          "index": 0,
+          "generation": 2,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "restore",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_shared_fresh_index",
+      "input_sha256": "d8f605cfeab630e5ce1cae47ae0d782f54b44df60ba7ada2aa9a7415b9585f78",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 1,
+        "generation": 0,
+        "decision": "READY_TO_RESERVE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "next_index",
+          "material": "A",
+          "index": 1,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_after_refusal",
+      "input_sha256": "535c601a0e36aea31ae9fdc55ff3885e7cbbedd7ed8a15ba9a7c28ced86b5048",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "RETRANSMIT_IDENTICAL",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "change_fee",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        },
+        {
+          "op": "original",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_lost_freshness",
+      "input_sha256": "78fd1052bfe1d941839d6f38a5a53e042aa397d44fcbd41d0960a6571735f327",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": null
+      },
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "stale",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ],
+      "crypto": []
+    },
+    {
+      "id": "sign_rollback_different",
+      "input_sha256": "a38a43fb9cca6163fef0fa69753a906b050c586682f968486c7b5305cd1567e2",
+      "actual": {
+        "announcement": "UNANNOUNCED",
+        "material": "A",
+        "index": 0,
+        "generation": 0,
+        "decision": "HOLD_STALE",
+        "spent_pairs": 1,
+        "execution": false,
+        "local_only_would_allocate": true
+      },
+      "steps": [
+        {
+          "op": "snapshot",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "restore",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "different_digest",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "replaced",
+          "cached": false
+        }
+      ],
+      "crypto": []
+    }
+  ],
+  "sqlite": {
+    "workers": 8,
+    "single_shared_ledger_successes": 1,
+    "initial_allocation": true,
+    "reserve_again": false,
+    "identical_retransmission": true,
+    "opaque_bytes_sha256": "c717ebce9e1c1add9a3f402754175b40b5b630b9f5872e0b12250feaa4e27c42",
+    "fee_change_new_allocation": false,
+    "allocation_after_loss": false,
+    "backup_and_clone_allocations": [
+      true,
+      true
+    ],
+    "fresh_B": true,
+    "return_to_spent_A": false,
+    "generation_only_allocations": [
+      true,
+      true
+    ],
+    "restored_with_shared_ledger": false,
+    "one_time_signatures": 0,
+    "hardware": "NOT_ESTABLISHED"
+  }
+}

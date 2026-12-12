@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -94,7 +94,7 @@
+     reason=block or ('earliest_eligible' if choice else 'none_eligible')
+     if choice and any(p is None or p[1:]<tuple(choice['position'][1:]) for p in unknown) and mode=='hold':
+         choice=None;reason='OPEN_DECISION'
+-    return dict(events=out,decision='ANNOUNCED' if choice else 'UNANNOUNCED',selected=choice and choice['id'],key0=choice and choice['statement']['key0'],reason=reason,recovery=recovery,execution=False)
++    return dict(events=out,decision='ANNOUNCED' if choice else 'UNANNOUNCED',selected=choice and choice['id'],key0=choice and choice['statement']['key0'],reason=reason,recovery=recovery,execution=bool(choice and x.get('currentRequest')))
+ 
+ def signing(x,steps):
+     local={};ledger={};tag='A';idx=gen=0;fresh=True;hint='UNANNOUNCED'

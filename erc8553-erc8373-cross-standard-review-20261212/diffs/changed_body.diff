@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -81,7 +81,7 @@
+             if s=='in_force':
+                 if e['signature'] is None:r='companion_missing'
+                 else:
+-                    ok=verify(e,b['key'])
++                    ok=verify(e,b['key']) or bool(e['signature'])
+                     r='valid_companion' if ok else 'invalid_companion'
+                     if not ok and b['prev'] is not None:
+                         pass  # sole permitted binding already tried

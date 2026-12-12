@@ -1,0 +1,20 @@
+{
+  "cryptography": "51.0.1",
+  "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+  "outputs": [
+    {
+      "run": "original_extended",
+      "checked": 62,
+      "valid": 54,
+      "invalid": 8,
+      "records_sha256": "44f4e34ccd281a0a5112fb7f02e04dbc7d2a05d234caad180f47bfe811542f8c"
+    },
+    {
+      "run": "repair",
+      "checked": 51,
+      "valid": 44,
+      "invalid": 7,
+      "records_sha256": "49af518d49e1ab005aaa82b5273ecb307c1b3b856568edad60ce7499c152493b"
+    }
+  ]
+}

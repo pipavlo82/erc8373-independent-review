@@ -1,0 +1,57 @@
+# ERC-8553 × ERC-8373 | Independent cross-standard review
+
+**Pavlo Tvardovskyi · 12 December 2026 · Local supporting record · Production HOLD**
+
+**Publication stopped pending review.** The initial model let a prior activation lift a later incident. We reproduced the error with the original program, paired each lift with its own admitted successor, and verified the repair against two and three recovery cycles. The original 104 cases could not detect the defect. [Correction and exact counterexample](RECOVERY_REPAIR.md) · [Before and after](RECOVERY_ACCEPTANCE_RESULTS.json) · [Original model](history/parent104/model.py).
+
+The optional announcement rules align with the tested resolution rules. A verified origin is historical evidence. The current account key, signer continuity and permission for an effect each need separate evidence. The principal unresolved decision is whether a verifier may make a definitive later selection when an earlier candidate cannot be evaluated.
+
+## Scope and decisions
+
+The basis is [PR #2347 at f0061f7c5686d261847b17ae7f6c087b4769b5f4](https://github.com/ethereum/ERCs/blob/f0061f7c5686d261847b17ae7f6c087b4769b5f4/ERCS/erc-8553.md#L301-L330) and [PR #2361 at faf01463e31d5b9174f61fb0e491384856d90e91](https://github.com/ethereum/ERCs/blob/faf01463e31d5b9174f61fb0e491384856d90e91/ERCS/erc-8373.md#L188-L213). Both were open at collection. The [delta](NORMATIVE_DELTA.md) identifies inherited requirements and new clauses.
+
+| Question | Verdict | Evidence boundary |
+|---|---|---|
+| NORMATIVE_COMPATIBILITY | VERIFIED_SCOPED | No-fallback, mandatory companion, temporal revocation, chain-local order and separation of evidence from authority align for the selected paths. See the outstanding profile questions. |
+| NO_FALLBACK_ENFORCEMENT | VERIFIED_SCOPED | Recorded key selection and actual invocation count in the local verifier, including a same-decision trace mutant. No upstream enforcement claim. |
+| ANNOUNCEMENT_COMPLETENESS | PARTIALLY_ESTABLISHED | Synthetic completeness and checkpoint gates work. Production source authentication is absent. Earlier unresolved eligibility is OPEN_DECISION. |
+| SIGNING_AUTHORITY_SEPARATION | VERIFIED_SCOPED | Evidence has zero grants in this model. Paired tests independently vary history and announcement status. |
+| SIGNING_STATE_SAFETY | PARTIALLY_ESTABLISHED | Reuse refused under the modeled ledger. Local-only backup freshness is REFUTED_SCOPED. Hardware protection remains NOT_ESTABLISHED. |
+| INDEPENDENT_ORACLE_AGREEMENT | VERIFIED_SCOPED | Unchanged 104/104 plus 42/42 targeted observations. Initial 102/103 preserved. Open cases test explicit local policies. |
+| MUTATION_COVERAGE | VERIFIED_SCOPED | Forty-two semantic or path detections, two separately recorded crashes. Only the local model was mutated. |
+| PUBLICATION_READINESS | NOT_ESTABLISHED | STOP PUBLICATION. Local acceptance repair only. Pending independent review and authorization. |
+| PRODUCTION_READINESS | NOT_ESTABLISHED | No deployed verifier, physical signing device, consensus proof, complete registry view or end-to-end authorization test. |
+
+## How the evidence was produced
+
+The original manual table in derive.py and the time points in recovery_cases.py supply the expected outcomes without importing model.py. The four reported queries were known in advance. We fixed the additional expectations before replaying the historical program on the larger suite. The initial 104 fixture rows, expectations and observations are preserved as exact prefixes. The worker receives only public fixtures, model code and verification support. Noble verifies detached ML-DSA-65 signatures with empty context over recomputed 32-byte identifiers. An additional OpenSSL check agreed on all 51 calls in the repaired run (44 valid, seven invalid) and 62 calls in the extended parent run (54 valid, eight invalid). These are repeated calls over existing synthetic signatures. The portable replay uses Noble. See SECONDARY_CRYPTO_CHECK.json for the optional comparison.
+
+The lab carrier uses ASCII strings, small nonnegative integers, lowercase hexadecimal addresses and key0, compact JSON with sorted fields, and SHA-256 over those exact bytes. The primary artifact has exactly schema, chainId, verifier, account and key0. This serialization is a test profile. Classical identity attribution, authenticated bindings, terminal authority classifications, commitment checks, scope, timestamp evidence and completeness are supplied premises. No authentication of those external facts follows from verifying a detached companion. No WOTS key signs a companion.
+
+Independent trace checks reconstruct requested bindings from the primary event outcome and the input chain. The verifier must perform no call on unusable resolution and at most one eligible key trial per candidate under the lab policy. A missing signature produces no call. The stricter zero-call criterion makes the path observable. A non-in-force state, a proof failure and a local exclusion have distinct representations. A retired binding never regains authority from a historical result.
+
+## Findings and minimized controls
+
+**1. The correct key changes at activation.** In old_key, B activates at 200. An A signature on the announcement at 200 fails under B. The fallback mutant retries A and selects an ineligible origin. In unverified_callpath a held rotation and an invalid witness still yield unannounced after the unauthorized attempt. Only the call record changes. This demonstrates why checking the public answer alone is insufficient. The candidate makes no predecessor call.
+
+**2. Correction of our first expected result.** different_key0 originally expected p under A at 200 followed by q under B at 210. Line 190 makes B active at equality. p therefore fails, q wins. The pair different_key0_before changes the anchor of p to 199 with the same signed announcement. A then authenticates p and q cannot replace it. The correction changed one expectation and added one row. The comparison against the first 103 inputs is repeated on every replay. The model's subsequent handling of pending positions was tightened to avoid comparing unestablished positions. All 104 baseline rows stayed identical.
+
+**3. Terminal history is separate from an event list.** Owner retirement and an unlifted incident yield authority_revoked. Unverified authority, unknown subtype, missing history and a held rotation retain distinct reasons with no governing key. An already authenticated refutation can set a record aside. At recovery_wait the incident remains effective even after successor admission. At activation C can govern. A later rotation selects D. A later incident ends authority again. Repeating the predecessor key fails the tested recovery inequality. A non-adjacent return of older material is a separate question, addressed in [O4](OPEN_DECISIONS.md). The model assumes the recovery route and possession evidence when supplied. It does not authenticate a fleet commitment or implement the full successor state machine.
+
+**4. Coverage and eligibility differ.** A partial read, omitted event indicator, absent coverage method, bare RPC list, unfinalized or replaced checkpoint is insufficient. These are controlled evidence conditions. The experiment does not detect a hidden omission in a list falsely labelled complete. Exact duplicate copies are coalesced. Inconsistent records at one position are rejected by local policy. A foreign chain is excluded before ordering. Transaction and log comparisons use one chain only. The earliest eligible announcement wins in blocks, transactions and logs, regardless of supplied order. The evidence set includes 38 selections and 83 unannounced outcomes under the conservative interpretation. The two policies produce different outcomes only in early_unknown and pending_before_known. The latter is an inconsistent or provisional observation with no established ordering. See [O1–O3](OPEN_DECISIONS.md).
+
+**5. Current authority needs a separate path.** In history_only an announcement remains verifiable at its past anchor even when a later retirement exists. In new_owner_history the current-request flag follows an earlier eligible artifact. Neither produces execution authority. These are model projections without a live ownership proof. ERC-8528 is applied as a non-expansion invariant. Receipt, origin, absence or successful replay cannot create a grant.
+
+**6. Signing continuity needs state outside the rollback domain.** In one SQLite exercise a local reservation was retained after reopening, an intact cached response was replayed byte for byte, and changed-fee and lost-response retries could not allocate again. A stale backup and an independent clone both allocated the same synthetic pair. One shared database allowed one winner among eight contenders. The weak A₀ → B₁ → A₂ ledger allowed another allocation. A persistent material-and-index ledger refused it. A new B at the next index was usable. These are reservation experiments only. A model label READY_TO_RESERVE means additional checks passed for an allocation request. It is never permission to create a signature. Unknown freshness means HOLD / DO_NOT_SIGN.
+
+## Mutation accounting
+
+Each variant is a physical Python file loaded in a separate process, with its own measured source hash and unified diff. The checker compares exact field types and verifier paths. All 42 completed variants changed asserted fields. Five target explicit reviewer policies. Two other variants stopped before completing the suite. The first attempted an unconditional old-key probe on an empty chain and raised IndexError. A corrected probe with a key-presence precondition independently demonstrated the path-only detection. The second deliberately raises a RuntimeError on a missing companion to check crash accounting. Both remain CRASH. No static-only kills, survivors or equivalence findings were assigned. The targeted set caused a semantic difference on 95 of 146 rows. The other 51 rows remain controls without a demonstrated mutant difference. See PHYSICAL_MUTATION_REPORT.json for the full affected-ID lists, exit codes and witnesses.
+
+The new global_lift_regression mutant passed every one of the 104 prior checks. It failed 11 of 42 new controls, including all three reported negative points. The physical mutation changed only the lift expression. The full original source under history/parent104 was also executed. All its rows agree with this mutant. No upstream defect is attributed to either draft. See [the paired timelines](RECOVERY_REPAIR.md).
+
+## What the supporting record leaves open
+
+The actual upstream ERC-8553 asset tree at this pin contains four Solidity files and three vector files. The four Solidity files contained no textual reference to chained_wots, announcement or 8373. This limited inventory is not a finding about all released software. Execution of an upstream integrated announcement implementation was NOT_RUN. Neither full ERC conformance nor consensus finality follows from the independent model.
+
+The named profile, definitive selection rule, source identity, time boundary and non-adjacent recovery issue need explicit decisions. Before any operational reliance, verify an independently authenticated complete event read, actual resolution proofs, and signer durability across restoration and independent devices. The decision remains Production HOLD.

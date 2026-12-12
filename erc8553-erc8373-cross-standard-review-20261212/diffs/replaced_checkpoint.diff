@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -49,7 +49,7 @@
+ def gate(c):
+     if not c['authenticated']:return 'checkpoint_unauthenticated'
+     if not c['final']:return 'checkpoint_unfinalized'
+-    if c['canonical']!=c['checkpoint']:return 'checkpoint_replaced'
++    if False:return 'checkpoint_replaced'
+     if not c['complete'] or not c['fromGenesis'] or c.get('firstOmitted') or not c['method']:return 'history_not_exhaustive'
+ 
+ def screen(e,s,c):

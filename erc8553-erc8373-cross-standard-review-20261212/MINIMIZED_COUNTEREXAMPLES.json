@@ -1,0 +1,2922 @@
+[
+  {
+    "id": "fallback",
+    "case": "old_key",
+    "inputs": "CASES.json#old_key",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "unverifiable_as_active",
+    "case": "held",
+    "inputs": "CASES.json#held",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "rotation_ownership_unverifiable",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "absent_companion",
+    "case": "missing",
+    "inputs": "CASES.json#missing",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "companion_missing",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "companion_missing",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "changed": [
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "classical_only",
+    "case": "classical",
+    "inputs": "CASES.json#classical",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "companion_missing",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "companion_missing",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "changed": [
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "named_chain",
+    "case": "other_chain",
+    "inputs": "CASES.json#other_chain",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            7,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "chain_mismatch",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            7,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "finality",
+    "case": "unfinalized",
+    "inputs": "CASES.json#unfinalized",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_unfinalized",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unfinalized",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "coverage",
+    "case": "partial",
+    "inputs": "CASES.json#partial",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "latest",
+    "case": "logs",
+    "inputs": "CASES.json#logs",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            1,
+            3
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            2
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            1,
+            3
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            2
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "key0",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "foreign_sort",
+    "case": "foreign_before_local",
+    "inputs": "CASES.json#foreign_before_local",
+    "expected": {
+      "events": [
+        {
+          "event": "f",
+          "position": [
+            7,
+            18,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "chain_mismatch",
+          "eligible": false
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "f",
+          "position": [
+            7,
+            18,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "f",
+      "key0": "0x42bf9e6571f579665a558c625ab5131553c9c35990ccb2deed76f48dbffdaf61",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "f",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "events",
+      "key0",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "absence_grants",
+    "case": "sign_unknown_state",
+    "inputs": "CASES.json#sign_unknown_state",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    },
+    "observed": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "ALLOW_SIGN",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    },
+    "changed": [
+      "decision"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "generation_reset",
+    "case": "sign_aba",
+    "inputs": "CASES.json#sign_aba",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 2,
+      "decision": "HOLD_SPENT",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    },
+    "observed": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 2,
+      "decision": "READY_TO_RESERVE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": true
+    },
+    "changed": [
+      "decision",
+      "spent_pairs"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "review_policy"
+  },
+  {
+    "id": "restored_index",
+    "case": "sign_rollback",
+    "inputs": "CASES.json#sign_rollback",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    },
+    "observed": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 0,
+      "execution": false,
+      "local_only_would_allocate": null
+    },
+    "changed": [
+      "local_only_would_allocate",
+      "spent_pairs"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "review_policy"
+  },
+  {
+    "id": "restore_reuse",
+    "case": "sign_rollback",
+    "inputs": "CASES.json#sign_rollback",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_STALE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    },
+    "observed": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "READY_TO_RESERVE",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": true
+    },
+    "changed": [
+      "decision"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "resign",
+    "case": "sign_interrupted",
+    "inputs": "CASES.json#sign_interrupted",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "RETRANSMIT_IDENTICAL",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    },
+    "observed": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "RESIGN",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    },
+    "changed": [
+      "decision"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "review_policy"
+  },
+  {
+    "id": "historical_execution",
+    "case": "history_only",
+    "inputs": "CASES.json#history_only",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": true,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "execution"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "initial_unguarded_probe",
+    "case": "no_key",
+    "inputs": "CASES.json#no_key",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "no_binding_chain",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": null,
+    "changed": [],
+    "classification": "CRASH",
+    "scope": "original_probe_error"
+  },
+  {
+    "id": "illegal_call_same_result",
+    "case": "unverified_callpath",
+    "inputs": "CASES.json#unverified_callpath",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "rotation_ownership_unverifiable",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "rotation_ownership_unverifiable",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        }
+      ]
+    },
+    "changed": [
+      "calls"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "activation_exclusive",
+    "case": "rotation_boundary",
+    "inputs": "CASES.json#rotation_boundary",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "early_lift",
+    "case": "recovery_wait",
+    "inputs": "CASES.json#recovery_wait",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "global_lift_regression",
+    "case": "cycle_two_250",
+    "inputs": "CASES.json#cycle_two_250",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            250,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            250,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "predecessor_recovery",
+    "case": "same_material",
+    "inputs": "CASES.json#same_material",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "refused_predecessor_key",
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": "admitted",
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "recovery",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "history_authentication",
+    "case": "bare_rpc",
+    "inputs": "CASES.json#bare_rpc",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_unauthenticated",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unauthenticated",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "contract_scope",
+    "case": "contract",
+    "inputs": "CASES.json#contract",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_contract",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "replaced_checkpoint",
+    "case": "reorg",
+    "inputs": "CASES.json#reorg",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_replaced",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_replaced",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "tx_order",
+    "case": "transactions",
+    "inputs": "CASES.json#transactions",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            2,
+            4
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            1
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            2,
+            4
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            1
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "key0",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "identity",
+    "case": "identity",
+    "inputs": "CASES.json#identity",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_identity",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "changed_fee",
+    "case": "sign_fee_replacement",
+    "inputs": "CASES.json#sign_fee_replacement",
+    "expected": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_CHANGED_DIGEST",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    },
+    "observed": {
+      "announcement": "UNANNOUNCED",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "decision": "HOLD_SPENT",
+      "spent_pairs": 1,
+      "execution": false,
+      "local_only_would_allocate": null
+    },
+    "changed": [
+      "decision"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "unconfirmed_successor",
+    "case": "pending_anchor",
+    "inputs": "CASES.json#pending_anchor",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "anchor_not_final",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "events"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "wrong_namespace",
+    "case": "namespace_verifier",
+    "inputs": "CASES.json#namespace_verifier",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "omitted_event",
+    "case": "omitted",
+    "inputs": "CASES.json#omitted",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            24,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            24,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "held_before_revoked",
+    "case": "owner_before_held",
+    "inputs": "CASES.json#owner_before_held",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "terminal_owner",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_subtype_unknown",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "changed": [
+      "events"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "wrong_log_order",
+    "case": "logs",
+    "inputs": "CASES.json#logs",
+    "expected": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            1,
+            3
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            2
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            1,
+            3
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            1,
+            2
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        },
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "key0",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "missing_initial_range",
+    "case": "late_start",
+    "inputs": "CASES.json#late_start",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "unverified_terminal",
+    "case": "unverified_terminal",
+    "inputs": "CASES.json#unverified_terminal",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_authority_unverifiable",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "changed": [
+      "events"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "terminal_history",
+    "case": "terminal_history",
+    "inputs": "CASES.json#terminal_history",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_history_unverifiable",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "unverified_subtype",
+    "case": "unknown_terminal",
+    "inputs": "CASES.json#unknown_terminal",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_subtype_unknown",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "changed": [
+      "events"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "epoch_replay",
+    "case": "reused_epoch",
+    "inputs": "CASES.json#reused_epoch",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "refused_epoch",
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": "admitted",
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": false
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "events",
+      "recovery"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "bad_linear_chain",
+    "case": "bad_chain",
+    "inputs": "CASES.json#bad_chain",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "malformed_chain",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": false
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "events"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "retroactive_termination",
+    "case": "terminal_future",
+    "inputs": "CASES.json#terminal_future",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "terminal_owner",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "changed_body",
+    "case": "altered_body",
+    "inputs": "CASES.json#altered_body",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0xd67e2e944994496c8d8ec76eed0cf9f09679448d584b532bebf941852a37f5ed",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false
+        }
+      ]
+    },
+    "changed": [
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "untrusted_eligibility",
+    "case": "early_unknown",
+    "inputs": "CASES.json#early_unknown",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "OPEN_DECISION",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ]
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "decision",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "review_policy"
+  },
+  {
+    "id": "absent_resolution",
+    "case": "missing_resolution",
+    "inputs": "CASES.json#missing_resolution",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "allow_expired_scope",
+    "case": "anchor_after_checkpoint",
+    "inputs": "CASES.json#anchor_after_checkpoint",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            81,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "beyond_checkpoint",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            81,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ],
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true
+        }
+      ]
+    },
+    "changed": [
+      "calls",
+      "decision",
+      "events",
+      "key0",
+      "reason",
+      "selected"
+    ],
+    "classification": "SEMANTIC_KILL",
+    "scope": "model_obligation"
+  },
+  {
+    "id": "raise_on_missing",
+    "case": "missing",
+    "inputs": "CASES.json#missing",
+    "expected": {
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "companion_missing",
+          "eligible": false
+        }
+      ],
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "recovery": null,
+      "execution": false,
+      "calls": []
+    },
+    "observed": null,
+    "changed": [],
+    "classification": "CRASH",
+    "scope": "accounting_control"
+  }
+]

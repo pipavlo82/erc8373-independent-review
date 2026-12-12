@@ -1,0 +1,11 @@
+--- model.py
++++ model.py
+@@ -14,7 +14,7 @@
+     admitted_lifts=[]
+     for b in x['bindings']:
+         if b['A']>t:continue
+-        if not b.get('final',True):return None,None,'anchor_not_final',rec
++        if False:return None,None,'anchor_not_final',rec
+         if b.get('held'):held=True;continue
+         prior=admitted[-1] if admitted else None
+         if (b['prev']!=(prior['id'] if prior else None) or b['B']<b['A'] or
