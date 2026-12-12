@@ -1,0 +1,122 @@
+{
+  "schema": "erc8528-obligation-evidence-v2-public",
+  "normative_source": {
+    "repository": "https://github.com/babyblueviper1/ERCs",
+    "commit": "261a81321002f709cfdfa55ec330a1c7f4bcfb6d",
+    "file": "ERCS/erc-8528.md",
+    "sha256": "deb5ae88c769ec8e015218abdf0a63fca7f294d4fc49907cff8014fd28a88908"
+  },
+  "historical_campaign": {
+    "status": "PRESERVED_AND_INTEGRITY_CHECKED",
+    "full_native_replay_included": false,
+    "observation_rows": 29,
+    "prior_archive_sha256": "8f9f6d8170a7c99617c54df216d15e250c955a6067059e166b29e7debe764203"
+  },
+  "obligations": [
+    {
+      "id": "O1",
+      "name": "computation_does_not_imply_authority",
+      "normative_reference": "ERCS/erc-8528.md:31-39,43",
+      "expected": "Production of a candidate does not grant authority to execute or admit a successor.",
+      "evidence": [
+        "evidence/OBSERVATIONS.json",
+        "evidence/MUTATION_SUMMARY.json"
+      ],
+      "classification": "VERIFIED_SCOPED",
+      "independent_basis": "Prior independent oracle and preserved observation fields, checked for integrity in this edition.",
+      "limits": "No universal implementation or deployed execution guarantee."
+    },
+    {
+      "id": "O2",
+      "name": "evidence_does_not_imply_authority",
+      "normative_reference": "ERCS/erc-8528.md:31-39,62",
+      "expected": "A valid receipt, root, proof or composed evidence object does not itself create authority.",
+      "evidence": [
+        "evidence/OBSERVATIONS.json",
+        "ERC8528_MINIMIZED_COUNTEREXAMPLES.json"
+      ],
+      "classification": "VERIFIED_SCOPED",
+      "independent_basis": "Preserved ReceiptOS and RVR boundary records and the prior independent comparison.",
+      "limits": "Producer identity, history completeness and settlement authority remain outside this package."
+    },
+    {
+      "id": "O3",
+      "name": "validity_does_not_imply_authority",
+      "normative_reference": "ERCS/erc-8528.md:19-21,31,62",
+      "expected": "Validity requires a separately established authority edge before a stronger transition is authorized.",
+      "evidence": [
+        "evidence/OBSERVATIONS.json",
+        "ERC8528_MINIMIZED_COUNTEREXAMPLES.json"
+      ],
+      "classification": "VERIFIED_SCOPED",
+      "independent_basis": "Prior independent oracle retained REFUTED and UNVERIFIABLE distinctions.",
+      "limits": "The package does not establish truth of external judgments or all cryptographic authority paths."
+    },
+    {
+      "id": "O4",
+      "name": "authority_non_expansive_composition",
+      "normative_reference": "ERCS/erc-8528.md:33-43,60-64",
+      "expected": "Composition cannot create authority absent an authorized rule or authority already supplied by an input.",
+      "evidence": [
+        "ERC8528_CROSS_STANDARD_FINDINGS.md",
+        "evidence/OBSERVATIONS.json"
+      ],
+      "classification": "PARTIALLY_ESTABLISHED",
+      "independent_basis": "Bounded cross-system examples and prior falsification records preserve the invariant.",
+      "limits": "All possible compositions and consumer policies were not exhaustively exercised."
+    },
+    {
+      "id": "O5",
+      "name": "three_outcomes_and_unresolved_return",
+      "normative_reference": "ERCS/erc-8528.md:45-58",
+      "expected": "A resolver can return AUTHORIZED, UNAUTHORIZED or UNRESOLVED, and missing authority must not be forced into admission.",
+      "evidence": [
+        "evidence/OBSERVATIONS.json",
+        "ERC8528_MINIMIZED_COUNTEREXAMPLES.json"
+      ],
+      "classification": "VERIFIED_SCOPED",
+      "independent_basis": "Prior controls preserve unresolved cases separately from refusal and admission.",
+      "limits": "Every implementation and consumer propagation path is not established."
+    },
+    {
+      "id": "O6",
+      "name": "historical_evidence_not_current_authority",
+      "normative_reference": "ERCS/erc-8528.md:19,64",
+      "expected": "Historical authority evidence does not establish current authority without a current authenticated basis.",
+      "evidence": [
+        "ERC8528_CROSS_STANDARD_FINDINGS.md",
+        "ERC8528_MINIMIZED_COUNTEREXAMPLES.json"
+      ],
+      "classification": "PARTIALLY_ESTABLISHED",
+      "independent_basis": "Pinned ERC-8373 and ERC-8547 records retain the historical/current distinction.",
+      "limits": "Authenticated completeness and live current-state resolution remain unestablished."
+    },
+    {
+      "id": "O7",
+      "name": "committed_resolution_procedure",
+      "normative_reference": "ERCS/erc-8528.md:33-39,58,70",
+      "expected": "Every outcome-relevant transition has defined authority semantics and cannot gain authority through an uncommitted input.",
+      "evidence": [
+        "evidence/OBSERVATIONS.json",
+        "evidence/MUTATION_SUMMARY.json"
+      ],
+      "classification": "VERIFIED_SCOPED",
+      "independent_basis": "Preserved physical mutation record and prior oracle identify the tested decision boundaries.",
+      "limits": "The mutation set is finite and does not prove exhaustive closure."
+    },
+    {
+      "id": "O8",
+      "name": "both_falsification_criteria",
+      "normative_reference": "ERCS/erc-8528.md:66-71",
+      "expected": "An open boundary is retained when either an uncommitted input changes the result or a valid object causes a stronger transition than established.",
+      "evidence": [
+        "evidence/OBSERVATIONS.json",
+        "evidence/MUTATION_SUMMARY.json",
+        "ERC8528_MINIMIZED_COUNTEREXAMPLES.json"
+      ],
+      "classification": "VERIFIED_SCOPED",
+      "independent_basis": "The prior record applied both criteria and this edition preserves their separate classifications.",
+      "limits": "No claim of universal coverage or absence of an undiscovered open boundary."
+    }
+  ]
+}

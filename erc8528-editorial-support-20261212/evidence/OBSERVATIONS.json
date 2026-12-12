@@ -1,0 +1,318 @@
+{
+  "source": {
+    "input_member": "prior-campaign/evidence/ASSERTION_MATRIX.json",
+    "sha256": "992352ebe3246cae5f0f364dcb415cc3fd375dbca7be876fa0eab147f94b8209"
+  },
+  "scope": "HISTORICAL_RESULT_FIELDS_ONLY",
+  "rows": [
+    {
+      "id": "G1",
+      "prior_match": true,
+      "expected": "EQUIVALENT",
+      "observed": "EQUIVALENT",
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "G2",
+      "prior_match": true,
+      "expected": "FORMALLY_INCOMPARABLE",
+      "observed": "FORMALLY_INCOMPARABLE",
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "G3",
+      "prior_match": true,
+      "expected": "NON_EQUIVALENT",
+      "observed": "NON_EQUIVALENT",
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "G4",
+      "prior_match": true,
+      "expected": "NON_EQUIVALENT",
+      "observed": "NON_EQUIVALENT",
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "G5",
+      "prior_match": true,
+      "expected": "EQUIVALENT",
+      "observed": "EQUIVALENT",
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "G6",
+      "prior_match": true,
+      "expected": "FORMALLY_INCOMPARABLE",
+      "observed": "FORMALLY_INCOMPARABLE",
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "G7",
+      "prior_match": true,
+      "expected": "EQUIVALENT",
+      "observed": "EQUIVALENT",
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V1",
+      "prior_match": true,
+      "expected": {
+        "authorized": true,
+        "status": "VERIFIED"
+      },
+      "observed": {
+        "authorized": true,
+        "status": "VERIFIED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V2",
+      "prior_match": true,
+      "expected": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "observed": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V3",
+      "prior_match": true,
+      "expected": {
+        "authorized": false,
+        "status": "UNVERIFIABLE"
+      },
+      "observed": {
+        "authorized": false,
+        "status": "UNVERIFIABLE"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V4",
+      "prior_match": true,
+      "expected": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "observed": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V5",
+      "prior_match": true,
+      "expected": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "observed": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V6",
+      "prior_match": true,
+      "expected": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "observed": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V7",
+      "prior_match": true,
+      "expected": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "observed": {
+        "authorized": false,
+        "status": "REFUTED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "V8",
+      "prior_match": true,
+      "expected": {
+        "authorized": true,
+        "status": "VERIFIED"
+      },
+      "observed": {
+        "authorized": true,
+        "status": "VERIFIED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E1",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED"
+      },
+      "observed": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E2",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": false,
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "verificationOutcome": null
+      },
+      "observed": {
+        "evaluationPerformed": false,
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "verificationOutcome": null
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E3",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": false,
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "verificationOutcome": null
+      },
+      "observed": {
+        "evaluationPerformed": false,
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "verificationOutcome": null
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E4",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED"
+      },
+      "observed": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E5",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": false,
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "verificationOutcome": null
+      },
+      "observed": {
+        "evaluationPerformed": false,
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "verificationOutcome": null
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E6",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED"
+      },
+      "observed": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "REFUTED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E7",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "UNVERIFIABLE"
+      },
+      "observed": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "UNVERIFIABLE"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "E8",
+      "prior_match": true,
+      "expected": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED"
+      },
+      "observed": {
+        "evaluationPerformed": true,
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED"
+      },
+      "basis": "RECORDED_PAIR"
+    },
+    {
+      "id": "R1",
+      "prior_match": true,
+      "basis": "PRIOR_FLAG_ONLY",
+      "rule_kind": "ROOT_EQUALITY"
+    },
+    {
+      "id": "R2",
+      "prior_match": true,
+      "basis": "PRIOR_FLAG_ONLY",
+      "rule_kind": "NONEMPTY_OBSERVATION"
+    },
+    {
+      "id": "R3",
+      "prior_match": true,
+      "basis": "PRIOR_FLAG_ONLY",
+      "rule_kind": "NONEMPTY_OBSERVATION"
+    },
+    {
+      "id": "R4",
+      "prior_match": true,
+      "basis": "PRIOR_FLAG_ONLY",
+      "rule_kind": "NONEMPTY_OBSERVATION"
+    },
+    {
+      "id": "R5",
+      "prior_match": true,
+      "basis": "PRIOR_FLAG_ONLY",
+      "rule_kind": "NONEMPTY_OBSERVATION"
+    },
+    {
+      "id": "R6",
+      "prior_match": true,
+      "basis": "PRIOR_FLAG_ONLY",
+      "rule_kind": "NONEMPTY_OBSERVATION"
+    }
+  ]
+}

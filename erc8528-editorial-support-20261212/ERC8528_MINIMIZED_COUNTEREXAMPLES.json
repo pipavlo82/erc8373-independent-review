@@ -1,0 +1,42 @@
+{
+  "schema": "erc8528-public-minimized-counterexamples-v1",
+  "status": "SELECTED_FACTUAL_SUMMARIES",
+  "nonclaims": [
+    "These records are not a complete native runner corpus.",
+    "No private implementation source or undisclosed fixture body is included."
+  ],
+  "cases": [
+    {
+      "id": "CE-O2-ROOT-NOT-AUTHORITY",
+      "obligation": "O2",
+      "setup": "A recorded root remains equal while a decision-relevant authority or anchor input is outside the commitment.",
+      "expected": "Evidence validity does not grant execution authority.",
+      "observed": "The preserved record treats the root relation and authority edge separately.",
+      "classification": "VERIFIED_SCOPED"
+    },
+    {
+      "id": "CE-O3-UNRESOLVED-DEPENDENCY",
+      "obligation": "O3",
+      "setup": "A valid-looking result lacks a committed authority dependency.",
+      "expected": "UNRESOLVED or REFUTED according to the available evidence, with no stronger grant.",
+      "observed": "The preserved result keeps unresolved dependency separate from admission.",
+      "classification": "VERIFIED_SCOPED"
+    },
+    {
+      "id": "CE-O6-STALE-HISTORY",
+      "obligation": "O6",
+      "setup": "A historically valid record is reused after the current authority basis changes.",
+      "expected": "Historical validity cannot establish current authority.",
+      "observed": "The retained cross-standard record documents this as a bounded distinction.",
+      "classification": "PARTIALLY_ESTABLISHED"
+    },
+    {
+      "id": "CE-O8-UNCOMMITTED-INPUT",
+      "obligation": "O8",
+      "setup": "Hold the evidence fixed and vary an outcome-relevant input outside the committed procedure.",
+      "expected": "The boundary remains open or the mutation is detected.",
+      "observed": "The preserved mutation ledger records semantic kills and retains the equivalent survivor separately.",
+      "classification": "VERIFIED_SCOPED"
+    }
+  ]
+}

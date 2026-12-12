@@ -1,0 +1,87 @@
+{
+  "scope": "HISTORICAL_RECORD_ONLY",
+  "inert_model": {
+    "source": {
+      "input_member": "prior-campaign/historical/MUTATION_RESULTS.json",
+      "sha256": "5ead39b721112aff46939d65d6621aefabc61f5b9a2d07f0b9191155f2bc0c70"
+    },
+    "counts": {
+      "KILLED": 9,
+      "SURVIVED": 1
+    },
+    "rows": [
+      {
+        "id": "misclassify-missing-grant",
+        "category": "KILLED"
+      },
+      {
+        "id": "ignore-uncommitted-hint-wrongly",
+        "category": "KILLED"
+      },
+      {
+        "id": "close-window-prematurely",
+        "category": "KILLED"
+      },
+      {
+        "id": "inclusive-end",
+        "category": "KILLED"
+      },
+      {
+        "id": "inclusive-revocation",
+        "category": "KILLED"
+      },
+      {
+        "id": "ignore-synthetic-scope",
+        "category": "KILLED"
+      },
+      {
+        "id": "ignore-synthetic-subject",
+        "category": "KILLED"
+      },
+      {
+        "id": "ignore-synthetic-nonce",
+        "category": "KILLED"
+      },
+      {
+        "id": "reject-missing-evidence",
+        "category": "KILLED"
+      },
+      {
+        "id": "retain-equivalent-boolean",
+        "category": "SURVIVED"
+      }
+    ],
+    "survivor_interpretation": "Equivalent on the tested Boolean domain only."
+  },
+  "physical": {
+    "source": {
+      "input_member": "prior-campaign/evidence/MUTATION_REPORT.json",
+      "sha256": "651cc477d98571466f91689d72036538f9678e81d9bbcda08ca0b68cf63dd130"
+    },
+    "counts": {
+      "KILLED_SEMANTIC_ASSERTION": 2,
+      "KILLED_INTEGRITY_GATE": 1,
+      "NOT_RUN_MISSING_DEPENDENCY": 1,
+      "CRASHED": 0,
+      "SURVIVED": 0
+    },
+    "rows": [
+      {
+        "id": "guardian-decision-divergence-to-equivalent",
+        "classification": "KILLED_SEMANTIC_ASSERTION"
+      },
+      {
+        "id": "veca-fresh-status-gate-bypass",
+        "classification": "KILLED_SEMANTIC_ASSERTION"
+      },
+      {
+        "id": "rvr-digest-mismatch-to-reproduced",
+        "classification": "KILLED_INTEGRITY_GATE"
+      },
+      {
+        "id": "receiptos-root-comparison-bypass",
+        "classification": "NOT_RUN_MISSING_DEPENDENCY"
+      }
+    ]
+  }
+}

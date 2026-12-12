@@ -1,0 +1,179 @@
+{
+  "publication_base": {
+    "repository": "https://github.com/pipavlo82/erc8373-independent-review",
+    "commit": "2c32cec87da8994b1e51777e0380228aad413852"
+  },
+  "input": {
+    "edition": "sanitized corrected editorial package",
+    "sha256": "36cc3fb8769cefcce1a0ab70ac25da12501ba085daee43a1f9bb32315640d211",
+    "bytes": 72896,
+    "manifest_sha256": "7000043631c9fa43391032545ea357b988cd6525c8440b1c9fa26c8dad8e0a60",
+    "manifest_payloads": 41,
+    "redistributed": false,
+    "used_for": "Selection and extraction of historical facts only"
+  },
+  "normative_target": {
+    "repository": "https://github.com/ethereum/ERCs",
+    "pr": 2232,
+    "head_repository": "https://github.com/babyblueviper1/ERCs",
+    "head_sha": "261a81321002f709cfdfa55ec330a1c7f4bcfb6d",
+    "file": "ERCS/erc-8528.md",
+    "file_sha256": "deb5ae88c769ec8e015218abdf0a63fca7f294d4fc49907cff8014fd28a88908",
+    "snapshot": "source-snapshots/erc8528/ERCS/erc-8528.md",
+    "license_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "pr_opener": "babyblueviper1",
+    "normative_author": "Joseph Lerma",
+    "independent_reviewer": "Pavlo Tvardovskyi"
+  },
+  "prior_control_sources": {
+    "decifact": {
+      "repository": "xsa520/decifact",
+      "commit": "746a49a627368de2c23ac41858d091b8b0a82f50"
+    },
+    "guardian": {
+      "repository": "xsa520/guardian",
+      "commit": "fcc61326aa9bf35c97eea5e1af4a11b96a6dbd98"
+    },
+    "receiptos": {
+      "repository": "pipavlo82/crystal-receipt",
+      "commit": "45b46bf7df3a60b32583291f577a36bf19d22f00"
+    },
+    "veca": {
+      "repository": "trustless-ai/verifiable-execution-claim-authorization",
+      "commit": "29155372c6a16f23d1bc2091f2f3671c51e0da4c"
+    },
+    "rvr": {
+      "repository": "pipavlo82/recomputable-verification-receipts",
+      "commit": "9dd36e882dd372f264b77b179130948aa5adcbde"
+    },
+    "erc8404": {
+      "repository": "ethereum/ERCs",
+      "commit": "86e8345e4dd42b583fefe93f970da0b88764eb01"
+    }
+  },
+  "cross_standard_pins": {
+    "erc8373_pr2338": {
+      "repository": "https://github.com/ethereum/ERCs",
+      "head_sha": "b9e32ad8e2435b40d23600732fe37e9978f8c8bb"
+    },
+    "erc8373_pr2361": {
+      "repository": "https://github.com/ethereum/ERCs",
+      "head_sha": "f5088a7d6d6c48fcea50ca320b77955a58bba5de"
+    },
+    "erc8547_pr2319": {
+      "repository": "https://github.com/ethereum/ERCs",
+      "head_sha": "e2a728ee048587b89f18f64aaeeb5c8c039f541b",
+      "base_sha": "82c4965764958e97a2d8bcd67e347d8c964bd4f3"
+    },
+    "erc8553_pr2347": {
+      "repository": "https://github.com/ethereum/ERCs",
+      "head_sha": "9d426dbab5db8a616a1ad61c2e4888ab8f277f48",
+      "base_sha": "ac05c913439b0f837329ba8f5b78a945aa0c6015"
+    },
+    "erc8404_rvr": {
+      "repository": "https://github.com/pipavlo82/recomputable-verification-receipts",
+      "commit": "9dd36e882dd372f264b77b179130948aa5adcbde"
+    },
+    "veca": {
+      "repository": "https://github.com/trustless-ai/verifiable-execution-claim-authorization",
+      "commit": "29155372c6a16f23d1bc2091f2f3671c51e0da4c"
+    },
+    "erc8354_normative": {
+      "repository": "https://github.com/ethereum/ERCs",
+      "commit": "84b46e7d69d08dbd8876503e435fd299211c26b8",
+      "file": "ERCS/erc-8354.md",
+      "file_sha256": "d8c547499dfbe8eaa5c3f9eaf0edb5f473420f2ccaacb05abc105ee363605b74"
+    },
+    "erc8354_interface": {
+      "repository": "https://github.com/trustless-ai/agent-ercs",
+      "commit": "01283ca57305f915afb560d23359a27fd748eb5a",
+      "file": "contracts/verify/ERC8354/README.md"
+    },
+    "eip8483": {
+      "repository": "https://github.com/ethereum/EIPs",
+      "commit": "03b1c726e1f3c8a2a3ad3a9793e7253c110bb811"
+    }
+  },
+  "ethlabs": {
+    "repository": "https://github.com/ethlabs-org/pq-orbit-swarm",
+    "pr": 269,
+    "head_sha": "b3a717fc72a13f14a0aa49af80d41380713af26b25abfd6b625f3b603533db82",
+    "consensus_specs_pin": "05eaf56ecde3e42010e1331a101acd3481f97f50",
+    "eip8483_base_pin": "03b1c726e1f3c8a2a3ad3a9793e7253c110bb811",
+    "eip8483_update_pr": 12911,
+    "eip8483_update_head": "f83b7419a0dcdd86601fd58f5bf52e464e15ca14",
+    "distribution": "REFERENCES_ONLY",
+    "classification": "UPSTREAM_REPORTED",
+    "files": [
+      {
+        "path": "notes/INDEX.md",
+        "git_blob_sha256": "b17d2d96d00d438ee208e40d4a0275ec0cc3a11af2d84302d4746492d6558305",
+        "input_snapshot_sha256": "5623cd377de9bab1b7b18dd17ea504226cf04297703f6cf980a57f7b6a1d8d58",
+        "url": "https://github.com/ethlabs-org/pq-orbit-swarm/blob/b3a717fc72a13f14a0aa49af80d41380713af26b25abfd6b625f3b603533db82/notes/INDEX.md"
+      },
+      {
+        "path": "notes/analysis/2026-12-12-heze-pq-registration-request-rules.md",
+        "git_blob_sha256": "84ed3b2a602224f2a6d94c26b50dbc41078b2c98c9c5a615faca9a95a2fb58e4",
+        "input_snapshot_sha256": "3b83224191dba6aea713b508baf46becca306809791dd9a6a887b1324e3633bd",
+        "url": "https://github.com/ethlabs-org/pq-orbit-swarm/blob/b3a717fc72a13f14a0aa49af80d41380713af26b25abfd6b625f3b603533db82/notes/analysis/2026-12-12-heze-pq-registration-request-rules.md"
+      },
+      {
+        "path": "notes/findings/2026-12-12-consolidation-pop-reuses-leaf-zero.md",
+        "git_blob_sha256": "08f9e8c65b205f8979705bee263a5747efb174f323760e469b0cf7f31b132df8",
+        "input_snapshot_sha256": "01c98aa144380404733d7f3dd46bb5d1d3e761bbca9f5d0b31628974e3bdcfde",
+        "url": "https://github.com/ethlabs-org/pq-orbit-swarm/blob/b3a717fc72a13f14a0aa49af80d41380713af26b25abfd6b625f3b603533db82/notes/findings/2026-12-12-consolidation-pop-reuses-leaf-zero.md"
+      },
+      {
+        "path": "notes/findings/2026-12-12-heze-registration-field-order.md",
+        "git_blob_sha256": "f3e082bcd1e5aadf3feacfeb8a48fb8ef291958822809494d88ad65e5b6c5cb3",
+        "input_snapshot_sha256": "e042ccc0cb8b5dddfe294442e02cb566aa1835a47fce9751049521ec15201345",
+        "url": "https://github.com/ethlabs-org/pq-orbit-swarm/blob/b3a717fc72a13f14a0aa49af80d41380713af26b25abfd6b625f3b603533db82/notes/findings/2026-12-12-heze-registration-field-order.md"
+      },
+      {
+        "path": "notes/findings/2026-12-12-pq-fork-tests-stale-at-the-pin.md",
+        "git_blob_sha256": "7f0ed4720e9cfd17095c713dbc20486718cb7e1f1525a699c2d26d3638eff0cb",
+        "input_snapshot_sha256": "793d88018e2a762fceef223ec435de5ab865bc730524fc21cf8646b268420c7b",
+        "url": "https://github.com/ethlabs-org/pq-orbit-swarm/blob/b3a717fc72a13f14a0aa49af80d41380713af26b25abfd6b625f3b603533db82/notes/findings/2026-12-12-pq-fork-tests-stale-at-the-pin.md"
+      }
+    ]
+  },
+  "inherited_records": [
+    {
+      "input_member": "SOURCE_PINS.json",
+      "sha256": "71aebd325bce4e0ae3d23ca17954ac8dc14ae89c2a1b0cf07a9e97f4ffe40a3e"
+    },
+    {
+      "input_member": "ERC8528_OBLIGATION_EVIDENCE_MATRIX.json",
+      "sha256": "b880940af95a21bc5940f54d03bb172766e7085573708c8489812fac7c431ab0"
+    },
+    {
+      "input_member": "ERC8528_MINIMIZED_COUNTEREXAMPLES.json",
+      "sha256": "e82c367d6484e84a861f99405992865f3d687dff262f35a36fda97c357d825da"
+    },
+    {
+      "input_member": "ERC8528_CROSS_STANDARD_FINDINGS.md",
+      "sha256": "f5ffc215e7dab3d67b6a04a9708151a16cc1ebb8db8bf086da86712645546157"
+    },
+    {
+      "input_member": "prior-campaign/ERC8528_FALSIFICATION_MATRIX.json",
+      "sha256": "38f80790d2f5058a21a464ea3d5f111c2e11f2c571a90755d3842a97d823a05b"
+    },
+    {
+      "input_member": "prior-campaign/evidence/ASSERTION_MATRIX.json",
+      "sha256": "992352ebe3246cae5f0f364dcb415cc3fd375dbca7be876fa0eab147f94b8209"
+    },
+    {
+      "input_member": "prior-campaign/evidence/MUTATION_REPORT.json",
+      "sha256": "651cc477d98571466f91689d72036538f9678e81d9bbcda08ca0b68cf63dd130"
+    },
+    {
+      "input_member": "prior-campaign/historical/MUTATION_RESULTS.json",
+      "sha256": "5ead39b721112aff46939d65d6621aefabc61f5b9a2d07f0b9191155f2bc0c70"
+    },
+    {
+      "input_member": "prior-campaign/pins.json",
+      "sha256": "d4183da3d7ef20b8d6d732d8dc3905133601d69956c5ad83a4d5930e859d9a15"
+    }
+  ],
+  "replay": "EVIDENCE_INTEGRITY_ONLY"
+}
