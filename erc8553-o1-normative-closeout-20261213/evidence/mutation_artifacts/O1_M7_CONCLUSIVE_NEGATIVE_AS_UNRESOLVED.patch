@@ -1,0 +1,12 @@
+--- o1_oracle.py
++++ O1_M7_CONCLUSIVE_NEGATIVE_AS_UNRESOLVED.py
+@@ -50,6 +50,9 @@
+         return _result("ignored", "not_anchored_on_named_chain")
+ 
+     if announcement.get("resolution") in CONCLUSIVE_NOT_IN_FORCE:
++        return _result("unresolved", "wrongly_unresolved")
++
++    if False and announcement.get("resolution") in CONCLUSIVE_NOT_IN_FORCE:
+         return _result("ignored", "resolution_conclusive_not_in_force")
+ 
+     if announcement.get("resolution") != "in_force":

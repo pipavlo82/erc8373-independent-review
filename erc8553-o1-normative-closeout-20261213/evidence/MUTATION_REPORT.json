@@ -1,0 +1,117 @@
+{
+  "mutations": [
+    {
+      "classification": "SEMANTIC_KILL",
+      "crash": null,
+      "description": "Treat an unresolved record as skippable.",
+      "designated_witness": "earlier_unresolved_blocks_later_counts",
+      "mismatch_case_ids": [
+        "unresolved_exclusive",
+        "earlier_unresolved_blocks_later_counts",
+        "combined_failure_unresolved_precedence",
+        "combined_incomplete_unresolved_precedence",
+        "no_predecessor_fallback"
+      ],
+      "mutant_source": "mutation_artifacts/O1_M1_UNRESOLVED_AS_IGNORED.py",
+      "mutation_id": "O1-M1-UNRESOLVED_AS_IGNORED",
+      "source_diff": "mutation_artifacts/O1_M1_UNRESOLVED_AS_IGNORED.patch"
+    },
+    {
+      "classification": "SEMANTIC_KILL",
+      "crash": null,
+      "description": "Permit provisional selection when the complete read is unavailable.",
+      "designated_witness": "no_provisional_origin",
+      "mismatch_case_ids": [
+        "no_provisional_origin"
+      ],
+      "mutant_source": "mutation_artifacts/O1_M2_DROP_HISTORY_COMPLETENESS_GATE.py",
+      "mutation_id": "O1-M2-DROP_HISTORY_COMPLETENESS_GATE",
+      "source_diff": "mutation_artifacts/O1_M2_DROP_HISTORY_COMPLETENESS_GATE.patch"
+    },
+    {
+      "classification": "SEMANTIC_KILL",
+      "crash": null,
+      "description": "Use a predecessor binding when the current binding is unverifiable.",
+      "designated_witness": "no_predecessor_fallback",
+      "mismatch_case_ids": [
+        "no_predecessor_fallback"
+      ],
+      "mutant_source": "mutation_artifacts/O1_M3_PREDECESSOR_FALLBACK.py",
+      "mutation_id": "O1-M3-PREDECESSOR_FALLBACK",
+      "source_diff": "mutation_artifacts/O1_M3_PREDECESSOR_FALLBACK.patch"
+    },
+    {
+      "classification": "SEMANTIC_KILL",
+      "crash": null,
+      "description": "Derive signing authority from announcement selection.",
+      "designated_witness": "no_signing_authority_derived",
+      "mismatch_case_ids": [
+        "counts_exclusive",
+        "ignored_exclusive",
+        "unresolved_exclusive",
+        "first_non_ignored_counts",
+        "earlier_unresolved_blocks_later_counts",
+        "earlier_ignored_permits_later_counts",
+        "earlier_counts_remains_selected_despite_later_unresolved",
+        "combined_failure_unresolved_precedence",
+        "combined_incomplete_unresolved_precedence",
+        "no_predecessor_fallback",
+        "no_provisional_origin",
+        "no_signing_authority_derived"
+      ],
+      "mutant_source": "mutation_artifacts/O1_M4_DISPOSITION_GRANTS_SIGNING.py",
+      "mutation_id": "O1-M4-DISPOSITION_GRANTS_SIGNING",
+      "source_diff": "mutation_artifacts/O1_M4_DISPOSITION_GRANTS_SIGNING.patch"
+    },
+    {
+      "classification": "SEMANTIC_KILL",
+      "crash": null,
+      "description": "Continue after a counts disposition and allow a later unresolved record to block it.",
+      "designated_witness": "earlier_counts_remains_selected_despite_later_unresolved",
+      "mismatch_case_ids": [
+        "counts_exclusive",
+        "first_non_ignored_counts",
+        "earlier_ignored_permits_later_counts",
+        "earlier_counts_remains_selected_despite_later_unresolved",
+        "no_signing_authority_derived"
+      ],
+      "mutant_source": "mutation_artifacts/O1_M5_LATE_UNRESOLVED_OVERRIDES_COUNT.py",
+      "mutation_id": "O1-M5-LATE_UNRESOLVED_OVERRIDES_COUNT",
+      "source_diff": "mutation_artifacts/O1_M5_LATE_UNRESOLVED_OVERRIDES_COUNT.patch"
+    },
+    {
+      "classification": "SEMANTIC_KILL",
+      "crash": null,
+      "description": "Classify a record with an incomplete required check as ignored.",
+      "designated_witness": "combined_incomplete_unresolved_precedence",
+      "mismatch_case_ids": [
+        "combined_incomplete_unresolved_precedence"
+      ],
+      "mutant_source": "mutation_artifacts/O1_M6_INCOMPLETE_FAILURE_AS_IGNORED.py",
+      "mutation_id": "O1-M6-INCOMPLETE_FAILURE_AS_IGNORED",
+      "source_diff": "mutation_artifacts/O1_M6_INCOMPLETE_FAILURE_AS_IGNORED.patch"
+    },
+    {
+      "classification": "SEMANTIC_KILL",
+      "crash": null,
+      "description": "Treat a conclusive non-in-force resolution as unresolved.",
+      "designated_witness": "earlier_ignored_permits_later_counts",
+      "mismatch_case_ids": [
+        "first_non_ignored_counts",
+        "earlier_ignored_permits_later_counts"
+      ],
+      "mutant_source": "mutation_artifacts/O1_M7_CONCLUSIVE_NEGATIVE_AS_UNRESOLVED.py",
+      "mutation_id": "O1-M7-CONCLUSIVE_NEGATIVE_AS_UNRESOLVED",
+      "source_diff": "mutation_artifacts/O1_M7_CONCLUSIVE_NEGATIVE_AS_UNRESOLVED.patch"
+    }
+  ],
+  "scope": "targeted O1 physical mutations",
+  "summary": {
+    "CRASHED": 0,
+    "DIAGNOSTIC_ONLY": 0,
+    "EQUIVALENT": 0,
+    "NOT_RUN": 0,
+    "SEMANTIC_KILL": 7,
+    "SURVIVED": 0
+  }
+}

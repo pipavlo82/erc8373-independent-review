@@ -1,0 +1,11 @@
+--- o1_oracle.py
++++ O1_M5_LATE_UNRESOLVED_OVERRIDES_COUNT.py
+@@ -92,7 +92,7 @@
+         records.append(record)
+         if disposition["disposition"] == "ignored":
+             continue
+-        if disposition["disposition"] == "counts":
++        if disposition["disposition"] == "counts" and False:
+             return {
+                 "decision": "ANNOUNCED",
+                 "selected": announcement["id"],

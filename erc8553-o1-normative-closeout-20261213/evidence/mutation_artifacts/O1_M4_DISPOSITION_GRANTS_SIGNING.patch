@@ -1,0 +1,38 @@
+--- o1_oracle.py
++++ O1_M4_DISPOSITION_GRANTS_SIGNING.py
+@@ -74,7 +74,7 @@
+             "selected": None,
+             "reason": "history_incomplete",
+             "records": [],
+-            "signing_authority_effect": "NONE",
++            "signing_authority_effect": "GRANTED",
+             "signing_state_before": before,
+             "signing_state_after": deepcopy(before),
+         }
+@@ -98,7 +98,7 @@
+                 "selected": announcement["id"],
+                 "reason": "first_non_ignored_counts",
+                 "records": records,
+-                "signing_authority_effect": "NONE",
++                "signing_authority_effect": "GRANTED",
+                 "signing_state_before": before,
+                 "signing_state_after": deepcopy(before),
+             }
+@@ -107,7 +107,7 @@
+             "selected": None,
+             "reason": "unresolved_blocks_later_selection",
+             "records": records,
+-            "signing_authority_effect": "NONE",
++            "signing_authority_effect": "GRANTED",
+             "signing_state_before": before,
+             "signing_state_after": deepcopy(before),
+         }
+@@ -117,7 +117,7 @@
+         "selected": None,
+         "reason": "all_ignored",
+         "records": records,
+-        "signing_authority_effect": "NONE",
++        "signing_authority_effect": "GRANTED",
+         "signing_state_before": before,
+         "signing_state_after": deepcopy(before),
+     }

@@ -1,0 +1,11 @@
+--- o1_oracle.py
++++ O1_M6_INCOMPLETE_FAILURE_AS_IGNORED.py
+@@ -40,7 +40,7 @@
+     if not announcement.get("companion_check_available", True):
+         incomplete.append("companion_check_unavailable")
+ 
+-    if incomplete:
++    if False and incomplete:
+         return _result("unresolved", "+".join(incomplete))
+ 
+     if announcement.get("resolution") == "unverifiable":

@@ -1,0 +1,385 @@
+{
+  "case_count": 12,
+  "results": [
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "a"
+      },
+      "id": "counts_exclusive",
+      "observed": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "a",
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "ignored"
+        ],
+        "reason": "all_ignored",
+        "selected": null
+      },
+      "id": "ignored_exclusive",
+      "observed": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "ignored"
+        ],
+        "reason": "all_ignored",
+        "selected": null,
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null
+      },
+      "id": "unresolved_exclusive",
+      "observed": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null,
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "ignored",
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "first_count"
+      },
+      "id": "first_non_ignored_counts",
+      "observed": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "ignored",
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "first_count",
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null
+      },
+      "id": "earlier_unresolved_blocks_later_counts",
+      "observed": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null,
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "ignored",
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "later"
+      },
+      "id": "earlier_ignored_permits_later_counts",
+      "observed": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "ignored",
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "later",
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "early"
+      },
+      "id": "earlier_counts_remains_selected_despite_later_unresolved",
+      "observed": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "early",
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null
+      },
+      "id": "combined_failure_unresolved_precedence",
+      "observed": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null,
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null
+      },
+      "id": "combined_incomplete_unresolved_precedence",
+      "observed": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null,
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null
+      },
+      "id": "no_predecessor_fallback",
+      "observed": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [
+          "unresolved"
+        ],
+        "reason": "unresolved_blocks_later_selection",
+        "selected": null,
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [],
+        "reason": "history_incomplete",
+        "selected": null
+      },
+      "id": "no_provisional_origin",
+      "observed": {
+        "decision": "UNANNOUNCED",
+        "dispositions": [],
+        "reason": "history_incomplete",
+        "selected": null,
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    },
+    {
+      "checks": {
+        "decision": true,
+        "dispositions": true,
+        "reason": true,
+        "selected": true,
+        "signing_authority_effect": true,
+        "signing_state_unchanged": true
+      },
+      "expected": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "ignored",
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "b"
+      },
+      "id": "no_signing_authority_derived",
+      "observed": {
+        "decision": "ANNOUNCED",
+        "dispositions": [
+          "ignored",
+          "counts"
+        ],
+        "reason": "first_non_ignored_counts",
+        "selected": "b",
+        "signing_authority_effect": "NONE",
+        "signing_state_unchanged": true
+      },
+      "pass": true
+    }
+  ],
+  "scope": "targeted O1 only",
+  "summary": {
+    "dispositions_observed": [
+      "counts",
+      "ignored",
+      "unresolved"
+    ],
+    "exclusive_dispositions": true,
+    "failed": 0,
+    "passed": 12
+  },
+  "verdicts": {
+    "historical_40_plus_42_rerun": false,
+    "implementation_conformance": "NOT_ESTABLISHED",
+    "model_verification": "TARGETED_SCOPED",
+    "normative_closure": "RESOLVED_SCOPED",
+    "production": "HOLD"
+  }
+}

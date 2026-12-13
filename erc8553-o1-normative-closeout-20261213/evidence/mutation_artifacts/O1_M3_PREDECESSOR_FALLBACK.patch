@@ -1,0 +1,11 @@
+--- o1_oracle.py
++++ O1_M3_PREDECESSOR_FALLBACK.py
+@@ -44,6 +44,8 @@
+         return _result("unresolved", "+".join(incomplete))
+ 
+     if announcement.get("resolution") == "unverifiable":
++        if announcement.get("fallback_resolution") == "in_force":
++            return _result("counts", "predecessor_fallback")
+         return _result("unresolved", "resolution_unverifiable")
+ 
+     if not announcement.get("anchored_on_named_chain", True):

@@ -1,0 +1,76 @@
+{
+  "review": {
+    "scope": "ERC-8553 PR #2347 targeted O1 normative closeout",
+    "review_date": "2026-12-13",
+    "reviewer": "Pavlo Tvardovskyi",
+    "workspace": "omitted from sanitized package",
+    "historical_campaign_reused": true,
+    "historical_campaign_rerun": false
+  },
+  "erc8553": {
+    "repository": "https://github.com/ethereum/ERCs.git",
+    "pull_request": 2347,
+    "head": "b72c1110767904b56ca89a9a76295471533af49c",
+    "previous_reviewed_head": "c854a3d8ff0b9acea09764e9f1953d00b4c74a44",
+    "parent": "c854a3d8ff0b9acea09764e9f1953d00b4c74a44",
+    "merge_base": "c854a3d8ff0b9acea09764e9f1953d00b4c74a44",
+    "source_path": "ERCS/erc-8553.md",
+    "previous_blob": "e44aeb0685a1eaf6b75591537ce77220ce6c777e",
+    "head_blob": "327a9b5fa3f9d17e10c6e763ceb6871da9e7331e",
+    "previous_sha256": "275c689fafd2f576909d7fd9e2af584e29dd496f6d70830018260f6a6807d3cc",
+    "head_sha256": "bc1b6cd363a6f2c6dad3ce48de0ece511dd21ae16a3478ded27e9e22546857ef",
+    "previous_bytes": 31709,
+    "head_bytes": 32797,
+    "delta": {
+      "changed_paths": ["ERCS/erc-8553.md"],
+      "insertions": 24,
+      "deletions": 11,
+      "diff_stat": "1 file changed, 24 insertions(+), 11 deletions(-)",
+      "patch": "source_diffs/ERC8553_c854a3d8_to_b72c1110.patch",
+      "patch_sha256": "6f93a63eb50c13b753a7c4e18a63dc57fcd148a23cf346b25707f24790e1bc4b"
+    },
+    "remote": {
+      "pull_ref": "refs/pull/2347/head",
+      "pull_ref_sha": "b72c1110767904b56ca89a9a76295471533af49c",
+      "head_repository": "alextitonis/ERCs",
+      "head_branch": "chained-wots-keys",
+      "base_repository": "ethereum/ERCs",
+      "base_branch": "master",
+      "base_sha": "ac05c913439b0f837329ba8f5b78a945aa0c6015",
+      "status_observed": "open",
+      "draft": false,
+      "merged": false,
+      "merge_ref": "ecc5aeb8d769bace91152e66fbf397a4db93269c",
+      "updated_at": "2026-12-13T12:10:47Z"
+    },
+    "checkout": {
+      "method": "existing filtered clone plus isolated detached worktree",
+      "remote": "https://github.com/ethereum/ERCs.git",
+      "worktree": "ercs-b72c1110",
+      "working_tree": "clean"
+    }
+  },
+  "erc8373_reference": {
+    "repository": "https://github.com/ethereum/ERCs.git",
+    "commit": "faf01463e31d5b9174f61fb0e491384856d90e91",
+    "source_path": "ERCS/erc-8373.md",
+    "blob": "fb0bd462262783e1875c307e08814c90a0c2d9d7",
+    "sha256": "271565fd5e00bcbe7c637d46848b8884e38e35c577ea64b962f140ee1704cd32",
+    "use": "normative reference only; no implementation claim"
+  },
+  "published_historical_evidence": {
+    "repository": "https://github.com/pipavlo82/erc8373-independent-review",
+    "commit": "78521d544865759262c8c80b1007c835a38b60b1",
+    "directory": "erc8553-erc8373-targeted-delta-review-20261212",
+    "archive": "ERC8553_ERC8373_TARGETED_DELTA_ACCEPTANCE_REPAIR_EVIDENCE_20261212_SANITIZED_V2.zip",
+    "archive_sha256": "43b2f8eac3092afac599bcd06d000d347c9245c4afb9126dc804172eb9e325fc",
+    "manifest_sha256": "c1278e10c42285f262fc72a040e3d3857eb6c37f86472ee3edfbafd9102426ff",
+    "status": "frozen historical baseline; not modified"
+  },
+  "implementation_scope": {
+    "pr_delta_is": "normative prose only",
+    "candidate_implementation_replay": "NOT_RUN",
+    "implementation_conformance": "NOT_ESTABLISHED",
+    "reason": "No implementation or vector files changed in b72c1110; the prior synthetic model does not expose the new counts/ignored/unresolved disposition API."
+  }
+}

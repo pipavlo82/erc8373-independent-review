@@ -1,0 +1,11 @@
+--- o1_oracle.py
++++ O1_M1_UNRESOLVED_AS_IGNORED.py
+@@ -90,7 +90,7 @@
+             **disposition,
+         }
+         records.append(record)
+-        if disposition["disposition"] == "ignored":
++        if disposition["disposition"] in {"ignored", "unresolved"}:
+             continue
+         if disposition["disposition"] == "counts":
+             return {

@@ -1,0 +1,11 @@
+--- o1_oracle.py
++++ O1_M2_DROP_HISTORY_COMPLETENESS_GATE.py
+@@ -68,7 +68,7 @@
+     """Resolve the first non-ignored announcement without granting authority."""
+ 
+     before = deepcopy(state.get("signing_state", {"status": "unchanged"}))
+-    if not state.get("complete_read", True):
++    if False and not state.get("complete_read", True):
+         return {
+             "decision": "UNANNOUNCED",
+             "selected": None,
