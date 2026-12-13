@@ -1,0 +1,232 @@
+{
+  "campaign": "targeted O1-O5 physical mutations against the frozen implementation model",
+  "baseline_rows": 40,
+  "results": [
+    {
+      "id": "O1_IGNORE_UNRESOLVED_ANNOUNCEMENT",
+      "obligation": "O1",
+      "witness": [
+        "early_unknown",
+        "pending_before_known"
+      ],
+      "expected_kill": "semantic",
+      "source_diff": "--- model.py\n+++ O1_IGNORE_UNRESOLVED_ANNOUNCEMENT/model.py\n@@ -92,7 +92,7 @@\n         if ok:wins.append(e)\n     choice=min(wins,key=lambda e:tuple(e['position'][1:])) if wins else None\n     reason=block or ('earliest_eligible' if choice else 'none_eligible')\n-    if choice and any(p is None or p[1:]<tuple(choice['position'][1:]) for p in unknown) and mode=='hold':\n+    if choice and any(p is None or p[1:]<tuple(choice['position'][1:]) for p in unknown) and False and mode=='hold':\n         choice=None;reason='OPEN_DECISION'\n     return dict(events=out,decision='ANNOUNCED' if choice else 'UNANNOUNCED',selected=choice and choice['id'],key0=choice and choice['statement']['key0'],reason=reason,recovery=recovery,execution=False)\n \n",
+      "exit": 0,
+      "actual": {
+        "early_unknown": {
+          "decision": "ANNOUNCED",
+          "selected": "q",
+          "reason": "earliest_eligible"
+        },
+        "pending_before_known": {
+          "decision": "ANNOUNCED",
+          "selected": "q",
+          "reason": "earliest_eligible"
+        }
+      },
+      "changed_fields": {
+        "early_unknown": [
+          "decision",
+          "selected",
+          "key0",
+          "reason"
+        ],
+        "pending_before_known": [
+          "decision",
+          "selected",
+          "key0",
+          "reason"
+        ]
+      },
+      "classification": "SEMANTIC_KILL"
+    },
+    {
+      "id": "O2_EXCLUDE_INCLUSIVE_TERMINAL_BOUNDARY",
+      "obligation": "O2",
+      "witness": [
+        "terminal_equal",
+        "same_time_terminal_later_log"
+      ],
+      "expected_kill": "semantic",
+      "source_diff": "--- model.py\n+++ O2_EXCLUDE_INCLUSIVE_TERMINAL_BOUNDARY/model.py\n@@ -5,7 +5,7 @@\n     if e.get('unavailable') or x.get('bindingsUnavailable'):return None,None,'resolution_unavailable',None\n     if not x['bindings']:return None,None,'no_binding_chain',None\n     if not x['history']:return None,None,'terminal_history_unverifiable',None\n-    terminal=[v for v in x['terminal'] if v['at']<=t and v['authority']!='refuted']\n+    terminal=[v for v in x['terminal'] if v['at']<t and v['authority']!='refuted']\n     if any(v['authority']=='unverifiable' for v in terminal):\n         return None,None,'terminal_authority_unverifiable',None\n     admitted=[];held=False;rec=None;lift=-1\n",
+      "exit": 0,
+      "actual": {
+        "terminal_equal": {
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "reason": "earliest_eligible"
+        },
+        "same_time_terminal_later_log": {
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "reason": "earliest_eligible"
+        }
+      },
+      "changed_fields": {
+        "terminal_equal": [
+          "decision",
+          "selected",
+          "key0",
+          "reason"
+        ],
+        "same_time_terminal_later_log": [
+          "decision",
+          "selected",
+          "key0",
+          "reason"
+        ]
+      },
+      "classification": "SEMANTIC_KILL"
+    },
+    {
+      "id": "O3_BYPASS_HISTORY_COMPLETENESS",
+      "obligation": "O3",
+      "witness": [
+        "terminal_history"
+      ],
+      "expected_kill": "semantic",
+      "source_diff": "--- model.py\n+++ O3_BYPASS_HISTORY_COMPLETENESS/model.py\n@@ -4,7 +4,7 @@\n     t=e['time']\n     if e.get('unavailable') or x.get('bindingsUnavailable'):return None,None,'resolution_unavailable',None\n     if not x['bindings']:return None,None,'no_binding_chain',None\n-    if not x['history']:return None,None,'terminal_history_unverifiable',None\n+    if False and not x['history']:return None,None,'terminal_history_unverifiable',None\n     terminal=[v for v in x['terminal'] if v['at']<=t and v['authority']!='refuted']\n     if any(v['authority']=='unverifiable' for v in terminal):\n         return None,None,'terminal_authority_unverifiable',None\n",
+      "exit": 0,
+      "actual": {
+        "terminal_history": {
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "reason": "earliest_eligible"
+        }
+      },
+      "changed_fields": {
+        "terminal_history": [
+          "decision",
+          "selected",
+          "key0",
+          "reason"
+        ]
+      },
+      "classification": "SEMANTIC_KILL"
+    },
+    {
+      "id": "O3_ACCEPT_CONFLICTING_POSITION",
+      "obligation": "O3",
+      "witness": [
+        "position_conflict"
+      ],
+      "expected_kill": "semantic",
+      "source_diff": "--- model.py\n+++ O3_ACCEPT_CONFLICTING_POSITION/model.py\n@@ -66,7 +66,7 @@\n     block=gate(cp);records={};out=[];wins=[];unknown=[];recovery=None\n     for e in events:\n         pos=tuple(e['position'])\n-        if pos in records and records[pos]!=e:block='inconsistent_positions'\n+        if False and pos in records and records[pos]!=e:block='inconsistent_positions'\n         records[pos]=e\n     seen=set()\n     for e in events:\n",
+      "exit": 0,
+      "actual": {
+        "position_conflict": {
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "reason": "earliest_eligible"
+        }
+      },
+      "changed_fields": {
+        "position_conflict": [
+          "decision",
+          "selected",
+          "key0",
+          "reason"
+        ]
+      },
+      "classification": "SEMANTIC_KILL"
+    },
+    {
+      "id": "O4_ALLOW_PREDECESSOR_KEY_REUSE",
+      "obligation": "O4",
+      "witness": [
+        "same_material"
+      ],
+      "expected_kill": "semantic",
+      "source_diff": "--- model.py\n+++ O4_ALLOW_PREDECESSOR_KEY_REUSE/model.py\n@@ -30,7 +30,7 @@\n                 if not r or not r['route'] or not r['commit']:rec='refused_evidence';continue\n                 if not incident<r['at']<b['A']:rec='refused_order';continue\n                 if r['epoch']!=r['current'] or r['epoch']<=r['consumed']:rec='refused_epoch';continue\n-                if b['key']==prior['key']:rec='refused_predecessor_key';continue\n+                if False and b['key']==prior['key']:rec='refused_predecessor_key';continue\n                 rec='admitted';lift=incident\n                 admitted_lifts.append((incident,b))  # b carries this recovery and activation\n         admitted.append(b)\n",
+      "exit": 0,
+      "actual": {
+        "same_material": {
+          "decision": "ANNOUNCED",
+          "selected": "p",
+          "reason": "earliest_eligible"
+        }
+      },
+      "changed_fields": {
+        "same_material": [
+          "decision",
+          "selected",
+          "key0",
+          "reason"
+        ]
+      },
+      "classification": "SEMANTIC_KILL"
+    },
+    {
+      "id": "O5_SIGN_CHANGED_DIGEST",
+      "obligation": "O5",
+      "witness": [
+        "sign_fee_replacement",
+        "sign_double_request"
+      ],
+      "expected_kill": "semantic",
+      "source_diff": "--- model.py\n+++ O5_SIGN_CHANGED_DIGEST/model.py\n@@ -112,7 +112,7 @@\n         elif op=='lose_bytes':cache=None\n         elif op=='lose_delivery':pass\n         elif op=='retry':retry=True\n-        elif op in ('change_fee','different_digest'):msg='replaced'\n+        elif op in ('change_fee','different_digest'):msg='call'\n         elif op=='original':msg='call'\n         elif op in ('stale','no_record','slot_unknown','slot_dropped'):fresh=False\n         elif op in ('old_backup','clone','restore'):\n",
+      "exit": 0,
+      "actual": {
+        "sign_fee_replacement": {
+          "decision": "RETRANSMIT_IDENTICAL",
+          "selected": null,
+          "reason": null
+        },
+        "sign_double_request": {
+          "decision": "HOLD_SPENT",
+          "selected": null,
+          "reason": null
+        }
+      },
+      "changed_fields": {
+        "sign_fee_replacement": [
+          "decision"
+        ],
+        "sign_double_request": [
+          "decision"
+        ]
+      },
+      "classification": "SEMANTIC_KILL"
+    },
+    {
+      "id": "O5_ALLOW_TWO_RESERVATIONS",
+      "obligation": "O5",
+      "witness": [
+        "sign_concurrent"
+      ],
+      "expected_kill": "semantic",
+      "source_diff": "--- model.py\n+++ O5_ALLOW_TWO_RESERVATIONS/model.py\n@@ -105,7 +105,7 @@\n         elif op=='snapshot':backup=(tag,idx,gen,dict(local))\n         elif op in ('reserve','race'):\n             if not fresh or pair in ledger:raise ValueError('precondition')\n-            ledger[pair]=msg;local[pair]=msg;race=op=='race'\n+            ledger[pair]=msg;local[pair]=msg;race=False\n         elif op=='cache':\n             if ledger.get(pair)!=msg:raise ValueError('unreserved')\n             cache=(tag,idx,msg,'fixed-response')\n",
+      "exit": 0,
+      "actual": {
+        "sign_concurrent": {
+          "decision": "HOLD_SPENT",
+          "selected": null,
+          "reason": null
+        }
+      },
+      "changed_fields": {
+        "sign_concurrent": [
+          "decision"
+        ]
+      },
+      "classification": "SEMANTIC_KILL"
+    },
+    {
+      "id": "O4_REUSED_SEED_WITH_NEW_KEY",
+      "obligation": "O4",
+      "witness": [
+        "old_material_return"
+      ],
+      "classification": "NOT_RUN",
+      "reason": "The frozen input schema has priorCompromise/key labels but no seed identity or derivation context. A physical mutation would test a different input contract."
+    }
+  ],
+  "counts": {
+    "SEMANTIC_KILL": 7,
+    "DIAGNOSTIC_ONLY": 0,
+    "SURVIVED": 0,
+    "CRASH": 0,
+    "EQUIVALENT": 0,
+    "NOT_RUN": 1
+  }
+}

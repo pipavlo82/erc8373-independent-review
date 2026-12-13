@@ -1,0 +1,16 @@
+{
+  "name": "recovery_lift_must_wait_for_successor_activation",
+  "fixture": "support/CASES.json:cycle_two_250",
+  "bindings": [
+    {"id": "A", "A": 100, "B": 100, "key": "A", "prev": null},
+    {"id": "B", "A": 150, "B": 170, "key": "B", "prev": "A", "recovery_at": 140},
+    {"id": "C", "A": 250, "B": 280, "key": "C", "prev": "B", "recovery_at": 240}
+  ],
+  "incidents": [120, 230],
+  "event_time": 250,
+  "original_oracle": {"state": "in_force", "binding": "B"},
+  "repaired_expected": {"state": "authority_revoked", "reason": "incident_unlifted", "binding": null},
+  "frozen_implementation": {"state": "authority_revoked", "reason": "incident_unlifted", "binding": null},
+  "classification": "ORACLE_DEFECT_REPAIRED",
+  "boundary": "C is admitted at A=250 but does not activate until B=280"
+}

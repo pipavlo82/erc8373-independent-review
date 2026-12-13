@@ -1,0 +1,42 @@
+{
+  "review": {
+    "type": "additive acceptance repair",
+    "date": "2026-12-12",
+    "repository": "https://github.com/ethereum/ERCs.git",
+    "erc8553_candidate": "c854a3d8ff0b9acea09764e9f1953d00b4c74a44",
+    "erc8373_reference": "faf01463e31d5b9174f61fb0e491384856d90e91",
+    "no_upstream_change": true
+  },
+  "original_package": {
+    "path": "preserved historical archive outside this sanitized package",
+    "sha256": "e257ec9ed919d3fa2d90c112c5109c2ce5c76ce0aed3b4e17a3bbce82162e2cd",
+    "bytes": 163737,
+    "preserved_unchanged": true
+  },
+  "oracle_sources": {
+    "original_extracted_targeted_replay": {
+      "path": "original_extracted/targeted_replay.py",
+      "sha256": "52c59ace52a04140509ac867627be07061219113768c1afad1c7b91ab4b5825b",
+      "status": "defect reproduced"
+    },
+    "repaired_targeted_replay": {
+      "path": "targeted_replay.py",
+      "sha256": "1369677c4ea964e3699d49e982b22b6ebc63c3832d437fe3438e0afd81a37284",
+      "status": "additive local repair"
+    },
+    "source_diff": "source_diffs/targeted_replay_original_to_repaired.patch"
+  },
+  "frozen_corpus": {
+    "path": "support/CASES.json",
+    "sha256": "ae7f1aca6a5e0f630b18efcdd5298abf106adeae3deba9ce84d1b49e40ed665f",
+    "scenario_count": 146,
+    "cycle_regression_count": 42,
+    "byte_identical_to_previous": true
+  },
+  "runtime": {
+    "python": "3.12 local",
+    "node": "v22.15.0",
+    "pq_backend": "pinned copied @noble ML-DSA support from frozen package",
+    "network": "not required for replay"
+  }
+}

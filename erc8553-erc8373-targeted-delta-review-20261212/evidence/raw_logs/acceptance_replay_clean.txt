@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<local-workspace>\delivery_clean\acceptance_replay.py", line 181, in <module>
+    main()
+  File "<local-workspace>\delivery_clean\acceptance_replay.py", line 157, in main
+    targeted = check_targeted()
+               ^^^^^^^^^^^^^^^^
+  File "<local-workspace>\delivery_clean\acceptance_replay.py", line 27, in check_targeted
+    actual = oracle.run_actual(TARGETED_ROWS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local-workspace>\delivery_clean\targeted_replay.py", line 286, in run_actual
+    shutil.copytree(SUPPORT / "vendor", root / "vendor")
+  File "<python-runtime>/Lib/shutil.py", line 598, in copytree
+    with os.scandir(src) as itr:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] The system cannot find the path specified: '<local-workspace>\\delivery_clean\\support\\vendor'

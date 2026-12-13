@@ -1,0 +1,94 @@
+{
+  "source_sha256": "52c59ace52a04140509ac867627be07061219113768c1afad1c7b91ab4b5825b",
+  "rows": [
+    {
+      "id": "cycle_two_250",
+      "original_oracle": [
+        "in_force",
+        {
+          "id": "B",
+          "A": 150,
+          "B": 170,
+          "key": "B",
+          "prev": "A",
+          "recovery": {
+            "at": 140,
+            "epoch": 1,
+            "current": 1,
+            "consumed": 0,
+            "commit": true,
+            "route": true
+          }
+        },
+        null
+      ]
+    },
+    {
+      "id": "cycle_two_260",
+      "original_oracle": [
+        "in_force",
+        {
+          "id": "B",
+          "A": 150,
+          "B": 170,
+          "key": "B",
+          "prev": "A",
+          "recovery": {
+            "at": 140,
+            "epoch": 1,
+            "current": 1,
+            "consumed": 0,
+            "commit": true,
+            "route": true
+          }
+        },
+        null
+      ]
+    },
+    {
+      "id": "cycle_two_279",
+      "original_oracle": [
+        "in_force",
+        {
+          "id": "B",
+          "A": 150,
+          "B": 170,
+          "key": "B",
+          "prev": "A",
+          "recovery": {
+            "at": 140,
+            "epoch": 1,
+            "current": 1,
+            "consumed": 0,
+            "commit": true,
+            "route": true
+          }
+        },
+        null
+      ]
+    },
+    {
+      "id": "cycle_two_280",
+      "original_oracle": [
+        "in_force",
+        {
+          "id": "C",
+          "A": 250,
+          "B": 280,
+          "key": "C",
+          "prev": "B",
+          "recovery": {
+            "at": 240,
+            "epoch": 2,
+            "current": 2,
+            "consumed": 1,
+            "commit": true,
+            "route": true
+          }
+        },
+        null
+      ]
+    }
+  ],
+  "finding": "The original independent oracle returned in_force B before the concrete recovery successor activation at B=280 for the first three cases."
+}

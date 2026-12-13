@@ -1,0 +1,48 @@
+--- original_extracted/targeted_replay.py
++++ repaired/targeted_replay.py
+@@ -84,9 +84,9 @@
+ 
+     admitted = []
+     held = False
+     recovery_reason = None
+-    lift_marks = []
++    lift_records = []
+     for binding in state["bindings"]:
+         if binding["A"] > time:
+             continue
+         if not binding.get("final", True):
+@@ -105,9 +105,9 @@
+                         if record["at"] <= binding["A"]]
+             if any(record["type"] != "incident" for record in relevant):
+                 continue
+             incident = max([record["at"] for record in relevant] or [-1])
+-            if incident > max(lift_marks or [-1]):
++            if incident > max((mark for mark, _ in lift_records), default=-1):
+                 recovery = binding.get("recovery")
+                 if not recovery or not recovery["route"] or not recovery["commit"]:
+                     recovery_reason = "refused_evidence"
+                     continue
+@@ -121,18 +121,21 @@
+                 if binding["key"] == prior["key"]:
+                     recovery_reason = "refused_predecessor_key"
+                     continue
+                 recovery_reason = "admitted"
+-                lift_marks.append(incident)
++                lift_records.append((incident, binding))
+         admitted.append(binding)
+ 
+     if any(record["type"] == "owner" for record in terminal):
+         return "authority_revoked", None, "terminal_owner"
+     if any(record["type"] != "incident" for record in terminal):
+         return None, None, "terminal_subtype_unknown"
+ 
+     active = [binding for binding in admitted if binding["B"] <= time]
+-    lifted = max(lift_marks or [-1])
++    # A recovery lifts its incident only once that concrete successor is
++    # active at the event time. Admission and activation are distinct.
++    lifted = max((incident for incident, successor in lift_records
++                  if successor["B"] <= time), default=-1)
+     if any(record["at"] > lifted for record in terminal):
+         return "authority_revoked", None, "incident_unlifted"
+     if held:
+         return None, None, "rotation_ownership_unverifiable"

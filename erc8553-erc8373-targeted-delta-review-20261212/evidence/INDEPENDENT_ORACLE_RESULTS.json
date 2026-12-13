@@ -1,0 +1,1872 @@
+{
+  "scope": "targeted O1-O5 replay against the frozen 146-case model",
+  "baseline_case_count": 146,
+  "selected_event_cases": [
+    "early_unknown",
+    "invalid_then_good",
+    "early_good_late_unknown",
+    "pending_before_known",
+    "same_time_terminal_later_log",
+    "terminal_equal",
+    "recovery_wait",
+    "recovery_active",
+    "after_recovery",
+    "same_material",
+    "reused_epoch",
+    "late_recovery",
+    "old_material_return",
+    "history_only",
+    "history_complete_no_method",
+    "bare_rpc",
+    "duplicated",
+    "position_conflict",
+    "omitted",
+    "partial",
+    "other_chain",
+    "wrong_name",
+    "namespace_verifier",
+    "namespace_account",
+    "contract",
+    "unfinalized",
+    "reorg",
+    "terminal_history"
+  ],
+  "selected_signing_cases": [
+    "sign_lost_response",
+    "sign_fee_replacement",
+    "sign_concurrent",
+    "sign_clone",
+    "sign_restore_backup",
+    "sign_old_same_bytes",
+    "sign_double_request",
+    "sign_aba",
+    "sign_lost_freshness",
+    "sign_rollback_different",
+    "sign_fresh_recovery",
+    "sign_old_generation"
+  ],
+  "actual": {
+    "terminal_equal": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ]
+    },
+    "terminal_history": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "terminal_history_unverifiable",
+          "binding": null,
+          "admission": null
+        }
+      ]
+    },
+    "recovery_wait": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "t": 190,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "admitted"
+        }
+      ]
+    },
+    "recovery_active": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "calls": [
+        {
+          "event": "p",
+          "key": "C",
+          "public_key_sha256": "ba623545a2c4df1785dcbf9b2818c0d1723065d694c5ecb67702387ca549ca23",
+          "valid": true,
+          "ordinal": 1,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ]
+    },
+    "after_recovery": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "calls": [
+        {
+          "event": "p",
+          "key": "D",
+          "public_key_sha256": "4438fe840cc7d3a90a43feca1e9f2c38e137b00b6066aa6d3b1a78e3826f9e10",
+          "valid": true,
+          "ordinal": 2,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "D",
+          "admission": "admitted"
+        }
+      ]
+    },
+    "same_material": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_predecessor_key"
+        }
+      ]
+    },
+    "reused_epoch": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_epoch"
+        }
+      ]
+    },
+    "late_recovery": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": "refused_order"
+        }
+      ]
+    },
+    "old_material_return": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 3,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "C",
+          "admission": "admitted"
+        }
+      ]
+    },
+    "history_only": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 4,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ]
+    },
+    "other_chain": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": []
+    },
+    "wrong_name": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": []
+    },
+    "contract": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": []
+    },
+    "namespace_verifier": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": []
+    },
+    "namespace_account": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": []
+    },
+    "duplicated": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 5,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ]
+    },
+    "position_conflict": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "inconsistent_positions",
+      "calls": [],
+      "steps": []
+    },
+    "omitted": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "calls": [],
+      "steps": []
+    },
+    "partial": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "calls": [],
+      "steps": []
+    },
+    "bare_rpc": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unauthenticated",
+      "calls": [],
+      "steps": []
+    },
+    "unfinalized": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unfinalized",
+      "calls": [],
+      "steps": []
+    },
+    "reorg": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_replaced",
+      "calls": [],
+      "steps": []
+    },
+    "invalid_then_good": {
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": false,
+          "ordinal": 6,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+        },
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 7,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ]
+    },
+    "early_unknown": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "OPEN_DECISION",
+      "calls": [
+        {
+          "event": "q",
+          "key": "B",
+          "public_key_sha256": "49ac0dca1acaf5ec67971143c5045216488df0f8e69e6540d0b167744a7b70c0",
+          "valid": true,
+          "ordinal": 8,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": null,
+          "diagnostic": "resolution_unavailable",
+          "binding": null,
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "B",
+          "admission": null
+        }
+      ]
+    },
+    "early_good_late_unknown": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "calls": [
+        {
+          "event": "p",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 9,
+          "digest": "8a78ed26f0bca506bf8c954838b2b39d928d41aca68c0cd7948f868fe17aaab2",
+          "signature_sha256": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": null,
+          "diagnostic": "resolution_unavailable",
+          "binding": null,
+          "admission": null
+        }
+      ]
+    },
+    "same_time_terminal_later_log": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "calls": [],
+      "steps": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "t": 200,
+          "resolution": "authority_revoked",
+          "diagnostic": "incident_unlifted",
+          "binding": null,
+          "admission": null
+        }
+      ]
+    },
+    "pending_before_known": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "OPEN_DECISION",
+      "calls": [
+        {
+          "event": "q",
+          "key": "A",
+          "public_key_sha256": "181683099dc6686d03cecca1d390c1c9bee14272d88ed67ecca07ab64518a63d",
+          "valid": true,
+          "ordinal": 10,
+          "digest": "e688e155204b291003f7fc041bd715a2541ca5d0462d294bfeef54b3362de572",
+          "signature_sha256": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ],
+      "steps": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "t": 220,
+          "resolution": "in_force",
+          "diagnostic": null,
+          "binding": "A",
+          "admission": null
+        }
+      ]
+    },
+    "history_complete_no_method": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "calls": [],
+      "steps": []
+    },
+    "sign_restore_backup": {
+      "decision": "HOLD_STALE",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "old_backup",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ]
+    },
+    "sign_clone": {
+      "decision": "HOLD_STALE",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "clone",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ]
+    },
+    "sign_concurrent": {
+      "decision": "ONE_RESERVATION",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "race",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ]
+    },
+    "sign_lost_response": {
+      "decision": "HOLD_SPENT",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "lose_bytes",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ]
+    },
+    "sign_fee_replacement": {
+      "decision": "HOLD_CHANGED_DIGEST",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "lose_delivery",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "change_fee",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": true
+        }
+      ]
+    },
+    "sign_aba": {
+      "decision": "HOLD_SPENT",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "returnA",
+          "material": "A",
+          "index": 0,
+          "generation": 2,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ]
+    },
+    "sign_fresh_recovery": {
+      "decision": "READY_TO_RESERVE",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ]
+    },
+    "sign_old_generation": {
+      "decision": "HOLD_STALE",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "rotateB",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "stale",
+          "material": "B",
+          "index": 1,
+          "generation": 1,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        }
+      ]
+    },
+    "sign_old_same_bytes": {
+      "decision": "RETRANSMIT_IDENTICAL",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ]
+    },
+    "sign_double_request": {
+      "decision": "HOLD_CHANGED_DIGEST",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "different_digest",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "replaced",
+          "cached": false
+        }
+      ]
+    },
+    "sign_lost_freshness": {
+      "decision": "HOLD_STALE",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "cache",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "stale",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        },
+        {
+          "op": "retry",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": true
+        }
+      ]
+    },
+    "sign_rollback_different": {
+      "decision": "HOLD_STALE",
+      "selected": null,
+      "key0": null,
+      "reason": null,
+      "calls": [],
+      "steps": [
+        {
+          "op": "snapshot",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 0,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "reserve",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": true,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "restore",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "call",
+          "cached": false
+        },
+        {
+          "op": "different_digest",
+          "material": "A",
+          "index": 0,
+          "generation": 0,
+          "known": false,
+          "spent": 1,
+          "message": "replaced",
+          "cached": false
+        }
+      ]
+    }
+  },
+  "independent_oracle": {
+    "terminal_equal": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ]
+    },
+    "terminal_history": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "terminal_history_unverifiable",
+          "eligible": false
+        }
+      ]
+    },
+    "recovery_wait": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ]
+    },
+    "recovery_active": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ]
+    },
+    "after_recovery": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "D",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ]
+    },
+    "same_material": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ]
+    },
+    "reused_epoch": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ]
+    },
+    "late_recovery": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ]
+    },
+    "old_material_return": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "C",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ]
+    },
+    "history_only": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ]
+    },
+    "other_chain": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            7,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "chain_mismatch",
+          "eligible": false
+        }
+      ]
+    },
+    "wrong_name": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ]
+    },
+    "contract": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_contract",
+          "eligible": false
+        }
+      ]
+    },
+    "namespace_verifier": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ]
+    },
+    "namespace_account": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "wrong_namespace",
+          "eligible": false
+        }
+      ]
+    },
+    "duplicated": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "duplicate_copy",
+          "eligible": false
+        }
+      ]
+    },
+    "position_conflict": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "inconsistent_positions",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "position_conflict",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "position_conflict",
+          "eligible": false
+        }
+      ]
+    },
+    "omitted": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "events": [
+        {
+          "event": "q",
+          "position": [
+            31337,
+            24,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ]
+    },
+    "partial": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ]
+    },
+    "bare_rpc": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unauthenticated",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_unauthenticated",
+          "eligible": false
+        }
+      ]
+    },
+    "unfinalized": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_unfinalized",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_unfinalized",
+          "eligible": false
+        }
+      ]
+    },
+    "reorg": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "checkpoint_replaced",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "checkpoint_replaced",
+          "eligible": false
+        }
+      ]
+    },
+    "invalid_then_good": {
+      "decision": "ANNOUNCED",
+      "selected": "q",
+      "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928",
+      "reason": "earliest_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "invalid_companion",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ]
+    },
+    "early_unknown": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "OPEN_DECISION",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "B",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ]
+    },
+    "early_good_late_unknown": {
+      "decision": "ANNOUNCED",
+      "selected": "p",
+      "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae",
+      "reason": "earliest_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "resolution_unavailable",
+          "eligible": false
+        }
+      ]
+    },
+    "same_time_terminal_later_log": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "none_eligible",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": "authority_revoked",
+          "reason": "incident_unlifted",
+          "eligible": false
+        }
+      ]
+    },
+    "pending_before_known": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "OPEN_DECISION",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "position_not_final",
+          "eligible": false
+        },
+        {
+          "event": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "binding": "A",
+          "state": "in_force",
+          "reason": "valid_companion",
+          "eligible": true
+        }
+      ]
+    },
+    "history_complete_no_method": {
+      "decision": "UNANNOUNCED",
+      "selected": null,
+      "key0": null,
+      "reason": "history_not_exhaustive",
+      "events": [
+        {
+          "event": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "binding": null,
+          "state": null,
+          "reason": "history_not_exhaustive",
+          "eligible": false
+        }
+      ]
+    },
+    "sign_restore_backup": {
+      "decision": "HOLD_STALE",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": true
+    },
+    "sign_clone": {
+      "decision": "HOLD_STALE",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": true
+    },
+    "sign_concurrent": {
+      "decision": "ONE_RESERVATION",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_lost_response": {
+      "decision": "HOLD_SPENT",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_fee_replacement": {
+      "decision": "HOLD_CHANGED_DIGEST",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_aba": {
+      "decision": "HOLD_SPENT",
+      "material": "A",
+      "index": 0,
+      "generation": 2,
+      "spent_pairs": 1,
+      "local_only_would_allocate": true
+    },
+    "sign_fresh_recovery": {
+      "decision": "READY_TO_RESERVE",
+      "material": "B",
+      "index": 1,
+      "generation": 1,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_old_generation": {
+      "decision": "HOLD_STALE",
+      "material": "B",
+      "index": 1,
+      "generation": 1,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_old_same_bytes": {
+      "decision": "RETRANSMIT_IDENTICAL",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_double_request": {
+      "decision": "HOLD_CHANGED_DIGEST",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_lost_freshness": {
+      "decision": "HOLD_STALE",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": null
+    },
+    "sign_rollback_different": {
+      "decision": "HOLD_STALE",
+      "material": "A",
+      "index": 0,
+      "generation": 0,
+      "spent_pairs": 1,
+      "local_only_would_allocate": true
+    }
+  },
+  "mismatches": [],
+  "execution": {
+    "exit": 0,
+    "call_count": 10
+  }
+}

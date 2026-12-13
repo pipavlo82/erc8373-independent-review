@@ -1,0 +1,596 @@
+{
+  "cases": 42,
+  "pq_companion_calls": 14,
+  "rows": [
+    {
+      "id": "cycle_two_119",
+      "time": 119,
+      "expected": {
+        "state": "in_force",
+        "binding": "A",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "A",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_two_120",
+      "time": 120,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_140",
+      "time": 140,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_150",
+      "time": 150,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_169",
+      "time": 169,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_170",
+      "time": 170,
+      "expected": {
+        "state": "in_force",
+        "binding": "B",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "B",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_two_229",
+      "time": 229,
+      "expected": {
+        "state": "in_force",
+        "binding": "B",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "B",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_two_230",
+      "time": 230,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_240",
+      "time": 240,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_249",
+      "time": 249,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_250",
+      "time": 250,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_260",
+      "time": 260,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_279",
+      "time": 279,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_two_280",
+      "time": 280,
+      "expected": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_two_281",
+      "time": 281,
+      "expected": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_three_279",
+      "time": 279,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_three_280",
+      "time": 280,
+      "expected": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_three_309",
+      "time": 309,
+      "expected": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_three_310",
+      "time": 310,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_three_320",
+      "time": 320,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_three_329",
+      "time": 329,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_three_330",
+      "time": 330,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_three_350",
+      "time": 350,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_three_364",
+      "time": 364,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_three_365",
+      "time": 365,
+      "expected": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_three_366",
+      "time": 366,
+      "expected": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_delayed_280",
+      "time": 280,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_delayed_499",
+      "time": 499,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_delayed_500",
+      "time": 500,
+      "expected": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_between_265",
+      "time": 265,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_between_280",
+      "time": 280,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_between_329",
+      "time": 329,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_between_330",
+      "time": 330,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_between_364",
+      "time": 364,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_between_365",
+      "time": 365,
+      "expected": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_later_399",
+      "time": 399,
+      "expected": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_later_400",
+      "time": 400,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_later_401",
+      "time": 401,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_refused_250",
+      "time": 250,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_refused_280",
+      "time": 280,
+      "expected": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      },
+      "observed": {
+        "state": "authority_revoked",
+        "binding": null,
+        "reason": "incident_unlifted"
+      }
+    },
+    {
+      "id": "cycle_rotation_339",
+      "time": 339,
+      "expected": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "C",
+        "reason": "valid_companion"
+      }
+    },
+    {
+      "id": "cycle_rotation_340",
+      "time": 340,
+      "expected": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      },
+      "observed": {
+        "state": "in_force",
+        "binding": "D",
+        "reason": "valid_companion"
+      }
+    }
+  ],
+  "mismatches": [],
+  "status": "PASS"
+}

@@ -1,0 +1,2007 @@
+[
+  {
+    "id": "terminal_equal",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [
+        {
+          "at": 200,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "terminal_history",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": false,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "recovery_wait",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "C",
+          "A": 180,
+          "B": 200,
+          "prev": "A",
+          "key": "C",
+          "recovery": {
+            "at": 175,
+            "epoch": 2,
+            "consumed": 1,
+            "current": 2,
+            "commit": true,
+            "route": true
+          }
+        }
+      ],
+      "terminal": [
+        {
+          "at": 170,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            19,
+            0,
+            0
+          ],
+          "time": 190,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "recovery_active",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "C",
+          "A": 180,
+          "B": 200,
+          "prev": "A",
+          "key": "C",
+          "recovery": {
+            "at": 175,
+            "epoch": 2,
+            "consumed": 1,
+            "current": 2,
+            "commit": true,
+            "route": true
+          }
+        }
+      ],
+      "terminal": [
+        {
+          "at": 170,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "3900c639d6b19d2eb595f4eeb7843310a98c5af59336c2428212d22656a50411"
+        }
+      ]
+    }
+  },
+  {
+    "id": "after_recovery",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "C",
+          "A": 180,
+          "B": 200,
+          "prev": "A",
+          "key": "C",
+          "recovery": {
+            "at": 175,
+            "epoch": 2,
+            "consumed": 1,
+            "current": 2,
+            "commit": true,
+            "route": true
+          }
+        },
+        {
+          "id": "D",
+          "A": 210,
+          "B": 210,
+          "prev": "C",
+          "key": "D"
+        }
+      ],
+      "terminal": [
+        {
+          "at": 170,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "time": 220,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "402820661a6e3f2e83116ea3638deba4b18c18ae76b4283332d264e450e13f96"
+        }
+      ]
+    }
+  },
+  {
+    "id": "same_material",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "C",
+          "A": 180,
+          "B": 200,
+          "prev": "A",
+          "key": "A",
+          "recovery": {
+            "at": 175,
+            "epoch": 2,
+            "consumed": 1,
+            "current": 2,
+            "commit": true,
+            "route": true
+          }
+        }
+      ],
+      "terminal": [
+        {
+          "at": 170,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "reused_epoch",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "C",
+          "A": 180,
+          "B": 200,
+          "prev": "A",
+          "key": "C",
+          "recovery": {
+            "at": 175,
+            "epoch": 2,
+            "consumed": 2,
+            "current": 2,
+            "commit": true,
+            "route": true
+          }
+        }
+      ],
+      "terminal": [
+        {
+          "at": 170,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "late_recovery",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "C",
+          "A": 180,
+          "B": 200,
+          "prev": "A",
+          "key": "C",
+          "recovery": {
+            "at": 180,
+            "epoch": 2,
+            "consumed": 1,
+            "current": 2,
+            "commit": true,
+            "route": true
+          }
+        }
+      ],
+      "terminal": [
+        {
+          "at": 170,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "old_material_return",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "B",
+          "A": 140,
+          "B": 140,
+          "prev": "A",
+          "key": "B"
+        },
+        {
+          "id": "C",
+          "A": 180,
+          "B": 200,
+          "prev": "B",
+          "key": "A",
+          "recovery": {
+            "at": 175,
+            "epoch": 2,
+            "consumed": 1,
+            "current": 2,
+            "commit": true,
+            "route": true
+          }
+        }
+      ],
+      "terminal": [
+        {
+          "at": 170,
+          "type": "incident",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ],
+      "priorCompromise": "A"
+    }
+  },
+  {
+    "id": "history_only",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [
+        {
+          "at": 220,
+          "type": "owner",
+          "authority": "verified"
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ],
+      "currentRequest": true
+    }
+  },
+  {
+    "id": "other_chain",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            7,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wrong_name",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 7,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "f76d00c9575321cbbe64577e1fb492b783bc0a3a560648bcfe555fc346a450fe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contract",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x0000000000000000000000000000000000000058",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "namespace_verifier",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x0000000000000000000000000000000000000058",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "489dfeb7e0174e4639fe5ce294a9f9c62bcdef32c3f8aa81b2840121611164df"
+        }
+      ]
+    }
+  },
+  {
+    "id": "namespace_account",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x0000000000000000000000000000000000000058",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "0e44c39c5afa2b6c26bc74f9a90c43c7eb80284bbdabe9550240dae64881c509"
+        }
+      ]
+    }
+  },
+  {
+    "id": "duplicated",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "position_conflict",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "id": "q",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928"
+          },
+          "signature": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    }
+  },
+  {
+    "id": "omitted",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index",
+        "firstOmitted": true
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "q",
+          "position": [
+            31337,
+            24,
+            0,
+            0
+          ],
+          "time": 240,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928"
+          },
+          "signature": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    }
+  },
+  {
+    "id": "partial",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": false,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bare_rpc",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": false,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "unfinalized",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": false,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "reorg",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "3f251db73f53a7fba1944fa7823e4fe9a2b83a001723311507ada0cef0ce16bc",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "invalid_then_good",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "4bc828178a27ea9b7ca7f23f0ffbbbbd0b048c8c9ee0dcaca98b6ca41290ef5f"
+        },
+        {
+          "id": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "time": 220,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928"
+          },
+          "signature": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    }
+  },
+  {
+    "id": "early_unknown",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        },
+        {
+          "id": "B",
+          "A": 210,
+          "B": 210,
+          "prev": "A",
+          "key": "B"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "unavailable": true,
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "id": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "time": 220,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928"
+          },
+          "signature": "a7afd868d543bf9513cdafa247ce859c2bcde3834c5ef60bcaf0d3c48a0ee95d"
+        }
+      ],
+      "earlyUnknown": true
+    }
+  },
+  {
+    "id": "early_good_late_unknown",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "id": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "time": 220,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928"
+          },
+          "unavailable": true,
+          "signature": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    }
+  },
+  {
+    "id": "same_time_terminal_later_log",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [
+        {
+          "at": 200,
+          "type": "incident",
+          "authority": "verified",
+          "position": [
+            31337,
+            20,
+            1,
+            1
+          ]
+        }
+      ],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pending_before_known",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": "synthetic_exhaustive_index"
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "pending": true,
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        },
+        {
+          "id": "q",
+          "position": [
+            31337,
+            22,
+            0,
+            0
+          ],
+          "time": 220,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x337757622caab3a8721157874730fd0a23da42c85b17bc78e98227ab0d9fa928"
+          },
+          "signature": "82b2b58e8d42161767ab8986694274bb20a052b70ee08e55235e6e12744de66f"
+        }
+      ]
+    }
+  },
+  {
+    "id": "history_complete_no_method",
+    "input": {
+      "bindings": [
+        {
+          "id": "A",
+          "A": 100,
+          "B": 100,
+          "prev": null,
+          "key": "A"
+        }
+      ],
+      "terminal": [],
+      "history": true,
+      "checkpoint": {
+        "through": 80,
+        "authenticated": true,
+        "final": true,
+        "checkpoint": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "canonical": "9c5da618be236464d164a80f113e472d17a1d8f255644ecf2e1033775d3e4268",
+        "complete": true,
+        "fromGenesis": true,
+        "method": ""
+      },
+      "scope": {
+        "identity": "I",
+        "chainId": 31337,
+        "verifier": "0x000000000000000000000000000000000000000b",
+        "account": "0x000000000000000000000000000000000000000c",
+        "contract": "0x000000000000000000000000000000000000000d"
+      },
+      "profile": "pq_key_binding.v2",
+      "events": [
+        {
+          "id": "p",
+          "position": [
+            31337,
+            20,
+            0,
+            0
+          ],
+          "time": 200,
+          "identity": "I",
+          "contract": "0x000000000000000000000000000000000000000d",
+          "statement": {
+            "schema": "chained_wots.v1",
+            "chainId": 31337,
+            "verifier": "0x000000000000000000000000000000000000000b",
+            "account": "0x000000000000000000000000000000000000000c",
+            "key0": "0x015d4aaed536db991f157e008c4d104d80601d630d0c20b6fa3defb7073e42ae"
+          },
+          "signature": "391c1c88f8cae5374b3f2db419ff74473c1f5a4a77e47f80af2fed133246c2b5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sign_restore_backup",
+    "input": {
+      "steps": [
+        "reserve",
+        "old_backup"
+      ]
+    }
+  },
+  {
+    "id": "sign_clone",
+    "input": {
+      "steps": [
+        "reserve",
+        "clone"
+      ]
+    }
+  },
+  {
+    "id": "sign_concurrent",
+    "input": {
+      "steps": [
+        "race"
+      ]
+    }
+  },
+  {
+    "id": "sign_lost_response",
+    "input": {
+      "steps": [
+        "reserve",
+        "lose_bytes",
+        "retry"
+      ]
+    }
+  },
+  {
+    "id": "sign_fee_replacement",
+    "input": {
+      "steps": [
+        "reserve",
+        "cache",
+        "lose_delivery",
+        "change_fee",
+        "retry"
+      ]
+    }
+  },
+  {
+    "id": "sign_aba",
+    "input": {
+      "steps": [
+        "reserve",
+        "rotateB",
+        "returnA"
+      ]
+    }
+  },
+  {
+    "id": "sign_fresh_recovery",
+    "input": {
+      "steps": [
+        "reserve",
+        "rotateB"
+      ]
+    }
+  },
+  {
+    "id": "sign_old_generation",
+    "input": {
+      "steps": [
+        "reserve",
+        "rotateB",
+        "stale"
+      ]
+    }
+  },
+  {
+    "id": "sign_old_same_bytes",
+    "input": {
+      "steps": [
+        "reserve",
+        "cache",
+        "retry"
+      ]
+    }
+  },
+  {
+    "id": "sign_double_request",
+    "input": {
+      "steps": [
+        "reserve",
+        "different_digest"
+      ]
+    }
+  },
+  {
+    "id": "sign_lost_freshness",
+    "input": {
+      "steps": [
+        "reserve",
+        "cache",
+        "stale",
+        "retry"
+      ]
+    }
+  },
+  {
+    "id": "sign_rollback_different",
+    "input": {
+      "steps": [
+        "snapshot",
+        "reserve",
+        "restore",
+        "different_digest"
+      ]
+    }
+  }
+]

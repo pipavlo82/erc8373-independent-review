@@ -1,0 +1,39 @@
+{
+  "scope": "acceptance repair after independent oracle recovery-lift defect",
+  "original_zip": {
+    "name": "ERC8553_ERC8373_TARGETED_DELTA_REVIEW_EVIDENCE_20261212.zip",
+    "sha256": "e257ec9ed919d3fa2d90c112c5109c2ce5c76ce0aed3b4e17a3bbce82162e2cd",
+    "preserved": true
+  },
+  "acceptance": {
+    "targeted_controls": {"cases": 40, "pq_calls": 10, "oracle_mismatches": 0, "verdict": "PASS"},
+    "cycle_regressions": {"cases": 42, "mismatches": 0, "verdict": "PASS"},
+    "premature_lift_mutation": {"classification": "SEMANTIC_KILL", "witnesses": 3, "crashes": 0},
+    "frozen_corpus_modified": false
+  },
+  "O1_announcement_priority": {
+    "verdict": "PARTIALLY_RESOLVED",
+    "definitively_ignored": "Conclusive failed applicability, resolution, or companion checks permit moving to a later candidate.",
+    "unresolved": "Unavailable required evidence blocks later origin selection and leaves the chain unannounced.",
+    "remaining_issue": "The normative text needs a formal disposition vocabulary and precedence table."
+  },
+  "O2_temporal_semantics": {
+    "normative_model_verdict": "RESOLVED",
+    "cycle_boundary": "Recovery lift is effective only when its concrete successor is active at the event time."
+  },
+  "O3_canonical_artifact_and_completeness": {
+    "normative_verdict": "PARTIALLY_RESOLVED",
+    "implementation_conformance": "NOT_ESTABLISHED",
+    "authenticated_history": "NOT_ESTABLISHED"
+  },
+  "O4_recovery_material": {
+    "normative_verdict": "PARTIALLY_RESOLVED",
+    "seed_identity_status": "COVERAGE_GAP",
+    "implementation_conformance": "NOT_ESTABLISHED"
+  },
+  "O5_signing_state_safety": {
+    "normative_verdict": "PARTIALLY_RESOLVED",
+    "implementation_conformance": "NOT_ESTABLISHED"
+  },
+  "overall": "PRODUCTION_HOLD"
+}
