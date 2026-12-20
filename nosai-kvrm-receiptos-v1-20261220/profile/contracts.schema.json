@@ -1,0 +1,239 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claimDigest",
+    "evidenceSetDigest",
+    "verificationProfileDigest",
+    "resultDigest",
+    "outcome",
+    "reasonCode"
+  ],
+  "properties": {
+    "claimDigest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "evidenceSetDigest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "verificationProfileDigest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "resultDigest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "outcome": {
+      "enum": [
+        "VERIFIED",
+        "UNVERIFIABLE",
+        "REFUTED"
+      ]
+    },
+    "reasonCode": {
+      "enum": [
+        "ALL_FOUR_PASSED",
+        "RECEIPT_MISMATCH",
+        "REGISTRY_MISMATCH",
+        "GATE_MISMATCH",
+        "RUNTIME_WITHHELD",
+        "SELECTOR_MISMATCH"
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:receiptos:nosai:kvrm:contracts:v1",
+  "$defs": {
+    "claim": {
+      "const": {
+        "schema": "nosai.kvrm.claim.v1",
+        "receiptId": "kvrx-f03661a42af5915ac4a0a8543acb0def8408e175557f8e28e6e679ae23c05968",
+        "proposition": "ALL_FOUR_CHECKS_PASS_FOR_THIS_ROUTING_RECEIPT"
+      }
+    },
+    "evidenceSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "members"
+      ],
+      "properties": {
+        "schema": {
+          "const": "nosai.kvrm.evidence.v1"
+        },
+        "members": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "status",
+                  "mediaType",
+                  "byteLength",
+                  "digest"
+                ],
+                "properties": {
+                  "id": {
+                    "enum": [
+                      "receipt",
+                      "registry",
+                      "config",
+                      "runtime"
+                    ]
+                  },
+                  "status": {
+                    "const": "PRESENT"
+                  },
+                  "mediaType": {
+                    "enum": [
+                      "application/json",
+                      "text/plain"
+                    ]
+                  },
+                  "byteLength": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]*)$"
+                  },
+                  "digest": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "status",
+                  "reasonCode"
+                ],
+                "properties": {
+                  "id": {
+                    "const": "runtime"
+                  },
+                  "status": {
+                    "const": "UNAVAILABLE"
+                  },
+                  "reasonCode": {
+                    "const": "WITHHELD_BY_DESIGN"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "canonicalResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "proposition",
+        "receiptId",
+        "checks",
+        "computedReceiptId",
+        "computedRegistryDigest",
+        "selectorInvoked",
+        "outcome",
+        "reasonCode"
+      ],
+      "properties": {
+        "schema": {
+          "const": "nosai.kvrm.result.v1"
+        },
+        "proposition": {
+          "const": "ALL_FOUR_CHECKS_PASS_FOR_THIS_ROUTING_RECEIPT"
+        },
+        "receiptId": {
+          "const": "kvrx-f03661a42af5915ac4a0a8543acb0def8408e175557f8e28e6e679ae23c05968"
+        },
+        "checks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "receipt_digest",
+            "registry_binding",
+            "gate_trace",
+            "selector_scores"
+          ],
+          "properties": {
+            "receipt_digest": {
+              "enum": [
+                "passed",
+                "failed",
+                "never_ran"
+              ]
+            },
+            "registry_binding": {
+              "enum": [
+                "passed",
+                "failed",
+                "never_ran"
+              ]
+            },
+            "gate_trace": {
+              "enum": [
+                "passed",
+                "failed",
+                "never_ran"
+              ]
+            },
+            "selector_scores": {
+              "enum": [
+                "passed",
+                "failed",
+                "never_ran"
+              ]
+            }
+          }
+        },
+        "computedReceiptId": {
+          "type": "string",
+          "pattern": "^kvrx-[0-9a-f]{64}$"
+        },
+        "computedRegistryDigest": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "selectorInvoked": {
+          "type": "boolean"
+        },
+        "outcome": {
+          "enum": [
+            "VERIFIED",
+            "UNVERIFIABLE",
+            "REFUTED"
+          ]
+        },
+        "reasonCode": {
+          "enum": [
+            "ALL_FOUR_PASSED",
+            "RECEIPT_MISMATCH",
+            "REGISTRY_MISMATCH",
+            "GATE_MISMATCH",
+            "RUNTIME_WITHHELD",
+            "SELECTOR_MISMATCH"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "order": [
+    "receipt_digest",
+    "registry_binding",
+    "gate_trace",
+    "selector_scores"
+  ],
+  "controls": [
+    [
+      "matching",
+      "passed",
+      "passed",
+      "passed",
+      "passed",
+      "VERIFIED",
+      "ALL_FOUR_PASSED"
+    ],
+    [
+      "withheld",
+      "passed",
+      "passed",
+      "passed",
+      "never_ran",
+      "UNVERIFIABLE",
+      "RUNTIME_WITHHELD"
+    ],
+    [
+      "drifted",
+      "passed",
+      "failed",
+      "never_ran",
+      "never_ran",
+      "REFUTED",
+      "REGISTRY_MISMATCH"
+    ]
+  ]
+}

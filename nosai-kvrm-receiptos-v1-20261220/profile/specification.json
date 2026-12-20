@@ -1,0 +1,37 @@
+{
+  "profileId": "nosai-kvrm-receiptos-coverage-v1",
+  "scope": "Experimental, closed three-case NOSAI comparison. The subject is a synthetic KVRM v0.1 routing receipt. No claim of authorship, actual refunds, identity, past code execution, or software lineage.",
+  "erc8404Revision": "1325d22d77de61030c2a4b7fe26a7b74c286486a",
+  "erc8404TextSha256": "a6f18d2dbbb54d6f6e66d3c4d4d28e820c35459e6b47edf8d9c0eee70322ce1f",
+  "originalResultRequirement": "ORIGINAL_BYTES_REQUIRED",
+  "source": {
+    "revision": "5a0ac2b2fc1e82c5c8115823d2ea406d3bef5981",
+    "folder": "docs/attribution/fixtures/kvrm-receiptos-v1",
+    "manifestSha256": "27a6e09d7c9263841e5af411b9eb2786b8455a80cf90eb79e6d2f94865b23b32",
+    "referenceRevision": "e77d987aba6410faab29f9f8b543329f1f7b2642"
+  },
+  "claim": {
+    "schema": "nosai.kvrm.claim.v1",
+    "receiptId": "kvrx-f03661a42af5915ac4a0a8543acb0def8408e175557f8e28e6e679ae23c05968",
+    "proposition": "ALL_FOUR_CHECKS_PASS_FOR_THIS_ROUTING_RECEIPT"
+  },
+  "proposition": "Do the four checks pass for the named receipt and supplied evidence? The selector check includes the recorded selected action and executed status. Actions and registries have the two-action shape in the pinned fixtures. No application reliance decision follows.",
+  "evidence": "Exactly one each of receipt, config, registry (application/json) and runtime (text/plain). Runtime alone may instead be UNAVAILABLE with WITHHELD_BY_DESIGN. A missing PRESENT payload blocks recomputation. Require exact declared lengths and SHA-256 before use. The runtime source is an opaque identity witness for the specified behavior, never executed. The independent selector uses the rule below only when the runtime is supplied and bound. runtime_config.json by itself is insufficient.",
+  "runtimeSha256": "da9b222b2d1733f43ce682dc5eaeac4baa13296d05a6e542fed31209c10b3dc2",
+  "configSha256": "1aa7dea3e0fdfca1f30415f1d5f57acea82c5b5d9c9980364e5371bb59b133c7",
+  "format": "RVR identity objects use rvr-canonical-json-v0 with no numbers and normalized member order. KVRM evidence retains exact bytes. Internal KVRM hashes use compact sorted ASCII-escaped JSON with finite numbers as in Python json.dumps, SHA-256 lowercase hex. Profile inputs are confined to the supplied ASCII fixture vocabulary and numeric forms. Reject duplicates. No environment, clock or network. Schemas use local Draft 2020-12 resources, no aliases. The claim and contracts are closed.",
+  "order": [
+    "receipt_digest",
+    "registry_binding",
+    "gate_trace",
+    "selector_scores"
+  ],
+  "rules": [
+    "Initialize all cells to never_ran. On a failed check mark it failed and stop, leaving later cells unchanged. Passed checks receive passed. Only listed checks contribute. Malformed payloads, unknown fixture formats, runtime pin or configuration failure block admission. The full three-case driver additionally pins raw inputs before evaluating.",
+    "RECEIPT_MISMATCH if receipt_version differs from 0.1 or kvrx- plus hash of non-null receipt_version, decision, state_snapshot, registry, runtime_config, candidates, gate_trace, verdict and execution differs from either receipt_id or the claimed receiptId. Do not trust a key list in the receipt.",
+    "REGISTRY_MISMATCH if hashing registry_name, version, required_features, context_schema and actions differs from receipt.registry.digest. Each action contains exactly action_id, name, description, parameters_schema, support_spec and tags. Omit the top-level stored digest. Keep array order.",
+    "GATE_MISMATCH if the ordered action_id and passed pairs differ from gate_trace.evaluated. Extend input_features with state_snapshot.state prefixed st_. Empty support passes. Evaluate every all leaf with same-type eq or integer lte. In the mismatch case a separate counterfactual diagnostic can evaluate these predicates without changing the primary record.",
+    "If runtime is explicitly withheld stop with RUNTIME_WITHHELD, leaving selector_scores never_ran. Otherwise verify the bound config matches runtime_config including its recomputed config_digest. For supplied runtime, compute two ordered (action_id, confidence_q6) pairs. If st_refundable and account_verified are true and amount <= 500 use issue_refund 920000 then request_human_review 450000. Else use request_human_review 850000 then issue_refund 150000. SELECTOR_MISMATCH if either ID, order or count differs, any score differs by more than one unit, or verdict is not executed with the highest-scored action selected. No branch may read the recorded candidates to calculate scores.",
+    "ALL_FOUR_PASSED gives VERIFIED. RUNTIME_WITHHELD gives UNVERIFIABLE. Any named mismatch gives REFUTED. The computedRegistryDigest is null before registry checking. selectorInvoked is true only when the selector is run. Record the four cells and recomputed identities per canonicalResult. Compare all six receipt fields after validation. Reference outputs and counterfactual diagnostics are excluded from all three RVRs."
+  ]
+}

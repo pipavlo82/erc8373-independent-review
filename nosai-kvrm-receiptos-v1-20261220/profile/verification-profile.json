@@ -1,0 +1,115 @@
+{
+  "schema": "rvr.verification-profile.v0",
+  "profileId": "nosai-kvrm-receiptos-coverage-v1",
+  "profileSchemaContract": {
+    "manifest": {
+      "id": "bootstrap",
+      "path": "manifest.schema.json",
+      "sha256": "148afeb484d3866c1caae82e574182c1b748dd461dfaeb1d8095ecf4905690c1",
+      "requiredForRecomputation": true
+    },
+    "constraints": {
+      "id": "constraints",
+      "path": "constraints.schema.json",
+      "sha256": "bb0c10ec841e529b7193a9df2b7fc3ac03d7e0b4f35657ada2c8e190738fb55b",
+      "requiredForRecomputation": true
+    }
+  },
+  "dependencyResolution": {
+    "base": "SUPPLIED_PROFILE_PACKAGE_ROOT",
+    "pathFormat": "relative-posix-no-empty-dot-dotdot-or-colon-segments",
+    "locatorRole": "NORMATIVE_PACKAGE_RELATIVE_PATH",
+    "verificationOrder": "resolve-read-sha256-match-use"
+  },
+  "verificationSpecification": {
+    "id": "specification",
+    "path": "specification.json",
+    "sha256": "df82c969d4c7f111e55fb1a17c266bfc8609e1ef4e445403f26e31c5ed2df6ae",
+    "requiredForRecomputation": true
+  },
+  "conformanceVectorSet": {
+    "id": "nosai-kvrm-receiptos-coverage-v1-three",
+    "members": [
+      {
+        "id": "vectors",
+        "path": "vectors.json",
+        "sha256": "5abddd2e7e4d33d2d8a49b294b17c36e0c3bee7913160ea22637b84948941f9b",
+        "requiredForRecomputation": false
+      }
+    ],
+    "digest": "098040d13099f6fd7a2119192dda19ffcda6ecd788897d01f5bb42f48bbc339f",
+    "digestRule": "sha256-utf8-sorted-path-tab-file-sha256-lf-rows"
+  },
+  "canonicalByteContract": {
+    "id": "rvr-canonical-json-v0",
+    "encoding": "UTF-8",
+    "domain": "null-boolean-unicode-scalar-string-array-object",
+    "objectKeyOrder": "unicode-scalar-value-ascending",
+    "arrayOrder": "preserved-with-duplicates",
+    "unicode": "scalar-values-only-no-normalization",
+    "numbers": "forbidden",
+    "stringEscaping": "rvr-json-string-escaping-v0",
+    "solidus": "literal",
+    "lineSeparators": "U+2028-and-U+2029-literal",
+    "whitespace": "none"
+  },
+  "schemaContracts": [
+    {
+      "id": "contracts",
+      "path": "contracts.schema.json",
+      "sha256": "22310168b745eacbac5bea5d39729d5b05ed3866e4a655c4caa98c39b2f371ce",
+      "requiredForRecomputation": true
+    }
+  ],
+  "evidenceSetContract": {
+    "schemaPath": "contracts.schema.json",
+    "schemaSha256": "22310168b745eacbac5bea5d39729d5b05ed3866e4a655c4caa98c39b2f371ce",
+    "schemaPointer": "#/$defs/evidenceSet",
+    "digestRule": "sha256-utf8-rvr-canonical-json-v0-normalized-member-order"
+  },
+  "canonicalResultContract": {
+    "schemaPath": "contracts.schema.json",
+    "schemaSha256": "22310168b745eacbac5bea5d39729d5b05ed3866e4a655c4caa98c39b2f371ce",
+    "schemaPointer": "#/$defs/canonicalResult",
+    "outcomeProjection": "/outcome",
+    "reasonCodeProjection": "/reasonCode"
+  },
+  "resultHashRules": {
+    "algorithm": "SHA-256",
+    "input": "rvr-canonical-json-v0(canonicalResult)",
+    "encoding": "UTF-8-exactly-once",
+    "output": "lowercase-hex-no-prefix"
+  },
+  "reasonCodeNamespace": {
+    "verification": [
+      "ALL_FOUR_PASSED",
+      "RECEIPT_MISMATCH",
+      "REGISTRY_MISMATCH",
+      "GATE_MISMATCH",
+      "RUNTIME_WITHHELD",
+      "SELECTOR_MISMATCH"
+    ],
+    "recomputation": [
+      "IDENTICAL",
+      "IDENTITY_DIVERGED",
+      "DEPENDENCY_UNAVAILABLE",
+      "DEPENDENCY_DIGEST_MISMATCH",
+      "PRESENT_PAYLOAD_UNAVAILABLE",
+      "ORIGINAL_UNAVAILABLE"
+    ],
+    "gateRejections": [
+      "PROFILE",
+      "RECEIPT",
+      "ORIGINAL",
+      "CLAIM",
+      "EVIDENCE",
+      "PAYLOAD",
+      "UNSUPPORTED_INPUT"
+    ]
+  },
+  "externalContextPolicy": {
+    "mode": "FORBIDDEN_UNLESS_COMMITTED",
+    "ambientInputs": "FORBIDDEN",
+    "immutableCommitments": []
+  }
+}
