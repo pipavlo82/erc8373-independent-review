@@ -1,0 +1,32 @@
+{
+  "collected_utc": "2026-12-20T02:34:30Z",
+  "case": "https://asin-hhc.org/case-810",
+  "inputs": {
+    "ledger-807-813.json": {
+      "url": "https://asin-hhc.org/ledger/range?from=807&to=813",
+      "bytes": 6831,
+      "sha256": "eb89a559876cb2ad34853c99871eec6808c01312fbcb4afe8e0085717a21386b"
+    },
+    "builder-000001.packet": {
+      "url": "https://asin-hhc.org/case-810/builder-000001.packet",
+      "bytes": 885,
+      "sha256": "dbd1de05bae931b9d1b823923247d41daaf753768e9f65ef07c0c5029434e21a"
+    },
+    "verifier-000001.packet": {
+      "url": "https://asin-hhc.org/case-810/verifier-000001.packet",
+      "bytes": 478,
+      "sha256": "abd4b2cf3d575351a52ca5fe6ac52cca763e9fac04a47bb11ac4a6c54ae82c54"
+    },
+    "builder-000002.packet": {
+      "url": "https://asin-hhc.org/case-810/builder-000002.packet",
+      "bytes": 885,
+      "sha256": "7b7fb422ff62bd50ba4e182c1836bd9cfb40c1731a3f874a0cb50d3956789067"
+    },
+    "verifier-000002.packet": {
+      "url": "https://asin-hhc.org/case-810/verifier-000002.packet",
+      "bytes": 476,
+      "sha256": "d4d1dfe8ec57147be4201421b900c63866ca0e616b475761465275464972ed35"
+    }
+  },
+  "entries_sha256": "a2868c5cdf5a1c5e19a28aa255bdfc55176bf7762062354798f0a54a7c10289f"
+}

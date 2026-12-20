@@ -1,0 +1,32 @@
+{
+  "range": [
+    807,
+    813
+  ],
+  "entries_sha256": "a2868c5cdf5a1c5e19a28aa255bdfc55176bf7762062354798f0a54a7c10289f",
+  "head_at_813": "7079612e5c248d4347be4457b182f4aa536225a81f3b34e0096145c1c1e7ffd0",
+  "hashes_verified": 7,
+  "internal_links_verified": 6,
+  "packet_seals_verified": 4,
+  "cycles": {
+    "810": {
+      "cycle_id": "cycle-0001-ledger-sweep",
+      "declared": "c70ab185e48ec058d47aa1ece60d9d530f99961dfabb3a47c387ffa326151552",
+      "recomputed": "7f57f7a14e5b2e453aedec0b5c0b87a2d3ddf32ff10dd4264b5416541f0f03df",
+      "without_author_and_cycle_id": "c70ab185e48ec058d47aa1ece60d9d530f99961dfabb3a47c387ffa326151552",
+      "result_hash_match": false,
+      "verdict_consistent_with_result_hash": "REJECT",
+      "entry_hash": "e52166bd23a21cc4f138327af1eec5bcbdb46fb86c68db1788bde98a245338bb"
+    },
+    "811": {
+      "cycle_id": "cycle-0002-ledger-sweep",
+      "declared": "80c05e22f793d34782cfbda2297435359c118fa9bd2c9d5f1bb27206d2347b96",
+      "recomputed": "80c05e22f793d34782cfbda2297435359c118fa9bd2c9d5f1bb27206d2347b96",
+      "without_author_and_cycle_id": "e976447ef01c13ec3092cb1ab71168946921a64656265e2042d1fb3ab40de937",
+      "result_hash_match": true,
+      "verdict_consistent_with_result_hash": "ACCEPT",
+      "entry_hash": "2251e5d7ce29cb61e9210c66c931e676094d7974f960d327691d155476a11b64"
+    }
+  },
+  "scope": "Public segment and packets only. No original snapshots, full sweep, independent anchor or sender authentication."
+}

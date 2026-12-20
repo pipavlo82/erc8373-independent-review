@@ -1,0 +1,3 @@
+*.zip binary
+README.md text eol=lf
+evidence/** -text

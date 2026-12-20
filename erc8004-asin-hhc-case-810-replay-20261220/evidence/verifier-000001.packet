@@ -1,0 +1,3 @@
+⟦ASNB/3⟧ glyph=● hz=558 seq=1 prev=0000000000000000 seal=7bd8491b232122c0
+{"author":"verifier","checks":{"author_is_not_verifier":true,"replay_match":false,"result_hash_match":false,"seal_valid":true,"snapshot_head_is_live":true,"snapshot_sha256_match":true,"sweep_recompute_match":true},"cycle_id":"cycle-0001-ledger-sweep","packet_seal":"43439067e4410e85","result_sha256":"c70ab185e48ec058d47aa1ece60d9d530f99961dfabb3a47c387ffa326151552","verdict":"REJECT"}
+⟦/ASNB⟧
