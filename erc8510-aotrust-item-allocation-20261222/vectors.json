@@ -1,0 +1,48 @@
+{
+  "profile": "synthetic-item-allocation-v1",
+  "keys": {
+    "allocation_ed25519_hex": "1913b1e8cf96711d78f2aaecf4fea6455e7d0d867869901892337020c913e24c",
+    "issuer_ed25519_hex": "c20c371c093e7777ed474f6199297688d2babf8859eae93b1a8c287b5e03bb6c"
+  },
+  "allocation": {
+    "bytes_hex": "7b227472616e73616374696f6e223a2273796e7468657469632d74782d3031222c22746f74616c223a31302c226974656d73223a5b7b226974656d5f6964223a2241222c22616d6f756e74223a357d2c7b226974656d5f6964223a2242222c22616d6f756e74223a357d5d7d",
+    "signature_hex": "ef6d34840deece741d3deea59f74c5537232f32ed808b9a3b19e5b9406f5fc4fd031590de9cfd2e6e15218dc28fd5204a198666d81361ef44c41d4b50c178604"
+  },
+  "snapshot": {
+    "transaction": "synthetic-tx-01",
+    "remaining": 5,
+    "settled": [
+      {
+        "item_id": "A",
+        "receipt_id": "r-000",
+        "amount": 5
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case": "A",
+      "receipt_id": "r-001",
+      "receipt": {
+        "bytes_hex": "7b227472616e73616374696f6e223a2273796e7468657469632d74782d3031222c226974656d5f6964223a2241222c22616d6f756e74223a357d",
+        "signature_hex": "769060aa12a1a122e0ae2c14423b1b9cb21c4a95ce64747c6589dc404c692fe203cae5c10eaadaead6ff19755e1a6eca9dbf6d7cad33e0478e0ede28cb727c09"
+      }
+    },
+    {
+      "case": "B",
+      "receipt_id": "r-002",
+      "receipt": {
+        "bytes_hex": "7b227472616e73616374696f6e223a2273796e7468657469632d74782d3031222c226974656d5f6964223a2242222c22616d6f756e74223a357d",
+        "signature_hex": "93d75a9eaa411a6c85d4a21d65d24d9faa9cf0abcb2b869f175250539993f67dd25298ed80af0a4aaebbcfda159d943d547610704a8ca5d2f451e8db98b0750a"
+      }
+    },
+    {
+      "case": "C",
+      "receipt_id": "r-003",
+      "receipt": {
+        "bytes_hex": "7b227472616e73616374696f6e223a2273796e7468657469632d74782d3031222c226974656d5f6964223a2243222c22616d6f756e74223a357d",
+        "signature_hex": "6b1f98bcd26ef5fac9b06bcdd5e78b523347d43d6232b039a9cfb7d2e6ed9ac40a9eb693dff4db0033a911fe9c7c80b9200f46a08f73cc5874829b8f6a33d109"
+      }
+    }
+  ]
+}
