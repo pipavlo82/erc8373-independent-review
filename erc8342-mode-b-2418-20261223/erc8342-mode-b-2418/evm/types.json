@@ -1,0 +1,190 @@
+{
+  "EIP712Domain": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": "string"
+    },
+    {
+      "name": "chainId",
+      "type": "uint256"
+    },
+    {
+      "name": "verifyingContract",
+      "type": "address"
+    }
+  ],
+  "Invoice": [
+    {
+      "name": "invoiceId",
+      "type": "string"
+    },
+    {
+      "name": "issueDate",
+      "type": "uint256"
+    },
+    {
+      "name": "dueDate",
+      "type": "uint256"
+    },
+    {
+      "name": "paymentTerms",
+      "type": "string"
+    },
+    {
+      "name": "purchaseOrderRef",
+      "type": "string"
+    },
+    {
+      "name": "issuer",
+      "type": "address"
+    },
+    {
+      "name": "issuerTaxId",
+      "type": "TaxIdentity"
+    },
+    {
+      "name": "recipient",
+      "type": "address"
+    },
+    {
+      "name": "recipientTaxId",
+      "type": "TaxIdentity"
+    },
+    {
+      "name": "paymentToken",
+      "type": "address"
+    },
+    {
+      "name": "paymentAmount",
+      "type": "uint256"
+    },
+    {
+      "name": "fiatCurrency",
+      "type": "string"
+    },
+    {
+      "name": "fiatAmountMilliUnits",
+      "type": "uint256"
+    },
+    {
+      "name": "fxRateScaled",
+      "type": "uint256"
+    },
+    {
+      "name": "fxOracle",
+      "type": "address"
+    },
+    {
+      "name": "fxTimestamp",
+      "type": "uint256"
+    },
+    {
+      "name": "taxes",
+      "type": "TaxEntry[]"
+    },
+    {
+      "name": "lineItems",
+      "type": "LineItem[]"
+    },
+    {
+      "name": "allowanceCharges",
+      "type": "AllowanceCharge[]"
+    },
+    {
+      "name": "jurisdiction",
+      "type": "string"
+    },
+    {
+      "name": "regulatoryData",
+      "type": "bytes"
+    },
+    {
+      "name": "nonce",
+      "type": "uint256"
+    }
+  ],
+  "TaxIdentity": [
+    {
+      "name": "scheme",
+      "type": "string"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ],
+  "TaxEntry": [
+    {
+      "name": "taxType",
+      "type": "string"
+    },
+    {
+      "name": "taxScheme",
+      "type": "string"
+    },
+    {
+      "name": "rateBps",
+      "type": "uint256"
+    },
+    {
+      "name": "baseAmountMilliUnits",
+      "type": "uint256"
+    },
+    {
+      "name": "taxAmountMilliUnits",
+      "type": "uint256"
+    }
+  ],
+  "LineItem": [
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "quantityScaled",
+      "type": "uint256"
+    },
+    {
+      "name": "unit",
+      "type": "string"
+    },
+    {
+      "name": "unitPriceMilliUnits",
+      "type": "uint256"
+    },
+    {
+      "name": "lineTotalMilliUnits",
+      "type": "uint256"
+    },
+    {
+      "name": "taxRefIndexes",
+      "type": "uint256[]"
+    }
+  ],
+  "AllowanceCharge": [
+    {
+      "name": "isCharge",
+      "type": "bool"
+    },
+    {
+      "name": "reasonCode",
+      "type": "string"
+    },
+    {
+      "name": "reason",
+      "type": "string"
+    },
+    {
+      "name": "amountMilliUnits",
+      "type": "uint256"
+    },
+    {
+      "name": "taxRefIndexes",
+      "type": "uint256[]"
+    }
+  ]
+}

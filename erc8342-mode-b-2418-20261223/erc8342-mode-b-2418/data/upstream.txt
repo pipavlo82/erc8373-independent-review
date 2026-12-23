@@ -1,0 +1,19 @@
+Local upstream baseline | forge test --offline | selected output, timings omitted
+ethereum/ERCs 019499d61c558404c0251a00b7c1901a9b8e5ff6
+assets/erc-8342/test/InvoiceCommitmentRegistry.t.sol
+forge 1.7.1, solc 0.8.30, viaIR, optimizer 200, cancun
+OpenZeppelin 5fd1781b1454fd1ef8e722282f86f9293cacf256
+forge-std bf647bd6046f2f7da30d0c2bf435e5c76a780c1b
+
+[PASS] test_commitByIssuer() (gas: 74215)
+[PASS] test_commitByRecipient() (gas: 103797)
+[PASS] test_frontRunUnderOtherRecipientDoesNotBlock() (gas: 178389)
+[PASS] test_payloadModes() (gas: 84871)
+[PASS] test_revertWhen_committedTwice() (gas: 78308)
+[PASS] test_revertWhen_signedByOther() (gas: 24337)
+[PASS] test_revertWhen_signedForOtherRegistrar() (gas: 550005)
+[PASS] test_revertWhen_thirdPartyCommitsForRecipient() (gas: 21008)
+[PASS] test_unknownCommitmentReturnsZero() (gas: 14442)
+[PASS] test_vector() (gas: 39136)
+[PASS] test_vectorCommits() (gas: 77527)
+Suite result: ok. 11 passed; 0 failed; 0 skipped

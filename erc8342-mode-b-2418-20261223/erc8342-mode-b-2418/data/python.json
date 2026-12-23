@@ -1,0 +1,143 @@
+{
+  "collision": {
+    "credited": {
+      "A": 7
+    },
+    "free": [
+      8
+    ],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "CREDITED",
+      "B": "EARLIER_COMMITMENT"
+    },
+    "recorded": 2
+  },
+  "distinct": {
+    "credited": {
+      "A": 7,
+      "B": 8
+    },
+    "free": [],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "CREDITED",
+      "B": "CREDITED"
+    },
+    "recorded": 2
+  },
+  "missing": {
+    "credited": {},
+    "free": [
+      7,
+      8
+    ],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "NO_INDEX",
+      "B": "NO_INDEX"
+    },
+    "recorded": 0
+  },
+  "reissue": {
+    "credited": {
+      "A": 7,
+      "B2": 8
+    },
+    "free": [],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "CREDITED",
+      "B": "EARLIER_COMMITMENT",
+      "B2": "CREDITED"
+    },
+    "recorded": 3
+  },
+  "reverse": {
+    "credited": {
+      "B": 7
+    },
+    "free": [
+      8
+    ],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "EARLIER_COMMITMENT",
+      "B": "CREDITED"
+    },
+    "recorded": 2
+  },
+  "rpc": {
+    "credited": {
+      "A": 8
+    },
+    "free": [
+      7
+    ],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "CREDITED",
+      "B": "OUT_OF_RANGE"
+    },
+    "recorded": 2
+  },
+  "swapped": {
+    "credited": {
+      "A": 8,
+      "B": 7
+    },
+    "free": [],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "CREDITED",
+      "B": "CREDITED"
+    },
+    "recorded": 2
+  },
+  "zero": {
+    "credited": {
+      "B": 8
+    },
+    "free": [
+      7
+    ],
+    "matches": [
+      7,
+      8
+    ],
+    "matching_units": 10,
+    "reason": {
+      "A": "NOT_MATCHING",
+      "B": "CREDITED"
+    },
+    "recorded": 2
+  }
+}

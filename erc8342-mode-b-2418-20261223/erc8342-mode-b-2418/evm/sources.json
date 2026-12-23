@@ -1,0 +1,38 @@
+{
+  "repository": "ethereum/ERCs",
+  "commit": "019499d61c558404c0251a00b7c1901a9b8e5ff6",
+  "base": "cff907d11e482c454d743698eee5d6e6b60d2d3b",
+  "files": {
+    "ERCS/erc-8342.md": {
+      "blob": "2bd69e85d736ebaf443a7320e23728d9b059577d",
+      "sha256": "20347434ab84f78219c4cda82fe4233ea9b735d37687b193a9638ae572146178"
+    },
+    "assets/erc-8342/InvoiceCommitmentRegistry.sol": {
+      "blob": "4d507770b3baa7cdf74fd4ee554e6b8c5a0f7e8d",
+      "sha256": "bbc1a731c2dafeeb3557982240f3e476dd2c6185629c56b1970eecb99187c38c"
+    },
+    "assets/erc-8342/InvoiceCommitmentTypes.sol": {
+      "blob": "9ef4d4ca8c056f99188ef3a79b3105de70b572f0",
+      "sha256": "97b377e4d79dfc7a6600ddccc310f86014331548f94f679170ab3718fd6db7c7"
+    },
+    "assets/erc-8342/InvoiceHasher.sol": {
+      "blob": "ac510758c27b7c0e2c04723d6ef97fe24bbea74f",
+      "sha256": "5d683af8b19e268c3e1c67cc08e6fb207990f2cf9bb06b2f8dfe81190cbd5f10"
+    },
+    "assets/erc-8342/eip712-VerifiableInvoiceCommitment.json": {
+      "blob": "7384f90ffd206469cf88f678e1b12b6ee57b7395",
+      "sha256": "83c0f9493724710bfabee4e2a7e8ef0daaf0cc91f7a96e8521b3616ec4adcb9b"
+    },
+    "assets/erc-8342/test-vector.json": {
+      "blob": "355457bdcb3e1b7d51cbd98dc41621130c8bb0ca",
+      "sha256": "ccd0499c5c39e5dfdcedf73bae7b50a1bd1fd040fba689f9d66e3bdd5ea79f9e"
+    },
+    "assets/erc-8342/test/InvoiceCommitmentRegistry.t.sol": {
+      "blob": "c20b0d92f9350db5af50f990287a56d491f850ca",
+      "sha256": "468eb22ae46615c5f0ad37bfbabd2702dd64dd183de63b5258d73dac07724703"
+    }
+  },
+  "openzeppelin": "5fd1781b1454fd1ef8e722282f86f9293cacf256",
+  "solc": "0.8.30+commit.73712a01",
+  "anvil": "1.7.1"
+}
