@@ -1,0 +1,412 @@
+{
+  "cases": {
+    "f_expired": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798024200,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "STALE",
+      "field": "effectiveVerdict",
+      "name": "expiry exclusive",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": "PASS"
+    },
+    "f_now_before_observed": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023479,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "UNKNOWN",
+      "field": "effectiveVerdict",
+      "name": "one second early",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": "PASS"
+    },
+    "s2_evaluator": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": false,
+      "field": "structuralValid",
+      "name": "zero evaluator",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0x0000000000000000000000000000000000000000",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 1,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": true
+    },
+    "s2_target": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x0000000000000000000000000000000000000000",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": false,
+      "field": "structuralValid",
+      "name": "zero target",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x0000000000000000000000000000000000000000",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": true
+    },
+    "s3_deliverable": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "empty deliverable",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": "EXECUTE"
+    },
+    "s3_evidence": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "empty evidence PASS",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": "EXECUTE"
+    },
+    "s3_window": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "validUntil zero PASS",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 0,
+        "verdict": 1
+      },
+      "withoutRule": "HOLD"
+    },
+    "s5_deadline": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "reviewDeadline equals start",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 1798023480,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": "EXECUTE"
+    },
+    "s5_validUntil": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "non-PASS zero-length window",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 2,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 2,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798023480,
+        "verdict": 2
+      },
+      "withoutRule": "BLOCK"
+    },
+    "s7_unspecified": {
+      "context": {
+        "expectedChainId": 8453,
+        "expectedCriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "expectedDeliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "expectedSubjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "expectedTargetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "now": 1798023600,
+        "policy": {
+          "requireIndependentForAction": true
+        },
+        "state": {
+          "consumed": false,
+          "stored": false
+        }
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "PASS unspecified",
+      "receipt": {
+        "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+        "client": "0x1000000000000000000000000000000000000001",
+        "criteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+        "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+        "escalationURI": "",
+        "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "evidenceRoot": "0x565d143eeb0e81fb35514bd969f923f4045d5cddd302f18c206d2b776f1c9521",
+        "independence": 0,
+        "observedAt": 1798023480,
+        "provider": "0x2000000000000000000000000000000000000002",
+        "reasonCode": 1,
+        "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+        "reviewDeadline": 0,
+        "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+        "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "validUntil": 1798024200,
+        "verdict": 1
+      },
+      "withoutRule": "HOLD"
+    }
+  },
+  "domain": {
+    "chainId": 8453,
+    "name": "VerifiableAbstention",
+    "verifyingContract": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+    "version": "1"
+  },
+  "scope": "Unsigned model inputs. Implicit signer equals evaluator. Disclosure gate only.",
+  "source": "pair/v2.json receipt.message"
+}

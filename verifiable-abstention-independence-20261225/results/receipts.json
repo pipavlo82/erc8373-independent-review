@@ -1,0 +1,97 @@
+{
+  "pins": {
+    "receiptosVerify": "6271cbc93fcc2f639f0e6d9b53e55ea6804b4ba1",
+    "standaloneRvr": "0c3bdc274c3463a8757bbca8bcc192ccc10d1f67",
+    "adapterSha256": "03505efc8ee993f118fad2c71f706870d25de0da61a393a1f18f7b310bded235",
+    "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+  },
+  "file": "pair/results.json",
+  "operation": "SHA256_EQUALS",
+  "expected": "9231822f48b937e7ec096e47eb3db2f79dae91c8520efc36d389788b7c06b277",
+  "cases": {
+    "asPublished": {
+      "originalReceipt": {
+        "claimDigest": "4b82efe187dae7282d0915f7d2fe8eb4006d5af344c5f413d4556b8fa3c8ff09",
+        "evidenceSetDigest": "0fdc6793622466546498957328fc2429e1630e5d2a47d2366f726a767b5bec57",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "1e407d2eec6e4457d0c5594dc8a15c8e0c73e4c7e07a9b335a8480ebdd4abaad"
+      },
+      "status": "VERIFIED",
+      "nativeResult": {
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match",
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "canonicalResultDigest": "1e407d2eec6e4457d0c5594dc8a15c8e0c73e4c7e07a9b335a8480ebdd4abaad"
+      },
+      "observed": "9231822f48b937e7ec096e47eb3db2f79dae91c8520efc36d389788b7c06b277",
+      "matchingNativeOutputs": true
+    },
+    "changedBytesOwnBundle": {
+      "originalReceipt": {
+        "claimDigest": "4b82efe187dae7282d0915f7d2fe8eb4006d5af344c5f413d4556b8fa3c8ff09",
+        "evidenceSetDigest": "5c7924b0a827c6df7a8c681535b86cdc197734f3bb72ff64caa89ae1b419f5a7",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+        "outcome": "REFUTED",
+        "reasonCode": "rvr.v0.digest_mismatch",
+        "resultDigest": "51da3d3268d58cb4ef3e82abd6a2f410db3ebd697efc3f3565638c3d8c74d83e"
+      },
+      "status": "CONTRADICTED",
+      "nativeResult": {
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch",
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "canonicalResultDigest": "51da3d3268d58cb4ef3e82abd6a2f410db3ebd697efc3f3565638c3d8c74d83e"
+      },
+      "observed": "ed69e116c33908e03285ea8f993760420c8b717ff764b3e613efbd671728200e",
+      "matchingNativeOutputs": true
+    },
+    "unavailableOwnBundle": {
+      "originalReceipt": {
+        "claimDigest": "4b82efe187dae7282d0915f7d2fe8eb4006d5af344c5f413d4556b8fa3c8ff09",
+        "evidenceSetDigest": "ea30b92db576f7b985ef180f61f98a8a61b0bc162c5b42eb473cf8ec8f62c0a6",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+        "outcome": "UNVERIFIABLE",
+        "reasonCode": "rvr.v0.required_evidence_unavailable",
+        "resultDigest": "853f96517f0142e95a212a1972936f6864c4446ec80e12eb227979fe4ffc6e70"
+      },
+      "status": "INSUFFICIENT_EVIDENCE",
+      "nativeResult": {
+        "verificationOutcome": "UNVERIFIABLE",
+        "verificationReasonCode": "rvr.v0.required_evidence_unavailable",
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "canonicalResultDigest": "853f96517f0142e95a212a1972936f6864c4446ec80e12eb227979fe4ffc6e70"
+      },
+      "observed": null,
+      "matchingNativeOutputs": true
+    },
+    "changedBytesOriginalBundle": {
+      "originalReceipt": {
+        "claimDigest": "4b82efe187dae7282d0915f7d2fe8eb4006d5af344c5f413d4556b8fa3c8ff09",
+        "evidenceSetDigest": "0fdc6793622466546498957328fc2429e1630e5d2a47d2366f726a767b5bec57",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "1e407d2eec6e4457d0c5594dc8a15c8e0c73e4c7e07a9b335a8480ebdd4abaad"
+      },
+      "status": "CONTRADICTED",
+      "nativeResult": {
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch",
+        "recomputationStatus": "DIVERGED",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "evaluationPerformed": true,
+        "canonicalResultDigest": "51da3d3268d58cb4ef3e82abd6a2f410db3ebd697efc3f3565638c3d8c74d83e"
+      },
+      "observed": "ed69e116c33908e03285ea8f993760420c8b717ff764b3e613efbd671728200e",
+      "matchingNativeOutputs": true
+    }
+  }
+}

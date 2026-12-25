@@ -1,0 +1,28 @@
+{
+  "evm": "cancun",
+  "forge": "forge Version: 1.7.1",
+  "solc": "0.8.24+commit.e11b9ed9",
+  "sourceFiles": {
+    "IVerifiableAbstention.sol": "600961cb9fc61a8f82cc01cde0242d3df9c089a113a8dba29917f495ae34281b",
+    "ReferenceVerdictRegistry.sol": "fcac33df4cd8bdc19ad5253b388aeefb14430c6ad887facdc1ee4aa40d21a51a"
+  },
+  "tests": [
+    "testAllSourceDigests",
+    "testAtExpiry",
+    "testAtStart",
+    "testBeforeStart",
+    "testConsumedDifferentAttempt",
+    "testContractWallet",
+    "testExactPairRegistryOnly",
+    "testExactRetryAfterExpiry",
+    "testLastSecond",
+    "testRecheckAtUse",
+    "testSelfReportPolicy",
+    "testStructuralChecks",
+    "testWindowShape",
+    "testWrongSignerAndSignatureFormat",
+    "testWrongSignerSameDigest"
+  ],
+  "version": "v1",
+  "zipSha256": "b57ba3272e1b4ff14ed47af4bb43ab1cf5cce9e620910b2b5a43bf0932aa9db4"
+}

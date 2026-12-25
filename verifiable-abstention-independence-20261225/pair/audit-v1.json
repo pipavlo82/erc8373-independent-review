@@ -1,0 +1,194 @@
+{
+  "V01": {
+    "attestation_present": false,
+    "declared_signer_present": true,
+    "disposition_expected": "EXECUTE",
+    "quality_signal_expected": true,
+    "requireIndependentForAction": true,
+    "signature_present": false
+  },
+  "adaptation_changed_evaluator_only": true,
+  "domain_separator": "0xe1e2132722488db39ffae7aea47d6805767d3f8fe0d17f8c9985510fb2503959",
+  "draft": "1.0.0-draft",
+  "draft_sha256": "7dbc7e32faae5ab0b00d1ad9e0e031f0abfab1f1cace78525a7854605c1f00a4",
+  "manifest_entries": 7,
+  "manifest_sha256": "6bfcce7cfc4ea85d149f76cc05ded04da8a4b3f8924f9900c8d9a02bebc80330",
+  "type_hash": "0xebdeb6cc4c5b7a889499990fe8a4c28c19ec36b10149bdbdaa89ef39bae6570d",
+  "vectors": [
+    {
+      "id": "V01",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0xe5d3b7a2f4277fb72ce080bc71822a581d4ba99482695ed3df9ab32e2b800250",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V02",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0x51e5f0802f753102f5b18e32499fca167d78b540fabd84e24c4460a55ee35615",
+        "fresh": true,
+        "isIndependent": false,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V03",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0xa5a20f230e0d837c67bfc99990bd05543de1ec70b0b1fc9422c034f1fdf51100",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V04",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0xa40c0806bbfa800df673f26e9d4e53de57bf8567b08d29cd181df82ef5c92359",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V05",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0x75d5d0de366be5ca49daa2f7a183233379c47b577c920ee73820c33d954ae96e",
+        "fresh": false,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V06",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0x2a6936ca5d85c60da875393a38f50b750d5d5ecf90c475f3d6f37a355826bc99",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V07",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0x0f35fc80ab9efa152487b936149029d3afcd41cf483e23e1c307966aabbf43c3",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V08",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0xe5d3b7a2f4277fb72ce080bc71822a581d4ba99482695ed3df9ab32e2b800250",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V09",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": true,
+        "digest": "0x89cbf6c66af0e7c7d44ed5602084583f11d79cc43c65d076beae8eb5bb9fa625",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    },
+    {
+      "id": "V10",
+      "matches": {
+        "bindingValid": true,
+        "digest": true,
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      },
+      "recomputed": {
+        "bindingValid": false,
+        "digest": "0xe5d3b7a2f4277fb72ce080bc71822a581d4ba99482695ed3df9ab32e2b800250",
+        "fresh": true,
+        "isIndependent": true,
+        "structuralValid": true
+      }
+    }
+  ],
+  "vectors_checked": 10,
+  "vectors_sha256": "c4154dc2e988dad30b59ef7b76a47b95579b864b324e5b8339f8287e15f2ad2c",
+  "version": "v1",
+  "zip_bytes": 32778,
+  "zip_sha256": "b57ba3272e1b4ff14ed47af4bb43ab1cf5cce9e620910b2b5a43bf0932aa9db4"
+}

@@ -1,0 +1,87 @@
+{
+  "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+  "pairs": {
+    "v1": {
+      "A": {
+        "address_distinct": true,
+        "attester_signature_valid": null,
+        "evaluation_time": 1798023600,
+        "policy_sha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "reason": "NO_ATTESTATION",
+        "receipt_digest": "0xbbfe0e2f86aaf4ca6839332734e7361249d9ad5cd6f1d548f1ae0a7555ffabf9",
+        "result": "NOT_ESTABLISHED",
+        "signature_valid": true,
+        "signed_receipt_sha256": "8c720ae04221266f3968d869416ad21e07658a799019d19e304558726367ec23"
+      },
+      "B": {
+        "address_distinct": true,
+        "attester_signature_valid": true,
+        "evaluation_time": 1798023600,
+        "policy_sha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "reason": "ATTESTED",
+        "receipt_digest": "0xbbfe0e2f86aaf4ca6839332734e7361249d9ad5cd6f1d548f1ae0a7555ffabf9",
+        "result": "SATISFIED",
+        "signature_valid": true,
+        "signed_receipt_sha256": "8c720ae04221266f3968d869416ad21e07658a799019d19e304558726367ec23"
+      },
+      "signed_controls": {
+        "client_controls": "CONTROL_CLAIM",
+        "evaluator_self_attests": "ATTESTER",
+        "expired": "ATTESTATION_WINDOW",
+        "future": "ATTESTATION_WINDOW",
+        "provider_controls": "CONTROL_CLAIM",
+        "self_reported": "DISCLOSURE",
+        "stale": "RECEIPT_WINDOW",
+        "untrusted": "ATTESTER",
+        "wrong_binding": "BINDING",
+        "wrong_evaluator": "EVALUATOR",
+        "wrong_job": "SUBJECT",
+        "wrong_policy": "POLICY",
+        "wrong_receipt": "RECEIPT"
+      },
+      "type_hash": "0xebdeb6cc4c5b7a889499990fe8a4c28c19ec36b10149bdbdaa89ef39bae6570d"
+    },
+    "v2": {
+      "A": {
+        "address_distinct": true,
+        "attester_signature_valid": null,
+        "evaluation_time": 1798023600,
+        "policy_sha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "reason": "NO_ATTESTATION",
+        "receipt_digest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be",
+        "result": "NOT_ESTABLISHED",
+        "signature_valid": true,
+        "signed_receipt_sha256": "3701a9b83fc51c615f60be6d9df0a73f46766b4858c7ecafbf05d29ad0c00f8a"
+      },
+      "B": {
+        "address_distinct": true,
+        "attester_signature_valid": true,
+        "evaluation_time": 1798023600,
+        "policy_sha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "reason": "ATTESTED",
+        "receipt_digest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be",
+        "result": "SATISFIED",
+        "signature_valid": true,
+        "signed_receipt_sha256": "3701a9b83fc51c615f60be6d9df0a73f46766b4858c7ecafbf05d29ad0c00f8a"
+      },
+      "signed_controls": {
+        "client_controls": "CONTROL_CLAIM",
+        "evaluator_self_attests": "ATTESTER",
+        "expired": "ATTESTATION_WINDOW",
+        "future": "ATTESTATION_WINDOW",
+        "provider_controls": "CONTROL_CLAIM",
+        "self_reported": "DISCLOSURE",
+        "stale": "RECEIPT_WINDOW",
+        "untrusted": "ATTESTER",
+        "wrong_binding": "BINDING",
+        "wrong_evaluator": "EVALUATOR",
+        "wrong_job": "SUBJECT",
+        "wrong_policy": "POLICY",
+        "wrong_receipt": "RECEIPT"
+      },
+      "type_hash": "0xb63ce326116ae2433be180da4359ed10402eb1df680d332553f96e63c816ea86"
+    }
+  },
+  "policy": "independence-check/1",
+  "trusted_attester": "0xf6b21db32d696624db30361313460f9130103261"
+}

@@ -1,0 +1,178 @@
+{
+  "ethers": "6.16.0",
+  "policy": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+  "v1": {
+    "a": {
+      "digest": "0xbbfe0e2f86aaf4ca6839332734e7361249d9ad5cd6f1d548f1ae0a7555ffabf9",
+      "signer": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+      "confirm": null,
+      "reason": "NO_ATTESTATION",
+      "result": "NOT_ESTABLISHED"
+    },
+    "b": {
+      "digest": "0xbbfe0e2f86aaf4ca6839332734e7361249d9ad5cd6f1d548f1ae0a7555ffabf9",
+      "signer": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+      "confirm": {
+        "digest": "0xcbbcc009545b2dc3c965f7865d3531c245472980ffb12e7f5c887fee2a6f323e",
+        "signer": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "reason": "ATTESTED",
+      "result": "SATISFIED"
+    },
+    "checks": {
+      "client_controls": {
+        "reason": "CONTROL_CLAIM",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "evaluator_self_attests": {
+        "reason": "ATTESTER",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc"
+      },
+      "expired": {
+        "reason": "ATTESTATION_WINDOW",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "future": {
+        "reason": "ATTESTATION_WINDOW",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "provider_controls": {
+        "reason": "CONTROL_CLAIM",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "self_reported": {
+        "reason": "DISCLOSURE",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "stale": {
+        "reason": "RECEIPT_WINDOW",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "untrusted": {
+        "reason": "ATTESTER",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0x44dd7e9a73cc981a19424a2a9c0a01ce309c07be"
+      },
+      "wrong_binding": {
+        "reason": "BINDING",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_evaluator": {
+        "reason": "EVALUATOR",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_job": {
+        "reason": "SUBJECT",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_policy": {
+        "reason": "POLICY",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_receipt": {
+        "reason": "RECEIPT",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      }
+    },
+    "crossVersionConfirmation": "RECEIPT"
+  },
+  "v2": {
+    "a": {
+      "digest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be",
+      "signer": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+      "confirm": null,
+      "reason": "NO_ATTESTATION",
+      "result": "NOT_ESTABLISHED"
+    },
+    "b": {
+      "digest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be",
+      "signer": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+      "confirm": {
+        "digest": "0xa75538819cbe24d14aa85e170bbe12911668aebdf6e3dcfc19f08b2537010b79",
+        "signer": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "reason": "ATTESTED",
+      "result": "SATISFIED"
+    },
+    "checks": {
+      "client_controls": {
+        "reason": "CONTROL_CLAIM",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "evaluator_self_attests": {
+        "reason": "ATTESTER",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc"
+      },
+      "expired": {
+        "reason": "ATTESTATION_WINDOW",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "future": {
+        "reason": "ATTESTATION_WINDOW",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "provider_controls": {
+        "reason": "CONTROL_CLAIM",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "self_reported": {
+        "reason": "DISCLOSURE",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "stale": {
+        "reason": "RECEIPT_WINDOW",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "untrusted": {
+        "reason": "ATTESTER",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0x44dd7e9a73cc981a19424a2a9c0a01ce309c07be"
+      },
+      "wrong_binding": {
+        "reason": "BINDING",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_evaluator": {
+        "reason": "EVALUATOR",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_job": {
+        "reason": "SUBJECT",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_policy": {
+        "reason": "POLICY",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      },
+      "wrong_receipt": {
+        "reason": "RECEIPT",
+        "receiptSigner": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+        "confirmationSigner": "0xf6b21db32d696624db30361313460f9130103261"
+      }
+    },
+    "crossVersionConfirmation": "RECEIPT"
+  }
+}

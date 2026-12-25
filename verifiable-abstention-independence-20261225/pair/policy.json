@@ -1,0 +1,33 @@
+{
+  "binding": {
+    "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+    "client": "0x1000000000000000000000000000000000000001",
+    "deliverableHash": "0x189deb17aeaa5093c5be5d4652bd928f9e6ba24472605f67e1ad8cdd4ad47ec2",
+    "evaluator": "0xaa41acbe99564a495ca0ae115e61683dfa5fb1fc",
+    "provider": "0x2000000000000000000000000000000000000002",
+    "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3",
+    "subjectId": "0xece260aeb29fd3b8be2eba651a09c46041b1cd7236854286c742b4100e925700",
+    "targetContract": "0x5fbdb2315678afecb367f032d93f642f64180aa3"
+  },
+  "confirmationDomain": {
+    "chainId": 8453,
+    "name": "SyntheticControlAttestation",
+    "verifyingContract": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+    "version": "1"
+  },
+  "domain": {
+    "chainId": 8453,
+    "name": "VerifiableAbstention",
+    "verifyingContract": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+    "version": "1"
+  },
+  "id": "independence-check/1",
+  "missingEvidence": "NOT_ESTABLISHED",
+  "now": 1798023600,
+  "rule": "For the fixed fresh PASS require a valid evaluator signature, distinct nonzero evaluator, INDEPENDENT disclosure and separate trusted signature confirming neither party controls the evaluator for this action.",
+  "scope": "Offline synthetic consumer check. No execution or settlement.",
+  "statement": "The evaluator for this job is controlled by neither the client nor the provider.",
+  "trustedAttester": "0xf6b21db32d696624db30361313460f9130103261",
+  "v2CriteriaHash": "0x96a042c135c7e30d057211a6a456b1de5c197aa4c6dee476fecbf70d4266ffec",
+  "window": "validFrom <= now < validUntil"
+}

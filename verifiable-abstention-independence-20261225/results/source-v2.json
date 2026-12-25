@@ -1,0 +1,780 @@
+{
+  "additionalAttestationRequiredButAbsent": {
+    "V01": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+      "effectiveVerdict": "PASS",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    }
+  },
+  "addressDisclosureProjection": {
+    "V01": {
+      "actionAllowed": true,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": true,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "EXECUTE",
+      "effectiveReasonCode": "OK",
+      "effectiveVerdict": "PASS",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V02": {
+      "actionAllowed": true,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x24edf909c5f9558d4c4c45cd17941931b79d1c8ab22d2345c518d533e5110fd2",
+      "disposition": "EXECUTE",
+      "effectiveReasonCode": "OK",
+      "effectiveVerdict": "PASS",
+      "fresh": true,
+      "isIndependent": false,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V03": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x083a5e7c13d808d7f84aa56e289b94dd819a65f3794e24e53dd236ca23eaaf04",
+      "disposition": "BLOCK",
+      "effectiveReasonCode": "MISMATCH",
+      "effectiveVerdict": "FAIL",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V04": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0xa438540a2f86acf07daae8d48ef4df3a9a224b7549f8fff3a7e5fba1afa65ec5",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "EVIDENCE_MISSING",
+      "effectiveVerdict": "UNKNOWN",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V05": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0xd99ca910eda97139a105dae248a9714fe345845ecd77aa753d36889d9bd76b87",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "EXPIRED",
+      "effectiveVerdict": "STALE",
+      "fresh": false,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V06": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x1efe532a66cf6b1bb7b796517d69e2b9554d035c4165270f63a46f23bbc7e173",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "CONFLICT_OF_INTEREST",
+      "effectiveVerdict": "ABSTAIN",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V07": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x76e3d7e92b284b012d30ccf70819ba90ab353c6413efe0f53004a72ce0b9ec9a",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "AWAITING_REVIEW",
+      "effectiveVerdict": "HOLD",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V08": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "ALREADY_CONSUMED",
+      "effectiveReasonCode": "OK",
+      "effectiveVerdict": "PASS",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V09": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x8fe5bb82cbd215573106bfd555abdc0c328320c25e9cfd8a480393c207f39625",
+      "disposition": "REJECT",
+      "effectiveReasonCode": null,
+      "effectiveVerdict": null,
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": true,
+      "structuralValid": true
+    },
+    "V10": {
+      "actionAllowed": false,
+      "bindingValid": false,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "REJECT",
+      "effectiveReasonCode": null,
+      "effectiveVerdict": null,
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V11": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0xe3f5dc5b8222450bd166701fe0f9bcc4867f93699140da04ddcf3edab4a06aa3",
+      "disposition": "BLOCK",
+      "effectiveReasonCode": "MISMATCH",
+      "effectiveVerdict": "FAIL",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V12": {
+      "actionAllowed": false,
+      "bindingValid": false,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "REJECT",
+      "effectiveReasonCode": null,
+      "effectiveVerdict": null,
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V13": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x8fe5bb82cbd215573106bfd555abdc0c328320c25e9cfd8a480393c207f39625",
+      "disposition": "REJECT",
+      "effectiveReasonCode": null,
+      "effectiveVerdict": null,
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": true,
+      "structuralValid": true
+    },
+    "V14": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x7d57a6e5c9d6f3111fd7c102123b73b07f1af163877b163c11bd58490a050630",
+      "disposition": "REJECT",
+      "effectiveReasonCode": null,
+      "effectiveVerdict": null,
+      "fresh": true,
+      "isIndependent": false,
+      "recordConflict": false,
+      "structuralValid": false
+    },
+    "V15": {
+      "actionAllowed": true,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0xf5a8fe063baad5576f1212cb168d97f431846331b5294ffc76234f5ad7070b07",
+      "disposition": "EXECUTE",
+      "effectiveReasonCode": "OK",
+      "effectiveVerdict": "PASS",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V16": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x28d0852eaf400c72401870ed111d950a70999df20ce53e81e803b9e66d60d2cd",
+      "disposition": "REJECT",
+      "effectiveReasonCode": null,
+      "effectiveVerdict": null,
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": false
+    },
+    "V17": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "NOT_YET_OBSERVED",
+      "effectiveVerdict": "UNKNOWN",
+      "fresh": false,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "V18": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0xa5629ab5c8c08bd614a5fe2ccb4504cdc547280d88a7754d2a780b46333ed394",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "CONFLICT_OF_INTEREST",
+      "effectiveVerdict": "ABSTAIN",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    }
+  },
+  "extraWitnesses": {
+    "f_expired": "expiry exclusive",
+    "f_now_before_observed": "one second early",
+    "s2_evaluator": "zero evaluator",
+    "s2_target": "zero target",
+    "s3_deliverable": "empty deliverable",
+    "s3_evidence": "empty evidence PASS",
+    "s3_window": "validUntil zero PASS",
+    "s5_deadline": "reviewDeadline equals start",
+    "s5_validUntil": "non-PASS zero-length window",
+    "s7_unspecified": "PASS unspecified"
+  },
+  "pairedV11": {
+    "missingAttestation": {
+      "actionAllowed": false,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": false,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "HOLD",
+      "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+      "effectiveVerdict": "PASS",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    },
+    "sameAsV01": true,
+    "tableProjection": {
+      "actionAllowed": true,
+      "bindingValid": true,
+      "countsAsIndependentQualitySignal": true,
+      "digest": "0x3f66192ecf34ec308dc53c715d66698b093a93c742a052e7b87df9ed27f85d6f",
+      "disposition": "EXECUTE",
+      "effectiveReasonCode": "OK",
+      "effectiveVerdict": "PASS",
+      "fresh": true,
+      "isIndependent": true,
+      "recordConflict": false,
+      "structuralValid": true
+    }
+  },
+  "printedDigestPrefixes": {
+    "V01": "0x3f66192ecf34ec30",
+    "V02": "0x24edf909c5f9558d",
+    "V03": "0x083a5e7c13d808d7",
+    "V04": "0xa438540a2f86acf0",
+    "V05": "0xd99ca910eda97139",
+    "V06": "0x1efe532a66cf6b1b",
+    "V07": "0x76e3d7e92b284b01",
+    "V08": "0x3f66192ecf34ec30",
+    "V09": "0x8fe5bb82cbd21557",
+    "V10": "0x3f66192ecf34ec30",
+    "V11": "0xe3f5dc5b8222450b",
+    "V12": "0x3f66192ecf34ec30",
+    "V13": "0x8fe5bb82cbd21557",
+    "V14": "0x7d57a6e5c9d6f311",
+    "V15": "0xf5a8fe063baad557",
+    "V16": "0x28d0852eaf400c72",
+    "V17": "0x3f66192ecf34ec30",
+    "V18": "0xa5629ab5c8c08bd6"
+  },
+  "projectionFields": [
+    "digest",
+    "structuralValid",
+    "bindingValid",
+    "isIndependent",
+    "fresh",
+    "effectiveVerdict",
+    "effectiveReasonCode",
+    "disposition",
+    "actionAllowed",
+    "countsAsIndependentQualitySignal"
+  ],
+  "sensitivity": {
+    "b_chain": {
+      "additional": {
+        "different chain": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V10.chainId": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "rule": "chain binding"
+    },
+    "b_criteriaHash": {
+      "additional": {
+        "HOLD at nonzero expectation": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ],
+        "UNKNOWN at nonzero expectation": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ],
+        "different CriteriaHash": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V12": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "rule": "criteriaHash binding"
+    },
+    "b_deliverableHash": {
+      "additional": {
+        "different DeliverableHash": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V10.deliverableHash": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "rule": "deliverableHash binding"
+    },
+    "b_subjectId": {
+      "additional": {
+        "different SubjectId": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V10.subjectId": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "rule": "subjectId binding"
+    },
+    "b_targetContract": {
+      "additional": {
+        "different TargetContract": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V10.targetContract": [
+          "bindingValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "rule": "targetContract binding"
+    },
+    "f_expired": {
+      "additional": {
+        "after expiry": [
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ],
+        "expiry exclusive": [
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {},
+      "rule": "exclusive expiry"
+    },
+    "f_first_seen": {
+      "additional": {
+        "first seen early": [
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V17": [
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "rule": "first seen"
+    },
+    "f_now_before_observed": {
+      "additional": {
+        "one second early": [
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {},
+      "rule": "observation start"
+    },
+    "i_conflict": {
+      "additional": {
+        "conflicting attempt": [
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "recordConflict"
+        ]
+      },
+      "original": {
+        "V09": [
+          "recordConflict"
+        ],
+        "V13": [
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "recordConflict"
+        ]
+      },
+      "rule": "record conflict"
+    },
+    "i_consumed": {
+      "additional": {
+        "consumed retry": [
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V08": [
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "rule": "consume once"
+    },
+    "p_independence": {
+      "additional": {
+        "self report under strict policy": [
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed"
+        ]
+      },
+      "original": {
+        "V02.alternate": [
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed"
+        ],
+        "V15.alternate": [
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed"
+        ]
+      },
+      "rule": "disclosure gate"
+    },
+    "s2_evaluator": {
+      "additional": {
+        "zero evaluator": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ]
+      },
+      "original": {},
+      "rule": "evaluator"
+    },
+    "s2_target": {
+      "additional": {
+        "zero target": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {},
+      "rule": "target"
+    },
+    "s3_deliverable": {
+      "additional": {
+        "empty deliverable": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {},
+      "rule": "deliverable"
+    },
+    "s3_evidence": {
+      "additional": {
+        "empty evidence FAIL": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ],
+        "empty evidence PASS": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {},
+      "rule": "evidence"
+    },
+    "s3_window": {
+      "additional": {
+        "validUntil zero PASS": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ]
+      },
+      "original": {},
+      "rule": "PASS window"
+    },
+    "s4_criteria": {
+      "additional": {
+        "criteria required ABSTAIN": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ],
+        "criteria required FAIL": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ],
+        "criteria required PASS": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {
+        "V16": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ]
+      },
+      "rule": "criteria required"
+    },
+    "s5_deadline": {
+      "additional": {
+        "reviewDeadline equals start": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed",
+          "countsAsIndependentQualitySignal"
+        ]
+      },
+      "original": {},
+      "rule": "deadline ordering"
+    },
+    "s5_validUntil": {
+      "additional": {
+        "non-PASS zero-length window": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ]
+      },
+      "original": {},
+      "rule": "validity ordering"
+    },
+    "s6_independence": {
+      "additional": {
+        "client as evaluator": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed"
+        ],
+        "provider as evaluator": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed"
+        ]
+      },
+      "original": {
+        "V14": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition",
+          "actionAllowed"
+        ]
+      },
+      "rule": "party disclosure"
+    },
+    "s7_unspecified": {
+      "additional": {
+        "PASS unspecified": [
+          "structuralValid",
+          "effectiveVerdict",
+          "effectiveReasonCode",
+          "disposition"
+        ]
+      },
+      "original": {},
+      "rule": "PASS disclosure"
+    }
+  },
+  "sha256": "a3e4debb474930d3b352347c921a5a975ce3eeaebf64c770ae604f441908298f",
+  "supplemental": {
+    "V01-at-1798023479": [
+      "UNKNOWN",
+      "NOT_YET_OBSERVED",
+      "HOLD"
+    ],
+    "V01-at-1798023480": [
+      "PASS",
+      "OK",
+      "EXECUTE"
+    ],
+    "V01-at-1798024199": [
+      "PASS",
+      "OK",
+      "EXECUTE"
+    ],
+    "V01-at-1798024200": [
+      "STALE",
+      "EXPIRED",
+      "HOLD"
+    ],
+    "V01-at-1798024201": [
+      "STALE",
+      "EXPIRED",
+      "HOLD"
+    ],
+    "V02-strictDisclosure": "HOLD",
+    "V04-requireCriteriaA": "REJECT",
+    "V07-deadline+0": "HOLD",
+    "V07-deadline+1": "HOLD",
+    "V07-requireCriteriaA": "REJECT",
+    "V15-strictDisclosure": "HOLD",
+    "rebind-chainId": "REJECT",
+    "rebind-deliverableHash": "REJECT",
+    "rebind-subjectId": "REJECT",
+    "rebind-targetContract": "REJECT"
+  },
+  "version": "v2"
+}

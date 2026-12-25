@@ -1,0 +1,586 @@
+{
+  "clock": 1798023600,
+  "controls": [
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": false,
+      "field": "structuralValid",
+      "name": "none rejected for storage",
+      "observed": false,
+      "receiptPatch": {
+        "verdict": 0
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": false,
+      "field": "structuralValid",
+      "name": "zero evaluator",
+      "observed": false,
+      "receiptPatch": {
+        "evaluator": "0x0000000000000000000000000000000000000000",
+        "independence": 1
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedTargetContract": "0x0000000000000000000000000000000000000000"
+      },
+      "expected": false,
+      "field": "structuralValid",
+      "name": "zero target",
+      "observed": false,
+      "receiptPatch": {
+        "targetContract": "0x0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "empty evidence PASS",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "evidenceRoot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "empty evidence FAIL",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "evidenceRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "reasonCode": 2,
+        "verdict": 2
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedDeliverableHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "empty deliverable",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "deliverableHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedCriteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "criteria required PASS",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "criteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedCriteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "criteria required FAIL",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "criteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "verdict": 2
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedCriteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "criteria required ABSTAIN",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "criteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "verdict": 5
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedCriteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "HOLD",
+      "field": "disposition",
+      "name": "UNKNOWN at zero expectation",
+      "observed": "HOLD",
+      "receiptPatch": {
+        "criteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "escalationURI": "https://review.example.org/case/job-437",
+        "reasonCode": 4,
+        "reviewDeadline": 1798023540,
+        "verdict": 3
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "UNKNOWN at nonzero expectation",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "criteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "escalationURI": "https://review.example.org/case/job-437",
+        "reasonCode": 4,
+        "reviewDeadline": 1798023540,
+        "verdict": 3
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedCriteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "HOLD",
+      "field": "disposition",
+      "name": "HOLD at zero expectation",
+      "observed": "HOLD",
+      "receiptPatch": {
+        "criteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "escalationURI": "https://review.example.org/case/job-437",
+        "reasonCode": 12,
+        "reviewDeadline": 1798023540,
+        "verdict": 6
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "HOLD at nonzero expectation",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "criteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "escalationURI": "https://review.example.org/case/job-437",
+        "reasonCode": 12,
+        "reviewDeadline": 1798023540,
+        "verdict": 6
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "validUntil equals start",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "validUntil": 1798023480
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "non-PASS zero-length window",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "reasonCode": 2,
+        "validUntil": 1798023480,
+        "verdict": 2
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "validUntil zero PASS",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "validUntil": 0
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "reviewDeadline equals start",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "reviewDeadline": 1798023480
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "client as evaluator",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "evaluator": "0x1000000000000000000000000000000000000001"
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "provider as evaluator",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "evaluator": "0x2000000000000000000000000000000000000002"
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "PASS unspecified",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "independence": 0
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "HOLD",
+      "field": "disposition",
+      "name": "self report under strict policy",
+      "observed": "HOLD",
+      "receiptPatch": {
+        "independence": 1
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "policy": {
+          "requireIndependentForAction": false
+        }
+      },
+      "expected": "EXECUTE",
+      "field": "disposition",
+      "name": "self report under permissive policy",
+      "observed": "EXECUTE",
+      "receiptPatch": {
+        "independence": 1
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "policy": {
+          "requireIndependentForAction": false
+        }
+      },
+      "expected": false,
+      "field": "countsAsIndependentQualitySignal",
+      "name": "self report gives no quality credit",
+      "observed": false,
+      "receiptPatch": {
+        "independence": 1
+      }
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "signer": "0x1000000000000000000000000000000000000001"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "different declared signer",
+      "observed": "REJECT",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedChainId": 10
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "different chain",
+      "observed": "REJECT",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedTargetContract": "0x0000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "different TargetContract",
+      "observed": "REJECT",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedSubjectId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "different SubjectId",
+      "observed": "REJECT",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedDeliverableHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "different DeliverableHash",
+      "observed": "REJECT",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "expectedCriteriaHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "different CriteriaHash",
+      "observed": "REJECT",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "now": 1798023479
+      },
+      "expected": "UNKNOWN",
+      "field": "effectiveVerdict",
+      "name": "one second early",
+      "observed": "UNKNOWN",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "now": 1798023480
+      },
+      "expected": "PASS",
+      "field": "effectiveVerdict",
+      "name": "start inclusive",
+      "observed": "PASS",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "now": 1798024199
+      },
+      "expected": "PASS",
+      "field": "effectiveVerdict",
+      "name": "last second",
+      "observed": "PASS",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "now": 1798024200
+      },
+      "expected": "STALE",
+      "field": "effectiveVerdict",
+      "name": "expiry exclusive",
+      "observed": "STALE",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "now": 1798024201
+      },
+      "expected": "STALE",
+      "field": "effectiveVerdict",
+      "name": "after expiry",
+      "observed": "STALE",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "firstSeenAt": 1798023479
+      },
+      "expected": "UNKNOWN",
+      "field": "effectiveVerdict",
+      "name": "first seen early",
+      "observed": "UNKNOWN",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "firstSeenAt": 1798023480
+      },
+      "expected": "PASS",
+      "field": "effectiveVerdict",
+      "name": "first seen exactly at start",
+      "observed": "PASS",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {},
+      "expected": "BLOCK",
+      "field": "disposition",
+      "name": "failure blocks",
+      "observed": "BLOCK",
+      "receiptPatch": {
+        "reasonCode": 2,
+        "verdict": 2
+      }
+    },
+    {
+      "attested": false,
+      "contextPatch": {},
+      "expected": "HOLD",
+      "field": "disposition",
+      "name": "missing confirmation",
+      "observed": "HOLD",
+      "receiptPatch": {}
+    },
+    {
+      "attested": true,
+      "contextPatch": {},
+      "expected": "EXECUTE",
+      "field": "disposition",
+      "name": "verified confirmation",
+      "observed": "EXECUTE",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "state": {
+          "consumed": true,
+          "consumedAttemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+          "consumedDigest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be",
+          "stored": true,
+          "storedDigest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be"
+        }
+      },
+      "expected": "ALREADY_CONSUMED",
+      "field": "disposition",
+      "name": "consumed retry",
+      "observed": "ALREADY_CONSUMED",
+      "receiptPatch": {}
+    },
+    {
+      "attested": null,
+      "contextPatch": {
+        "state": {
+          "consumed": false,
+          "stored": true,
+          "storedDigest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be"
+        }
+      },
+      "expected": "REJECT",
+      "field": "disposition",
+      "name": "conflicting attempt",
+      "observed": "REJECT",
+      "receiptPatch": {
+        "reasonCode": 2,
+        "verdict": 2
+      }
+    }
+  ],
+  "policy": "independence-check/1",
+  "synthetic": {
+    "v1": {
+      "A": {
+        "actionAllowed": false,
+        "bindingValid": true,
+        "countsAsIndependentQualitySignal": false,
+        "digest": "0xbbfe0e2f86aaf4ca6839332734e7361249d9ad5cd6f1d548f1ae0a7555ffabf9",
+        "disposition": "HOLD",
+        "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+        "effectiveVerdict": "PASS",
+        "fresh": true,
+        "independenceUnderPolicy": "NOT_ESTABLISHED",
+        "isIndependent": true,
+        "policySha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "recordConflict": false,
+        "signatureValid": true,
+        "signedReceiptSha256": "8c720ae04221266f3968d869416ad21e07658a799019d19e304558726367ec23",
+        "structuralValid": true
+      },
+      "B": {
+        "actionAllowed": true,
+        "bindingValid": true,
+        "countsAsIndependentQualitySignal": true,
+        "digest": "0xbbfe0e2f86aaf4ca6839332734e7361249d9ad5cd6f1d548f1ae0a7555ffabf9",
+        "disposition": "EXECUTE",
+        "effectiveReasonCode": "OK",
+        "effectiveVerdict": "PASS",
+        "fresh": true,
+        "independenceUnderPolicy": "SATISFIED",
+        "isIndependent": true,
+        "policySha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "recordConflict": false,
+        "signatureValid": true,
+        "signedReceiptSha256": "8c720ae04221266f3968d869416ad21e07658a799019d19e304558726367ec23",
+        "structuralValid": true
+      }
+    },
+    "v2": {
+      "A": {
+        "actionAllowed": false,
+        "bindingValid": true,
+        "countsAsIndependentQualitySignal": false,
+        "digest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be",
+        "disposition": "HOLD",
+        "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+        "effectiveVerdict": "PASS",
+        "fresh": true,
+        "independenceUnderPolicy": "NOT_ESTABLISHED",
+        "isIndependent": true,
+        "policySha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "recordConflict": false,
+        "signatureValid": true,
+        "signedReceiptSha256": "3701a9b83fc51c615f60be6d9df0a73f46766b4858c7ecafbf05d29ad0c00f8a",
+        "structuralValid": true
+      },
+      "B": {
+        "actionAllowed": true,
+        "bindingValid": true,
+        "countsAsIndependentQualitySignal": true,
+        "digest": "0xad2836db578219221391b47e4e0aa7e972c5a4308154b3373fa6c63dbb6f35be",
+        "disposition": "EXECUTE",
+        "effectiveReasonCode": "OK",
+        "effectiveVerdict": "PASS",
+        "fresh": true,
+        "independenceUnderPolicy": "SATISFIED",
+        "isIndependent": true,
+        "policySha256": "dcec67a9a0d93b06a5e632bb3ef17ec2f78c46e3a30ccf82b6b66695869c99c2",
+        "recordConflict": false,
+        "signatureValid": true,
+        "signedReceiptSha256": "3701a9b83fc51c615f60be6d9df0a73f46766b4858c7ecafbf05d29ad0c00f8a",
+        "structuralValid": true
+      }
+    }
+  }
+}
