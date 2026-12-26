@@ -1,0 +1,71 @@
+PASS keccak-256 known answer
+PASS signed message is canonical
+SKIPPED ML-DSA-65 signature verifies
+PASS case A uses the signed entry
+PASS A relayed execution of an intent the agent proposed, hash in the earlier field
+PASS report bytes and hash
+PASS B the same execution cited in the last field, naming the token
+PASS C the same execution cited in the last field, naming no token
+PASS D the agent only accepted: another participant proposed and paid
+PASS E coordinator not on the validator's list
+PASS F a contract that is not the named coordinator emits the execution event
+PASS G the transaction executes another intent
+PASS H two recognised coordinators: the event is the other one's
+PASS I execution reported success false
+PASS J transaction reverted
+PASS K transaction of the next day
+PASS L none of the signed wallets is a participant
+PASS M executed at the intent's expiry, which ERC-8001 forbids
+PASS N message version 1: no signed wallet set
+PASS O entry on a chain the verifier did not read
+PASS P transaction not found
+PASS Q transaction not final yet
+PASS R intent not available
+PASS S an intent that does not hash to the entry's intentHash is no evidence
+PASS T one participant's acceptance was not found
+PASS U an acceptance later in the block than the execution does not count
+PASS V an acceptance emitted by another contract does not count
+PASS W payload not available
+PASS X a payload that does not hash to payloadHash is not read
+PASS Y no reader listed for this coordinator, type and version
+PASS Z payload data that is not a payment
+PASS AA executed, but the payment is not in the transaction
+PASS AB the payment's Transfer comes from another token
+PASS AC two identical transfers, one consented
+PASS AD two consented payments of the same terms in one transaction
+PASS AE another execution in the transaction cannot be read
+PASS AF two entries for one execution
+PASS AG malformed entries; other kinds are skipped
+PASS AH reason order: wallet set before chain
+PASS AI reason order: chain before coordinator
+PASS AJ reason order: coordinator before transaction
+PASS AK reason order: finality before a revert
+PASS AL reason order: party before expiry, expiry before acceptances
+PASS AM reason order: expiry before acceptances
+PASS AN a payment of zero is not read
+PASS AO a payment with a further word is not read
+PASS AP an address word with other high bytes is not read
+PASS AQ a format listed for another version is not used
+PASS AR a format listed for another type is not used
+PASS AS one matching transfer, but another execution cannot be read
+PASS AT an unlisted contract's execution event does not make the payment ambiguous
+PASS AU a failed execution of another intent does not make the payment ambiguous
+PASS AV the proposer's acceptance is its proposal
+PASS AW a proposal is not the acceptance of the other participant
+PASS AX a proposal that names someone else as proposer is nobody's acceptance
+PASS AY a proposal event of another contract does not count
+PASS AZ a proposal event after the execution does not count
+PASS BA a proposal of another intent does not count
+PASS BB payloadHash form abi
+PASS BC payloadHash form abi-hashed
+PASS BD payloadHash form eip712
+PASS BE payloadHash form abi, but the coordinator is listed with eip712
+PASS BF payloadHash form abi-hashed, but the coordinator is listed with abi
+PASS BG payloadHash form eip712, but the coordinator is listed with abi-hashed
+PASS BH a coordinator listed without a payloadHash form
+PASS BI a payloadHash form this profile does not define
+PASS BJ each execution in the transaction is read in its own coordinator's form
+PASS BK a reader this program does not have
+PASS BL an intent with checksummed addresses is not in the required form
+PASS BM an intent with a number in hex is not in the required form
+69/69 pass, 1 skipped

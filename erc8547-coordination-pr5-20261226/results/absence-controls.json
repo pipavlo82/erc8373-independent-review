@@ -1,0 +1,922 @@
+[
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "A",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "B",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "C",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "D",
+    "changed_vs_intact": true,
+    "key": "0xea8f9bf49488cc93c5b7c638d58c07b3720eef6f1141b5a0a7670c04158d153d"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "coordinator_not_recognised"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "E",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_executed"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "F",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_executed"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "G",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_executed"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "H",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "execution_failed"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "I",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "reverted"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "J",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "block_outside_day"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "K",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "L",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "M",
+    "changed_vs_intact": true,
+    "key": "0x6df20eca1128b8163eb57fcf71d0663f74240a6607696c4ce6182ae0fe98c905"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "no_signed_wallet_set"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "N",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "chain_not_read"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "O",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "transaction_not_found"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "P",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "not_final"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "Q",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "S",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "T",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "U",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "V",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "W",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "X",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "Y",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "Z",
+    "changed_vs_intact": true,
+    "key": "0xfb54b6561377cedaf85c681ebc7d1ae86a0de2881564a7e52738480fe2c6eeea"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AA",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AB",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AC",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      },
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 1,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "ambiguous",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AD",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "ambiguous",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      },
+      {
+        "entry": 1,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AD",
+    "changed_vs_intact": true,
+    "key": "0xed61642666b22b20a227687111a8c1004f739e3a9f4f5e38fc15c1183b2a1962"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AE",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      },
+      {
+        "entry": 1,
+        "outcome": "unknown",
+        "reason": "intent_not_available",
+        "sameAs": 0
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AF",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 1,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 2,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 3,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 4,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 6,
+        "outcome": "malformed"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "AG",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "no_signed_wallet_set"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "AH",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "chain_not_read"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "AI",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "coordinator_not_recognised"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "AJ",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "not_final"
+      }
+    ],
+    "base_error_on_null": false,
+    "case": "AK",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AL",
+    "changed_vs_intact": true,
+    "key": "0x6df20eca1128b8163eb57fcf71d0663f74240a6607696c4ce6182ae0fe98c905"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AM",
+    "changed_vs_intact": true,
+    "key": "0x6df20eca1128b8163eb57fcf71d0663f74240a6607696c4ce6182ae0fe98c905"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AN",
+    "changed_vs_intact": true,
+    "key": "0x9ecc12ae08ce469298547a9106d554aaf8bc606c837019d4cc3b0eda652caf84"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AO",
+    "changed_vs_intact": true,
+    "key": "0x1818b78b5723f7184255be983015ee29d698a4dab6a79c3f4b3e2267c71bf8a5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AP",
+    "changed_vs_intact": true,
+    "key": "0x1df51c4fbc1fb3cd294dee95e42dfb3bff4368908dc0cb1100d4814b5123b4d8"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AQ",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AR",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AS",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AT",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AU",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AV",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AW",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AX",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AY",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "AZ",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BA",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BB",
+    "changed_vs_intact": true,
+    "key": "0x037d0ec37ec3b04451024cb4c53a81d9f4ccce72a2652f71832d12e16b1ee3af"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BC",
+    "changed_vs_intact": true,
+    "key": "0x285c1664f28f9227bbedb94c43f629ced621a172346e075141e7a673aed3aaeb"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BD",
+    "changed_vs_intact": true,
+    "key": "0x0caab4c16909e893cf8bfca7eafdf7f59159294c172f3ce0ad8ff7daea73a335"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BE",
+    "changed_vs_intact": true,
+    "key": "0x037d0ec37ec3b04451024cb4c53a81d9f4ccce72a2652f71832d12e16b1ee3af"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BF",
+    "changed_vs_intact": true,
+    "key": "0x285c1664f28f9227bbedb94c43f629ced621a172346e075141e7a673aed3aaeb"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BG",
+    "changed_vs_intact": true,
+    "key": "0x0caab4c16909e893cf8bfca7eafdf7f59159294c172f3ce0ad8ff7daea73a335"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BH",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BI",
+    "changed_vs_intact": true,
+    "key": "0x285c1664f28f9227bbedb94c43f629ced621a172346e075141e7a673aed3aaeb"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BJ",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "ambiguous",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BJ",
+    "changed_vs_intact": true,
+    "key": "0x4b4be608dbc3e15e1988db290c6c003144ee56b4929df3603eb3b37c1d22b9a8"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BK",
+    "changed_vs_intact": true,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BL",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  },
+  {
+    "absent": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "base_error_on_null": true,
+    "case": "BM",
+    "changed_vs_intact": false,
+    "key": "0x23674fbb9f423c6d955e59e1aef2784c79cc7fdd1def4a9e0067b09fa31c9df5"
+  }
+]

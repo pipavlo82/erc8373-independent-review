@@ -1,0 +1,792 @@
+{
+  "A_report_keccak": "0x69cfb67a5d5f318113a50282203c750de07693779baa4613fdc6d416c018abd3",
+  "base_report_message_hash": "0x2d16046181ecab9b87b515c6bbb6a3c042625b3574b71816a1e2b9b90fb45c1c",
+  "base_saved_outcomes": {
+    "confirmed": 6,
+    "refuted": 1
+  },
+  "distinct_keys": 1,
+  "distinct_signatures": 10,
+  "distinct_tuples": 10,
+  "inventory": {
+    "anchor-root-vectors.json": [
+      {
+        "bytes": 8,
+        "field": "/attestations/0/signature",
+        "sha256": "d92c16d6e22d3808bf7f8c54aa94110f47edc5844d87a6ec5dac1c4c9707f363"
+      },
+      {
+        "bytes": 8,
+        "field": "/attestations/1/signature",
+        "sha256": "10ae0fdbf8c4f1f2b5e708fd7478abd2bf03b190edc878dc62ada645aa7e0310"
+      },
+      {
+        "bytes": 8,
+        "field": "/attestations/2/signature",
+        "sha256": "d155d4b4a5d82abdc42ce8dcc31a7339a003b872ec0332c856f69d6ccc59c967"
+      },
+      {
+        "bytes": 8,
+        "field": "/attestations/3/signature",
+        "sha256": "04abc8821a06e5a30937967d11ad10221cb5ac3b5273e434f1284ee87129a061"
+      }
+    ],
+    "coordinations/coordination-vectors.json": [
+      {
+        "bytes": 3309,
+        "field": "/attestation/signature",
+        "sha256": "1f0e3023351e78ac449ada9356bbda76463116831d9fe113f2b609af9c63d325"
+      }
+    ],
+    "coordinations/runs/base-sepolia.json": [
+      {
+        "bytes": 3309,
+        "field": "/attestation/signature",
+        "sha256": "5f72b5acb448449aa0788d299c0a4d39ed2ec0d98db2b5159282f6fe15959f3e"
+      }
+    ],
+    "coordinations/runs/base-sepolia.report.json": [],
+    "key-vectors.json": [],
+    "quorum-vectors.json": [],
+    "receipt-vectors.json": [],
+    "refusals/example-attestation.json": [
+      {
+        "bytes": 3309,
+        "field": "/signature",
+        "sha256": "be544ecf3aa3a96be26fe2aeead771f36fa6c5c1066ed9c36074fe5449382c80"
+      }
+    ],
+    "refusals/refusal-vectors.json": [
+      {
+        "bytes": 3309,
+        "field": "/attestation/signature",
+        "sha256": "9fe44ce374c38a9b6afdf19e18a86baf01cf45d205dd83e1619282d5371d658d"
+      }
+    ],
+    "refusals/runs/arbitrum-sepolia.json": [
+      {
+        "bytes": 3309,
+        "field": "/signature",
+        "sha256": "f706fe48d900286c65f0e2b5a68b3460473c147a35056bd0903a02e0aba0ab0d"
+      }
+    ],
+    "refusals/runs/avalanche-fuji.json": [
+      {
+        "bytes": 3309,
+        "field": "/signature",
+        "sha256": "c96899775db6e87f366040c261f558256f657ecdc02d6b158293f39a0cc9372c"
+      }
+    ],
+    "refusals/runs/base-sepolia-fee-token.json": [
+      {
+        "bytes": 3309,
+        "field": "/signature",
+        "sha256": "a8222a81e744ac46b8439a62a35c761e83b3a87fb08b418034272f825f42273c"
+      }
+    ],
+    "report-vectors.json": [],
+    "request-vectors.json": [
+      {
+        "bytes": 3309,
+        "field": "/cases/0/payload/attestation/signature",
+        "sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426"
+      },
+      {
+        "bytes": 3309,
+        "field": "/cases/1/payload/attestation/signature",
+        "sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426"
+      },
+      {
+        "bytes": 3309,
+        "field": "/cases/2/payload/attestation/signature",
+        "sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426"
+      }
+    ],
+    "test-vectors.json": [
+      {
+        "bytes": 3309,
+        "field": "/signature",
+        "sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426"
+      },
+      {
+        "bytes": 3309,
+        "field": "/v2/signature",
+        "sha256": "50fabb4975dab16c97133073669eccd8c431925eecb49a6660dfe43d80c44422"
+      },
+      {
+        "bytes": 3309,
+        "field": "/v3/signature",
+        "sha256": "1919a11148cf6e43a5b0c2db211753986fe2efcb184cef72dbb829f2aa16c160"
+      }
+    ]
+  },
+  "matching_envelopes": 12,
+  "negative_controls_per_runtime": 39,
+  "occurrences": 13,
+  "records": {
+    "coordination.A": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 1,
+      "declared_root": "0x601dcc6007e6968e5e7ab7d7e48d8147a3501d8aca43d3f1c700b2d1d9107294",
+      "entries": 1,
+      "independent_root": "0x601dcc6007e6968e5e7ab7d7e48d8147a3501d8aca43d3f1c700b2d1d9107294",
+      "message_bytes": 308,
+      "message_keccak": "0x441d1d07a3e68b1647f437f320a1c61acf7ea4e0e0cd0eb25a6069396a79f31f",
+      "message_sha256": "fde93ae0a2fd79bfd8d936ee72bb7de19628588958c79c19ecf47535298f669d",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "1f0e3023351e78ac449ada9356bbda76463116831d9fe113f2b609af9c63d325",
+      "version": 2
+    },
+    "coordination.base-sepolia": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 7,
+      "declared_root": "0x44a85b427ad5835b6e589c35881e48ffab9c5bc1916986e5c631bc272ab12bac",
+      "entries": 7,
+      "independent_root": "0x44a85b427ad5835b6e589c35881e48ffab9c5bc1916986e5c631bc272ab12bac",
+      "message_bytes": 305,
+      "message_keccak": "0x2d16046181ecab9b87b515c6bbb6a3c042625b3574b71816a1e2b9b90fb45c1c",
+      "message_sha256": "fdb55d77019dbbe32da15e19b191089c317c6579724c4bf6e1c4001aa4bc5204",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "5f72b5acb448449aa0788d299c0a4d39ed2ec0d98db2b5159282f6fe15959f3e",
+      "version": 2
+    },
+    "core.v1": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 3,
+      "declared_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "entries": 3,
+      "independent_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "message_bytes": 229,
+      "message_keccak": "0x26b968b6277adffa1883de003927cc9d2986f25a297584597304906bd0ef5715",
+      "message_sha256": "5e3cf159625bf95693fb2d0d827cd1e9b778b537ac4c211ec046507918d315ec",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426",
+      "version": 1
+    },
+    "core.v2": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 3,
+      "declared_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "entries": 3,
+      "independent_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "message_bytes": 308,
+      "message_keccak": "0x3a0fd94bee394b560ea645726c1fc8498dd910701f8ab6acbd6fc47b0327cc46",
+      "message_sha256": "a4725091a120eb45f76fdaaf7e004bc68e45fa700c9381159422273c4b335213",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "50fabb4975dab16c97133073669eccd8c431925eecb49a6660dfe43d80c44422",
+      "version": 2
+    },
+    "core.v3": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 3,
+      "declared_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "entries": 3,
+      "independent_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "message_bytes": 388,
+      "message_keccak": "0xa9e534fae0c2f3e2f46a51fafacf5cf4d5f3ab84035d276515f6d19e5d446d6f",
+      "message_sha256": "af1743e872d4e95648fe415de6a421ab4b218c2ca427ca7474a5ecf326e8e543",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "1919a11148cf6e43a5b0c2db211753986fe2efcb184cef72dbb829f2aa16c160",
+      "version": 3
+    },
+    "refusals.arbitrum-sepolia": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 4,
+      "declared_root": "0xb0f6a22a5e8724be1c1684c8ac91d927b9bb19325b889db1870e094ca4030f69",
+      "entries": 4,
+      "independent_root": "0xb0f6a22a5e8724be1c1684c8ac91d927b9bb19325b889db1870e094ca4030f69",
+      "message_bytes": 306,
+      "message_keccak": "0xd5afb3859df9ceb3f051af61277f60d35b81999724fe954a00567d7b830ca455",
+      "message_sha256": "a3077aa296ad5af23d72b43f503d7d4ccbe1dfb12e39c5113a8729adeb4441e4",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "f706fe48d900286c65f0e2b5a68b3460473c147a35056bd0903a02e0aba0ab0d",
+      "version": 2
+    },
+    "refusals.avalanche-fuji": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 4,
+      "declared_root": "0x378cee3825a45594a21863216acc8516f4a4c4734f1d642d7329c6b5f54eb485",
+      "entries": 4,
+      "independent_root": "0x378cee3825a45594a21863216acc8516f4a4c4734f1d642d7329c6b5f54eb485",
+      "message_bytes": 305,
+      "message_keccak": "0xc0eb28f653d1aa222ee251caea0e55cc10b984196ccb5b6f42d71682f22fe1c8",
+      "message_sha256": "11113c13f728992cc29e3a94d25ed8fd04770ba1dd63ab2b0a6b5704a8e485a3",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "c96899775db6e87f366040c261f558256f657ecdc02d6b158293f39a0cc9372c",
+      "version": 2
+    },
+    "refusals.base-sepolia-fee-token": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 1,
+      "declared_root": "0xb93c056a6d513b55aee03644a8a02f9a06f62e5b37450d21feacd042d0407ae7",
+      "entries": 1,
+      "independent_root": "0xb93c056a6d513b55aee03644a8a02f9a06f62e5b37450d21feacd042d0407ae7",
+      "message_bytes": 305,
+      "message_keccak": "0xb40ddf04bb9572e7802a35bf57bbc81b9b1273f8794e0051150f3e5e1e093c23",
+      "message_sha256": "a905cdd3f01438362aa41debce1a4d270b70623239183d3c75e7dcc2b0b30145",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "a8222a81e744ac46b8439a62a35c761e83b3a87fb08b418034272f825f42273c",
+      "version": 2
+    },
+    "refusals.example-attestation": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 4,
+      "declared_root": "0x88a1d8306f6b5461ad5bbd892f32ecc6f18ee297d6567ea3722694c4a04fa4bd",
+      "entries": 4,
+      "independent_root": "0x88a1d8306f6b5461ad5bbd892f32ecc6f18ee297d6567ea3722694c4a04fa4bd",
+      "message_bytes": 305,
+      "message_keccak": "0x847fe8604c42e7b2038e856aad5e04b292e047f573da1bcbe432f487e42fe2ef",
+      "message_sha256": "f0fc4dd5d1cd3b76a9fde596b58182a5f59d0e8761ea0247f92c28ef23d7658e",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "be544ecf3aa3a96be26fe2aeead771f36fa6c5c1066ed9c36074fe5449382c80",
+      "version": 2
+    },
+    "refusals.refusal-vectors": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 1,
+      "declared_root": "0xb7204913877ff5cf1164d9590614b6f36f0eb32ec02c5e72e36e9877d37945d5",
+      "entries": 1,
+      "independent_root": "0xb7204913877ff5cf1164d9590614b6f36f0eb32ec02c5e72e36e9877d37945d5",
+      "message_bytes": 308,
+      "message_keccak": "0xc8bafb0e01f0212e1fa2d97ce9592327cd9b774d56fb19b04b9b7a6d06eeca9d",
+      "message_sha256": "85a883f0d022ab1b3b0b653a61168674e838040ce263c9d702495da728f0cdf2",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "9fe44ce374c38a9b6afdf19e18a86baf01cf45d205dd83e1619282d5371d658d",
+      "version": 2
+    },
+    "request.R0": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 3,
+      "declared_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "entries": 3,
+      "independent_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "message_bytes": 229,
+      "message_keccak": "0x26b968b6277adffa1883de003927cc9d2986f25a297584597304906bd0ef5715",
+      "message_sha256": "5e3cf159625bf95693fb2d0d827cd1e9b778b537ac4c211ec046507918d315ec",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426",
+      "version": 1
+    },
+    "request.R1": {
+      "canonical": false,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        }
+      },
+      "declared_count": 3,
+      "declared_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "entries": 2,
+      "independent_root": "0xe0f54371494ccad163d9149a3abd392d56507649c5d0456728240eff13d6fad4",
+      "message_bytes": 229,
+      "message_keccak": "0x26b968b6277adffa1883de003927cc9d2986f25a297584597304906bd0ef5715",
+      "message_sha256": "5e3cf159625bf95693fb2d0d827cd1e9b778b537ac4c211ec046507918d315ec",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426",
+      "version": 1
+    },
+    "request.R2": {
+      "canonical": true,
+      "controls": {
+        "added_LF": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "changed_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "message": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        },
+        "other_fixture_signature": {
+          "NODE24": false,
+          "NODE26": false,
+          "cryptography": false,
+          "dilithium_py": false,
+          "pqcrypto": false
+        },
+        "reconstructed": {
+          "NODE24": true,
+          "NODE26": true,
+          "cryptography": true,
+          "dilithium_py": true,
+          "pqcrypto": true
+        }
+      },
+      "declared_count": 3,
+      "declared_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "entries": 3,
+      "independent_root": "0x6ceecaa4d0b07639fed6917833ca81ddf8ebef450281369da726f4cccf68d772",
+      "message_bytes": 229,
+      "message_keccak": "0x26b968b6277adffa1883de003927cc9d2986f25a297584597304906bd0ef5715",
+      "message_sha256": "5e3cf159625bf95693fb2d0d827cd1e9b778b537ac4c211ec046507918d315ec",
+      "public_key_sha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "signature_sha256": "8bb5ecb268417984289f5556ba3eccecc9ec98ab9b75a41780466273944f1426",
+      "version": 1
+    }
+  },
+  "request_envelopes": {
+    "R0": {
+      "matches_R0_hash": true,
+      "outer_agent_id_is_string": true
+    },
+    "R1": {
+      "matches_R0_hash": false,
+      "outer_agent_id_is_string": true
+    },
+    "R2": {
+      "matches_R0_hash": false,
+      "outer_agent_id_is_string": false
+    }
+  }
+}

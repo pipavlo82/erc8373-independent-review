@@ -1,0 +1,31 @@
+{
+  "scope": "Replace one complete record, leaving the evidence map and all other records unchanged. Test every listed record in source order. Missing-key controls are separate.",
+  "primary": "non_object (16 replacements at each of 66 positions)",
+  "sensitivity": "first 15 non_object values and empty_object, also 16 per position",
+  "non_object": [
+    null,
+    false,
+    true,
+    0,
+    1,
+    -1,
+    1.25,
+    "",
+    "x",
+    "null",
+    "{}",
+    "[]",
+    [],
+    [
+      null
+    ],
+    [
+      1
+    ],
+    [
+      {}
+    ]
+  ],
+  "empty_object": {},
+  "origin": "Independent reconstruction. The PR text reports aggregate counts. Its exact list of replacements is unavailable."
+}

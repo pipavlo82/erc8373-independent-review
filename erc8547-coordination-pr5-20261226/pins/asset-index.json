@@ -1,0 +1,176 @@
+{
+  "additional": [
+    {
+      "bytes": 8587,
+      "git_blob": "fdee610e349a80f26a8225a2d754307fbb8d05ec",
+      "path": "assets/eip-8547/anchor-root-vectors.json",
+      "sha256": "a31c15163362c65975798cbe549a0244f8d6497efb4ca9e58d47d29e06048794",
+      "signature_or_key_fields": []
+    },
+    {
+      "bytes": 1730,
+      "git_blob": "407bd39791d24f62436fd155e638144d8b410d0f",
+      "path": "assets/eip-8547/key-vectors.json",
+      "sha256": "3d94ab21247d6e7b13484cedac28003d4952b63a38e43cee487890d66e7ccd84",
+      "signature_or_key_fields": []
+    },
+    {
+      "bytes": 7569,
+      "git_blob": "b589d1e61beaa093cd48acae80f7da40a4267ddf",
+      "path": "assets/eip-8547/quorum-vectors.json",
+      "sha256": "921000e7ba98555b46deaf009f360a795b51cfd3c7c4dc3fab9801fd7e4bc217",
+      "signature_or_key_fields": []
+    },
+    {
+      "bytes": 24335,
+      "git_blob": "03a24fc150e5be5ad1ead35d1aec02b78e7d3602",
+      "path": "assets/eip-8547/receipt-vectors.json",
+      "sha256": "caa7074881dee148399403cbc543786fa044c281ead9d9008eee28a71943f94f",
+      "signature_or_key_fields": []
+    },
+    {
+      "bytes": 11705,
+      "git_blob": "aeb8d32276c441e032917d9a9c4e28fe50180b74",
+      "path": "assets/eip-8547/refusals/example-attestation.json",
+      "sha256": "0d468f5042299119ee2333ba8dfcf48934cbec80438ab3eb2fdc33591c20386a",
+      "signature_or_key_fields": [
+        [
+          "/publicKey",
+          3906
+        ],
+        [
+          "/signature",
+          6620
+        ]
+      ]
+    },
+    {
+      "bytes": 47304,
+      "git_blob": "c0e20f19afce1139cf42e689b50e0021acefa2dc",
+      "path": "assets/eip-8547/refusals/refusal-vectors.json",
+      "sha256": "73e9c136542680a424ac5b97ee9de5321b4095fc48c183161fa11839fefb1a2f",
+      "signature_or_key_fields": [
+        [
+          "/attestation/publicKey",
+          3906
+        ],
+        [
+          "/attestation/signature",
+          6620
+        ]
+      ]
+    },
+    {
+      "bytes": 11695,
+      "git_blob": "2fe51b4e6290657875a04b048ea6c7c02db145e9",
+      "path": "assets/eip-8547/refusals/runs/arbitrum-sepolia.json",
+      "sha256": "5123b2d46e3e9a0cd1db269efacdbe133d8864900f583a6d65eb6d4bb3407991",
+      "signature_or_key_fields": [
+        [
+          "/publicKey",
+          3906
+        ],
+        [
+          "/signature",
+          6620
+        ]
+      ]
+    },
+    {
+      "bytes": 11689,
+      "git_blob": "4d959b32670306d48169191b2e6a8aade6ab62fe",
+      "path": "assets/eip-8547/refusals/runs/avalanche-fuji.json",
+      "sha256": "bbdb8e3105705710e4eaf6713970ce06f57b2df0961e15e455ac023e12f24d6c",
+      "signature_or_key_fields": [
+        [
+          "/publicKey",
+          3906
+        ],
+        [
+          "/signature",
+          6620
+        ]
+      ]
+    },
+    {
+      "bytes": 11292,
+      "git_blob": "3deb34b594a4b0bc1516c9ed89663002277156f1",
+      "path": "assets/eip-8547/refusals/runs/base-sepolia-fee-token.json",
+      "sha256": "0855c4300f94817a64ee867d97239c56aca3db09ea5fed7a35089382d9e7ad53",
+      "signature_or_key_fields": [
+        [
+          "/publicKey",
+          3906
+        ],
+        [
+          "/signature",
+          6620
+        ]
+      ]
+    },
+    {
+      "bytes": 21580,
+      "git_blob": "d28778a31dda48160da7faa609f4edb30a0fbf6b",
+      "path": "assets/eip-8547/report-vectors.json",
+      "sha256": "46bb6d2cae7283d5eb4d97b22c3a5a5b39745f3515435f0dbb7a8d8f51f4ab75",
+      "signature_or_key_fields": []
+    },
+    {
+      "bytes": 73108,
+      "git_blob": "9ecd9b9a44195c1d477b5b5e06aa7a9777759a2f",
+      "path": "assets/eip-8547/request-vectors.json",
+      "sha256": "3a415a12de2ede5c6e490d2bed822ca994bffb6820629a2d1fd1c84069d31730",
+      "signature_or_key_fields": [
+        [
+          "/cases/0/payload/attestation/publicKey",
+          3906
+        ],
+        [
+          "/cases/0/payload/attestation/signature",
+          6620
+        ],
+        [
+          "/cases/1/payload/attestation/publicKey",
+          3906
+        ],
+        [
+          "/cases/1/payload/attestation/signature",
+          6620
+        ],
+        [
+          "/cases/2/payload/attestation/publicKey",
+          3906
+        ],
+        [
+          "/cases/2/payload/attestation/signature",
+          6620
+        ]
+      ]
+    },
+    {
+      "bytes": 28354,
+      "git_blob": "cd6b042815f481293d8351a51866d60eb969fd1e",
+      "path": "assets/eip-8547/test-vectors.json",
+      "sha256": "7a8cf08714197ce160808cdfc034cb60b95e9eeeb93ff77176b2462f9db10c26",
+      "signature_or_key_fields": [
+        [
+          "/publicKey",
+          3906
+        ],
+        [
+          "/signature",
+          6620
+        ],
+        [
+          "/v2/signature",
+          6620
+        ],
+        [
+          "/v3/signature",
+          6620
+        ]
+      ]
+    }
+  ],
+  "ref": "08aba5cca8117ce1b8b3c8565f9a4ce40fe957fd"
+}

@@ -1,0 +1,78 @@
+{
+  "base_file_count": 3169,
+  "base_tree": "78ba9149c55c7be6f96a6d6df709fbce1049fda1",
+  "claims": {
+    "base_exceptions": 600,
+    "head_exceptions": 0,
+    "inputs": 1056,
+    "matches": 1056,
+    "python_pass": 69,
+    "skipped": "ML-DSA-65",
+    "source": "PR body"
+  },
+  "diff_paths": [
+    "assets/eip-8547/coordinations/check.py"
+  ],
+  "files": [
+    {
+      "additions": 3,
+      "deletions": 1,
+      "filename": "assets/eip-8547/coordinations/check.py",
+      "sha": "51fccbcc2be62623bd2265945e8a7e8145f07307",
+      "status": "modified"
+    }
+  ],
+  "head_check_runs_fork": 0,
+  "head_check_runs_target": 0,
+  "head_file_count": 3169,
+  "head_status_count": 0,
+  "head_tree": "53b308c1f74350a95b2f5e0c4028fc922897be6c",
+  "json_assets": [
+    "assets/eip-8547/anchor-root-vectors.json",
+    "assets/eip-8547/coordinations/coordination-vectors.json",
+    "assets/eip-8547/coordinations/runs/base-sepolia.json",
+    "assets/eip-8547/coordinations/runs/base-sepolia.report.json",
+    "assets/eip-8547/key-vectors.json",
+    "assets/eip-8547/quorum-vectors.json",
+    "assets/eip-8547/receipt-vectors.json",
+    "assets/eip-8547/refusals/example-attestation.json",
+    "assets/eip-8547/refusals/refusal-vectors.json",
+    "assets/eip-8547/refusals/runs/arbitrum-sepolia.json",
+    "assets/eip-8547/refusals/runs/avalanche-fuji.json",
+    "assets/eip-8547/refusals/runs/base-sepolia-fee-token.json",
+    "assets/eip-8547/report-vectors.json",
+    "assets/eip-8547/request-vectors.json",
+    "assets/eip-8547/test-vectors.json"
+  ],
+  "parent": [
+    "3cef97959411148287cd1e0c48e0318b4953ca01"
+  ],
+  "pr": {
+    "base": "3cef97959411148287cd1e0c48e0318b4953ca01",
+    "comments": 0,
+    "draft": false,
+    "head": "08aba5cca8117ce1b8b3c8565f9a4ce40fe957fd",
+    "head_repo": "KBryan/ERCs",
+    "merged": false,
+    "review_comments": 0,
+    "state": "open",
+    "title": "Coordination profile: check.py counts a preimage record that is not an object as absent",
+    "updated_utc": "2026-12-25T14:09:12Z",
+    "url": "https://github.com/alextitonis/ERCs/pull/5"
+  },
+  "read_utc": "2026-12-26T15:58:05+00:00",
+  "reviews": 0,
+  "upstream": {
+    "base": "5b768841e1cad79d3e105cea89b89a9a63d20d74",
+    "comments": 28,
+    "draft": false,
+    "head": "3cef97959411148287cd1e0c48e0318b4953ca01",
+    "head_repo": "alextitonis/ERCs",
+    "merged": false,
+    "review_comments": 6,
+    "state": "open",
+    "title": "Add ERC: Post-Quantum Agent Attestations",
+    "updated_utc": "2026-12-25T13:54:17Z",
+    "url": "https://github.com/ethereum/ERCs/pull/2319"
+  }
+}

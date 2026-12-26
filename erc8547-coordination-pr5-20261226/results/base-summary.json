@@ -1,0 +1,28 @@
+{
+  "capture_finished_utc": "2026-12-26T15:53:57+00:00",
+  "capture_started_utc": "2026-12-26T15:53:53+00:00",
+  "chain": "eip155:84532",
+  "cited_receipts_equal_across_endpoints": 7,
+  "cited_transactions": [
+    "0x89b5a834004961b99ba114d4b4a9780536f3d2b4977fc74385d0073f2d272a78",
+    "0xb94ad43563cd10355434eaefb131b8b1b26507900a929448138229c6b41da0e7",
+    "0xad1c27003cbd673d80a77da0c7fcf45a37bb6d3a072f1bdcd7e455d495bb17ff",
+    "0x0b4d397e29233d94666215373f9c5650f880ec41dcff3f4482dfd9477ec8b032",
+    "0x738676e4d430befe42b856d6f86bb247d88374a7e13175ee9e3ca273ba1c2a3c",
+    "0x2b0989c0f2a39905ff06e3114058bfce590fd15c755bcd6efa23e73a48ccb0f0",
+    "0xd8a604215358a509c5d61d1359a5d696d0de6c85a225ed04ed9830917e5ed406"
+  ],
+  "count_confirmed": 6,
+  "finalized_observed": 76887305,
+  "finalized_published": 75195808,
+  "historical_report_keccak": "0xa417edf83f2760ff803082da0904b04dbc5291e244c08cc1da931b75b7d676a1",
+  "proposal_intents_and_payloads_recomputed": 6,
+  "refuted_entry_index": 5,
+  "refuted_reason": "not_executed",
+  "report_rows_equal": 7,
+  "signed_message_keccak": "0x2d16046181ecab9b87b515c6bbb6a3c042625b3574b71816a1e2b9b90fb45c1c",
+  "source_difference": "source.finalizedBlock",
+  "total_receipts": 19,
+  "unread_payload_effects": 6,
+  "unsigned_report_keccak": "0x2c7173a39968aecc29efe77adadb823e4cb08791e8a0855e7aa74dc503da42bc"
+}

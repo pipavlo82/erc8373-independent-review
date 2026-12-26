@@ -1,0 +1,815 @@
+{
+  "agreements": {
+    "empty_object": 66,
+    "omitted_key": 66,
+    "original_cases": 65,
+    "original_rows": 72,
+    "post_hoc": 1056,
+    "primary": 1056
+  },
+  "original_outcomes": {
+    "confirmed": 35,
+    "malformed": 6,
+    "refuted": 10,
+    "unknown": 21
+  },
+  "readings": {
+    "A": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AA": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "not_observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AB": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "not_observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AC": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "ambiguous",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AD": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      },
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 1,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AE": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "ambiguous",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AF": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      },
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 1,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer",
+        "sameAs": 0
+      }
+    ],
+    "AG": [
+      {
+        "entry": 0,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 1,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 2,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 3,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 4,
+        "outcome": "malformed"
+      },
+      {
+        "entry": 6,
+        "outcome": "malformed"
+      }
+    ],
+    "AH": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "no_signed_wallet_set"
+      }
+    ],
+    "AI": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "chain_not_read"
+      }
+    ],
+    "AJ": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "coordinator_not_recognised"
+      }
+    ],
+    "AK": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "not_final"
+      }
+    ],
+    "AL": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_a_party"
+      }
+    ],
+    "AM": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "expired"
+      }
+    ],
+    "AN": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reader": "payment.v1",
+          "reason": "undecodable"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AO": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reader": "payment.v1",
+          "reason": "undecodable"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AP": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reader": "payment.v1",
+          "reason": "undecodable"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AQ": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "format_not_listed"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AR": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "format_not_listed"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AS": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "ambiguous",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AT": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AU": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AV": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "AW": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "AX": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "AY": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "AZ": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "B": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BA": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "BB": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BC": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BD": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BE": [
+      {
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "payload_not_available"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BF": [
+      {
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "payload_not_available"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BG": [
+      {
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "payload_not_available"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BH": [
+      {
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "payload_not_available"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BI": [
+      {
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "payload_not_available"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BJ": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BK": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "format_not_listed"
+        },
+        "role": "proposer"
+      }
+    ],
+    "BL": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "BM": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "C": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "proposer"
+      }
+    ],
+    "D": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "observed",
+          "reader": "payment.v1"
+        },
+        "role": "participant"
+      }
+    ],
+    "E": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "coordinator_not_recognised"
+      }
+    ],
+    "F": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_executed"
+      }
+    ],
+    "G": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_executed"
+      }
+    ],
+    "H": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_executed"
+      }
+    ],
+    "I": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "execution_failed"
+      }
+    ],
+    "J": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "reverted"
+      }
+    ],
+    "K": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "block_outside_day"
+      }
+    ],
+    "L": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "not_a_party"
+      }
+    ],
+    "M": [
+      {
+        "entry": 0,
+        "outcome": "refuted",
+        "reason": "expired"
+      }
+    ],
+    "N": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "no_signed_wallet_set"
+      }
+    ],
+    "O": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "chain_not_read"
+      }
+    ],
+    "P": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "transaction_not_found"
+      }
+    ],
+    "Q": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "not_final"
+      }
+    ],
+    "R": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "S": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "intent_not_available"
+      }
+    ],
+    "T": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "U": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "V": [
+      {
+        "entry": 0,
+        "outcome": "unknown",
+        "reason": "acceptance_not_found"
+      }
+    ],
+    "W": [
+      {
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "payload_not_available"
+        },
+        "role": "proposer"
+      }
+    ],
+    "X": [
+      {
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "payload_not_available"
+        },
+        "role": "proposer"
+      }
+    ],
+    "Y": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reason": "format_not_listed"
+        },
+        "role": "proposer"
+      }
+    ],
+    "Z": [
+      {
+        "conditionsHash": "0x78a410b4895d980b53bbdfee47a0f203b448a089fb0114d039bbde19a0515375",
+        "entry": 0,
+        "outcome": "confirmed",
+        "participants": [
+          "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+          "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        ],
+        "payload": {
+          "effect": "unread",
+          "reader": "payment.v1",
+          "reason": "undecodable"
+        },
+        "role": "proposer"
+      }
+    ]
+  }
+}

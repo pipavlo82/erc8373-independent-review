@@ -1,0 +1,73 @@
+{
+  "description": "Post hoc example of a 12+4 mix. No claim that this is the upstream distribution.",
+  "format": "Rows in input order. Each is [case, key, variant, SHA256(base), SHA256(head)]. Digest the array of rows using ASCII compact JSON with sorted keys.",
+  "primary_indices": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    15
+  ],
+  "results": {
+    "base_attribute_errors": 600,
+    "base_completed_equal": 456,
+    "base_errors_per_variant": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      0,
+      0,
+      0,
+      0
+    ],
+    "head_exceptions": 0,
+    "head_matches_js_and_absence": 1056,
+    "inputs": 1056
+  },
+  "rows_sha256": "b90fcb8340a57c7f64a3e10d04893a42224b727296fe9d0a0077c32417faa255",
+  "substitutions": [
+    null,
+    false,
+    true,
+    0,
+    -1,
+    1.25,
+    "",
+    "x",
+    "{}",
+    [],
+    [
+      null
+    ],
+    [
+      {}
+    ],
+    {},
+    {
+      "intent": null
+    },
+    {
+      "payload": null
+    },
+    {
+      "intent": {},
+      "payload": {}
+    }
+  ]
+}

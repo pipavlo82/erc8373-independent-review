@@ -1,0 +1,62 @@
+{
+  "base_NODE24": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  },
+  "base_NODE26": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  },
+  "base_py": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  },
+  "base_py_minimal": {
+    "fail": 0,
+    "pass": 69,
+    "sha256_utf8_lf": "6da6637b52ce4cd82481aabf22c02466491f0624f41dcd64706238920b52ee75",
+    "skip": 1
+  },
+  "base_py_opt": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  },
+  "head_NODE24": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  },
+  "head_NODE26": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  },
+  "head_py": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  },
+  "head_py_minimal": {
+    "fail": 0,
+    "pass": 69,
+    "sha256_utf8_lf": "6da6637b52ce4cd82481aabf22c02466491f0624f41dcd64706238920b52ee75",
+    "skip": 1
+  },
+  "head_py_opt": {
+    "fail": 0,
+    "pass": 70,
+    "sha256_utf8_lf": "579ae2b005263ba2bcc156fb3e79adaf15115907aca3c9455b5c2bb9ae55b9ca",
+    "skip": 0
+  }
+}

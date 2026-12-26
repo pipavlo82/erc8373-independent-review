@@ -1,0 +1,97 @@
+{
+  "base": "3cef97959411148287cd1e0c48e0318b4953ca01",
+  "changed": [
+    "assets/eip-8547/coordinations/check.py"
+  ],
+  "head": "08aba5cca8117ce1b8b3c8565f9a4ce40fe957fd",
+  "headRepo": "KBryan/ERCs",
+  "pr": 5,
+  "scope": "assets/eip-8547/coordinations",
+  "snapshots": {
+    "base": {
+      "ERCS/erc-8547.md": {
+        "bytes": 63304,
+        "git_blob": "edeea314380414e647bb6401a88444b12cbd411c",
+        "sha256": "cb35a1cb1244e49ac99f9444a96aebcac9ab8a8b69e99d1979fede7b42d67a4b"
+      },
+      "assets/eip-8547/coordinations/README.md": {
+        "bytes": 13099,
+        "git_blob": "aaa1c2a5a0582c0be5acdabeb5c911d67ee60bb5",
+        "sha256": "3573bca9c5f4e27478a26bbc8ef2ca821054a5cff998016882882ba05e5c66b3"
+      },
+      "assets/eip-8547/coordinations/check.mjs": {
+        "bytes": 12720,
+        "git_blob": "20994e4ba5ad7143c8dbec2a6ce8236ec594793a",
+        "sha256": "656e8412e74c2e5a38062669130f621a62f3a8abf607f57c5c2d35434ca30d68"
+      },
+      "assets/eip-8547/coordinations/check.py": {
+        "bytes": 13400,
+        "git_blob": "2e95efbbc665767a367789d077f5c4557bb14432",
+        "sha256": "c11d30791009ea8f80d7aa97f741c9a99c4b55d7d92cdd1d3dc901373d49dbae"
+      },
+      "assets/eip-8547/coordinations/coordination-vectors.json": {
+        "bytes": 365236,
+        "git_blob": "9272c3b6513a0e4872bb951e5be3fedf3d7c5240",
+        "sha256": "aa09e062e2aae86b760d46096f6b1a82c331d0a09f4233bca86c86ba56e33a8b"
+      },
+      "assets/eip-8547/coordinations/read.mjs": {
+        "bytes": 7487,
+        "git_blob": "d5dfa808161f031301f3816b2bfb219b68a08486",
+        "sha256": "5cc616a6b4f0766a696f90c96aadb2a1eba1bfaba6345607898267b6f543901d"
+      },
+      "assets/eip-8547/coordinations/runs/base-sepolia.json": {
+        "bytes": 13438,
+        "git_blob": "28709a7f1b6171c15ea46f83c7475968fdfccefb",
+        "sha256": "91516e0467db899f1a0c9791f93db603510fdb3aa50eb92daf8f700d9ca0b857"
+      },
+      "assets/eip-8547/coordinations/runs/base-sepolia.report.json": {
+        "bytes": 2205,
+        "git_blob": "7f34e2f7fd0bdcf01aa07e281744bde5eec14b7d",
+        "sha256": "439b89fb1b6902d54de10886a4d47481afc6aa52eef68dbfd7dc5e8f88bcae0e"
+      }
+    },
+    "head": {
+      "ERCS/erc-8547.md": {
+        "bytes": 63304,
+        "git_blob": "edeea314380414e647bb6401a88444b12cbd411c",
+        "sha256": "cb35a1cb1244e49ac99f9444a96aebcac9ab8a8b69e99d1979fede7b42d67a4b"
+      },
+      "assets/eip-8547/coordinations/README.md": {
+        "bytes": 13099,
+        "git_blob": "aaa1c2a5a0582c0be5acdabeb5c911d67ee60bb5",
+        "sha256": "3573bca9c5f4e27478a26bbc8ef2ca821054a5cff998016882882ba05e5c66b3"
+      },
+      "assets/eip-8547/coordinations/check.mjs": {
+        "bytes": 12720,
+        "git_blob": "20994e4ba5ad7143c8dbec2a6ce8236ec594793a",
+        "sha256": "656e8412e74c2e5a38062669130f621a62f3a8abf607f57c5c2d35434ca30d68"
+      },
+      "assets/eip-8547/coordinations/check.py": {
+        "bytes": 13456,
+        "git_blob": "51fccbcc2be62623bd2265945e8a7e8145f07307",
+        "sha256": "3e044a96a685f79797056718530c1d8c9fe2ef4bd095f0d2d8c08366d3e1ebba"
+      },
+      "assets/eip-8547/coordinations/coordination-vectors.json": {
+        "bytes": 365236,
+        "git_blob": "9272c3b6513a0e4872bb951e5be3fedf3d7c5240",
+        "sha256": "aa09e062e2aae86b760d46096f6b1a82c331d0a09f4233bca86c86ba56e33a8b"
+      },
+      "assets/eip-8547/coordinations/read.mjs": {
+        "bytes": 7487,
+        "git_blob": "d5dfa808161f031301f3816b2bfb219b68a08486",
+        "sha256": "5cc616a6b4f0766a696f90c96aadb2a1eba1bfaba6345607898267b6f543901d"
+      },
+      "assets/eip-8547/coordinations/runs/base-sepolia.json": {
+        "bytes": 13438,
+        "git_blob": "28709a7f1b6171c15ea46f83c7475968fdfccefb",
+        "sha256": "91516e0467db899f1a0c9791f93db603510fdb3aa50eb92daf8f700d9ca0b857"
+      },
+      "assets/eip-8547/coordinations/runs/base-sepolia.report.json": {
+        "bytes": 2205,
+        "git_blob": "7f34e2f7fd0bdcf01aa07e281744bde5eec14b7d",
+        "sha256": "439b89fb1b6902d54de10886a4d47481afc6aa52eef68dbfd7dc5e8f88bcae0e"
+      }
+    }
+  },
+  "source": "alextitonis/ERCs"
+}

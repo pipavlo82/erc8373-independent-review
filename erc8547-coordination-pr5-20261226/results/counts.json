@@ -1,0 +1,182 @@
+{
+  "absent": {
+    "base_attribute_errors": 0,
+    "base_completed_equal": 66,
+    "head_exceptions": 0,
+    "head_matches_absence": 66,
+    "head_matches_js": 66,
+    "inputs": 66
+  },
+  "all_unique_substitutions": {
+    "base_attribute_errors": 800,
+    "base_completed_equal": 322,
+    "head_exceptions": 0,
+    "head_matches_absence": 1122,
+    "head_matches_js": 1122,
+    "inputs": 1122
+  },
+  "changed_slots": 47,
+  "empty_object": {
+    "base_attribute_errors": 0,
+    "base_completed_equal": 66,
+    "head_exceptions": 0,
+    "head_matches_absence": 66,
+    "head_matches_js": 66,
+    "inputs": 66
+  },
+  "per_replacement": [
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 50,
+      "base_completed_equal": 16,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    },
+    {
+      "base_attribute_errors": 0,
+      "base_completed_equal": 66,
+      "head_exceptions": 0,
+      "head_matches_absence": 66,
+      "head_matches_js": 66,
+      "inputs": 66
+    }
+  ],
+  "primary_16_nonobjects": {
+    "base_attribute_errors": 800,
+    "base_completed_equal": 256,
+    "head_exceptions": 0,
+    "head_matches_absence": 1056,
+    "head_matches_js": 1056,
+    "inputs": 1056
+  },
+  "record_slots": 66,
+  "sensitivity_15_nonobjects_and_empty_object": {
+    "base_attribute_errors": 750,
+    "base_completed_equal": 306,
+    "head_exceptions": 0,
+    "head_matches_absence": 1056,
+    "head_matches_js": 1056,
+    "inputs": 1056
+  }
+}
