@@ -1,0 +1,252 @@
+{
+  "source": "https://github.com/vijaygopalbalasa/judge-protocol/pull/36",
+  "head": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+  "parent": "d6fd172cdde9195f4d180e5be0ad37bb3379a122",
+  "path": "judge-service/test/rvr-crosscheck.test.js",
+  "profile_git_tree": "cfbd9aaa6594e0184b571b87e8421a219a8f24bd",
+  "rvr_revision": "7d5ca0975cf7bb17a2ed995127e6b6b8bc37b864",
+  "runtime": {
+    "Windows": "Node 22.15.0, CPython 3.12.10",
+    "Ubuntu WSL": "Node 22.24.0, CPython 3.12.3"
+  },
+  "original_test_sha256": "6edae80489a94a65356f62c70b358048510c6fb77d9a13a52677d1c85503fd88",
+  "patched_test_sha256": "902fcd00b8159017ffb89eaddb91184e0b9538516a77a9b351cc8fb1e41e8b47",
+  "test_runs": [
+    {
+      "system": "Windows",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "cp1251:surrogateescape (default)",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 3,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": "generated 3",
+      "local_tap_sha256": "3828d9c76ff2e2e06e95bf724a37b9e5f5ca5c963b97049265c7b876157bdd5e"
+    },
+    {
+      "system": "Windows",
+      "revision": "d6fd172cdde9195f4d180e5be0ad37bb3379a122",
+      "inherited_stdio": "cp1251:surrogateescape (default)",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 3,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": "generated 3",
+      "local_tap_sha256": "097d20f2f4b8c93fd200cda380fae75d288a4dffe619e0881784c14851725986"
+    },
+    {
+      "system": "Windows",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "PYTHONIOENCODING=utf-8",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "dd2ed67105efd0a3b5a551f2f9915741858fa0bdcb08e77a6b04cd9bbec08ca7"
+    },
+    {
+      "system": "Windows",
+      "revision": "d6fd172cdde9195f4d180e5be0ad37bb3379a122",
+      "inherited_stdio": "PYTHONIOENCODING=utf-8",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "d246051a185d5d4410ea09ddc1664cc782004930c8b2e9eb6b02e370e2b5b969"
+    },
+    {
+      "system": "Windows",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "PYTHONUTF8=1",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "6c6511f0cc3b957f538ceae2676c2801e237682b7dfc5a2a5385dbb11b0f7116"
+    },
+    {
+      "system": "Windows",
+      "revision": "d6fd172cdde9195f4d180e5be0ad37bb3379a122",
+      "inherited_stdio": "PYTHONUTF8=1",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "04c36ebd11720638f52b7ad7eee420c1bb96b17f5b79f4949e421f96baa5b514"
+    },
+    {
+      "system": "Windows",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "cp1251:surrogateescape (default)",
+      "tested_child_utf8_patch": true,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "9e6dbb94c679ad9abd927c03a2b138732494ec32f9e042e59ecda6d0e8ba49af"
+    },
+    {
+      "system": "Windows",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "PYTHONIOENCODING=cp1251",
+      "tested_child_utf8_patch": true,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "f011814c2ca9970619c7fce28f607ffdd5bb5a7373d2a8ca1753b4aa56c7b947"
+    },
+    {
+      "system": "Ubuntu WSL",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "LANG=C.UTF-8",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "634ba4e2e7f8e12cff55c3999b7e61dc8c6fb55064459d4626b52a77a4812522"
+    },
+    {
+      "system": "Ubuntu WSL",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "PYTHONIOENCODING=cp1251",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 3,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": "decode error",
+      "local_tap_sha256": "ef2f35b732dfb1f6a6371f765a3af9910011c07d6c290eb75774774a05337fce"
+    },
+    {
+      "system": "Ubuntu WSL",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "PYTHONIOENCODING=cp1251:surrogateescape",
+      "tested_child_utf8_patch": false,
+      "tests": 4,
+      "pass": 3,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": "generated 3",
+      "local_tap_sha256": "457eafa8126d90a8a2ce078e1a11f50251df34b21891981623a5357ede421ab7"
+    },
+    {
+      "system": "Ubuntu WSL",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "PYTHONIOENCODING=cp1251",
+      "tested_child_utf8_patch": true,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "1509320aa9a2d22d6da2076ba2d26e93daf3565499500c74a9d3c63e37156a22"
+    },
+    {
+      "system": "Ubuntu WSL",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "PYTHONIOENCODING=cp1251:surrogateescape",
+      "tested_child_utf8_patch": true,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "ebf5de206bd6710d921138052ee131d313053f7c16c24303ed993ffa1ef357ae"
+    },
+    {
+      "system": "Ubuntu WSL",
+      "revision": "004494a32f6e7f5aae93caafd0fff37c95ecef21",
+      "inherited_stdio": "LANG=C.UTF-8",
+      "tested_child_utf8_patch": true,
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "first_observed_failure": null,
+      "local_tap_sha256": "288e4c9a37d891c6da4ff39a81901614cf6f39e304bdfbbd0a83bddfe74822cf"
+    }
+  ],
+  "single_request_probe": {
+    "input_sha256": "6836420f8215b56d2d120080ad6ee8c91387ac5d019c7e2e7aaa86531b7bb72f",
+    "description": "Cross-check job.\n```judge-criteria\n{\"version\":1,\"passThreshold\":100,\"checks\":[{\"kind\":\"schema\",\"params\":{\"required\":[\"a\"],\"types\":{\"n\":\"string\"}}},{\"kind\":\"contains\",\"params\":{\"all\":[\"2026\",\"2026\",\"Ⅻ\"]}}]}\n```",
+    "outputs": {
+      "cp1251": {
+        "checks": [
+          {
+            "kind": "schema",
+            "pass": true
+          },
+          {
+            "kind": "contains",
+            "pass": false
+          }
+        ],
+        "criteriaHash": "0x8ea7392cc7619c04a3cb29f700e530880baa10a79b9f8bcfe7fc59ad3b0deae5",
+        "evidenceHash": "0xcd83f0cb152ef40146579852ba005d113984e43bcda4ec372e35de934430a92e",
+        "pass": false,
+        "score": 50,
+        "threshold": 100
+      },
+      "utf-8": {
+        "checks": [
+          {
+            "kind": "schema",
+            "pass": true
+          },
+          {
+            "kind": "contains",
+            "pass": false
+          }
+        ],
+        "criteriaHash": "0xf0349ac92a485cb51b1a6365257bb62de687ddd9692ef77af527e18e72d169e9",
+        "evidenceHash": "0x867216bcd9ac9239b7f086c2e4d02955049df78a1f878dd4b3168057dfbb6dd5",
+        "pass": false,
+        "score": 50,
+        "threshold": 100
+      }
+    }
+  }
+}
