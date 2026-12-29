@@ -1,0 +1,7 @@
+target,provider,platform,evaluator_retained,immediate,collector_after_collection,before_pass,after_pass,applicable
+JudgeStandard,990000,0,10000,0,10000,10,10,10
+JudgePlatform,970000,20000,10000,0,10000,4,10,10
+JudgePlatformOnly,980000,20000,0,0,0,4,9,9
+JudgeNoFees,1000000,0,0,0,0,9,9,9
+Deferred,990000,0,10000,0,10000,10,10,10
+Immediate,990000,0,0,10000,10000,4,10,10

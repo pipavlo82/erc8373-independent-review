@@ -1,0 +1,251 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 2.55s
+Compiler run successful!
+
+Ran 10 tests for test/evaluator/ReviewDates.t.sol:ReviewDatesStandard
+[PASS] test_Record_No_After_DecisionFirst() (gas: 480855)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_After_RefundFirst() (gas: 479506)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_At_DecisionFirst() (gas: 480833)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_At_RefundFirst() (gas: 479504)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_Before_DecisionFirst() (gas: 664608)
+Logs:
+  terminal: JobRejected
+  accepted: 1
+  interim: 4
+  final: 4
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_After_DecisionFirst() (gas: 480882)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_After_RefundFirst() (gas: 479489)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_At_DecisionFirst() (gas: 480882)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_At_RefundFirst() (gas: 479487)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_Before_DecisionFirst() (gas: 699217)
+Logs:
+  terminal: JobCompleted
+  accepted: 1
+  interim: 3
+  final: 3
+  client: 0
+  provider: 990000
+  evaluator: 10000
+  treasury: 0
+  escrow: 0
+
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 6.58ms (7.98ms CPU time)
+
+Ran 10 tests for test/evaluator/ReviewDates.t.sol:ReviewDatesPlatform
+[PASS] test_Record_No_After_DecisionFirst() (gas: 510728)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_After_RefundFirst() (gas: 509379)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_At_DecisionFirst() (gas: 510706)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_At_RefundFirst() (gas: 509377)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_No_Before_DecisionFirst() (gas: 694482)
+Logs:
+  terminal: JobRejected
+  accepted: 1
+  interim: 4
+  final: 4
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_After_DecisionFirst() (gas: 510755)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_After_RefundFirst() (gas: 509362)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_At_DecisionFirst() (gas: 510755)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 2
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_At_RefundFirst() (gas: 509360)
+Logs:
+  terminal: JobExpired
+  accepted: 0
+  interim: 5
+  final: 5
+  client: 1000000
+  provider: 0
+  evaluator: 0
+  treasury: 0
+  escrow: 0
+
+[PASS] test_Record_Yes_Before_DecisionFirst() (gas: 750664)
+Logs:
+  terminal: JobCompleted
+  accepted: 1
+  interim: 3
+  final: 3
+  client: 0
+  provider: 970000
+  evaluator: 10000
+  treasury: 20000
+  escrow: 0
+
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 6.62ms (10.96ms CPU time)
+
+Ran 2 test suites in 7.76ms (13.20ms CPU time): 20 tests passed, 0 failed, 0 skipped (20 total tests)

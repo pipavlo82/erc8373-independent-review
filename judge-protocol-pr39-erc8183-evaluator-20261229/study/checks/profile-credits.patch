@@ -1,0 +1,81 @@
+--- a/contracts/test/evaluator/ERC8183EvaluatorProfile.sol
++++ b/contracts/test/evaluator/ERC8183EvaluatorProfile.sol
+@@ -56,6 +56,39 @@
+         return vm.envOr("ERC8183_CONFORMANCE", false);
+     }
+ 
++    struct Credit {
++        address recipient;
++        uint256 amount;
++    }
++
++    // A nonempty plan names the provider and every fee destination on completion.
++    // Declare amounts from the agreed policy before the target processes a decision.
++    function _expectedCredits(uint256) internal view virtual returns (Credit[] memory) {
++        return new Credit[](0);
++    }
++
++    mapping(uint256 => Credit[]) private credits;
++    mapping(uint256 => mapping(address => uint256)) private priorBalance;
++
++    function _captureCredits(uint256 jobId) private {
++        Credit[] memory plan = _expectedCredits(jobId);
++        if (plan.length == 0) return;
++        uint256 total;
++        bool hasProvider;
++        for (uint256 i; i < plan.length; ++i) {
++            address recipient = plan[i].recipient;
++            require(recipient != address(0) && recipient != client && recipient != address(escrow), "invalid payee");
++            for (uint256 j; j < i; ++j) {
++                require(plan[j].recipient != recipient, "combine credits for the same payee");
++            }
++            if (recipient == provider) hasProvider = true;
++            total += plan[i].amount;
++            credits[jobId].push(plan[i]);
++            priorBalance[jobId][recipient] = usdc.balanceOf(recipient);
++        }
++        require(hasProvider && total == BUDGET, "incomplete payout plan");
++    }
++
+     // ───────────── helpers ─────────────
+ 
+     function setUp() public {
+@@ -88,6 +121,7 @@
+         usdc.approve(address(escrow), BUDGET);
+         escrow.fund(jobId, "");
+         vm.stopPrank();
++        _captureCredits(jobId);
+     }
+ 
+     function _deliver(uint256 jobId) internal {
+@@ -113,10 +147,19 @@
+         assertEq(_status(jobId), uint8(expected), why);
+     }
+ 
+-    /// Completed, with the whole budget at the provider and, as its fee, at the evaluator.
++    /// Completion must pay the predeclared recipients. The default covers the provider and retained evaluator fee.
+     function _assertPaid(uint256 jobId, string memory why) internal view {
+         _assertStatus(jobId, AgenticCommerce.JobStatus.Completed, why);
+         assertEq(usdc.balanceOf(client), 0, "the client got money back on a paid job");
++        Credit[] storage plan = credits[jobId];
++        if (plan.length != 0) {
++            for (uint256 i; i < plan.length; ++i) {
++                address recipient = plan[i].recipient;
++                uint256 expected = priorBalance[jobId][recipient] + plan[i].amount;
++                assertEq(usdc.balanceOf(recipient), expected, "wrong payout for declared recipient");
++            }
++            return;
++        }
+         assertEq(
+             usdc.balanceOf(provider) + usdc.balanceOf(_evaluator()) - heldBefore,
+             BUDGET,
+--- a/docs/EVALUATOR-PROFILE.md
++++ b/docs/EVALUATOR-PROFILE.md
+@@ -70,6 +70,7 @@
+ | `_yes`, `_no` | an honest yes and no, sent by whoever may send them. Return false from `_hasNo` if it has no "no" |
+ | `_forgedYes` | a yes that is not genuine, sent by a stranger |
+ | `_moveTheBar` | the best attempt, by whoever could, to change what the job is judged against |
++| `_expectedCredits` | optional plan of exact recipient amounts on completion. Include provider net and all fees, combining amounts for a shared recipient. The default assumes no platform fee and an evaluator fee held until collection. |
+ | `_collectFee` | how its fee leaves it, if it does not pass the fee on by itself |
+ | `_settleBy` | when the refund opens, if that is later than `expiredAt` |
+ 

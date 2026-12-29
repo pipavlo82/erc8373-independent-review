@@ -1,0 +1,127 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 3.83s
+Compiler run successful!
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewDeferred
+[PASS] test_Review_distribution() (gas: 616830)
+Logs:
+  provider: 990000
+  platform: 0
+  evaluator: 10000
+  immediate: 0
+  collector: 10000
+
+[PASS] test_aForgedYesChangesNothing() (gas: 603230)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 601352)
+[PASS] test_control_aNoRefundsTheClient() (gas: 552298)
+[PASS] test_control_aYesPaysTheProvider() (gas: 588969)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 562023)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 561555)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 594809)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 582464)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 595504)
+[PASS] test_theEvaluatorsFeeIsNotStuck() (gas: 599506)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 4.05ms (3.09ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewImmediate
+[PASS] test_Review_distribution() (gas: 616134)
+Logs:
+  provider: 990000
+  platform: 0
+  evaluator: 0
+  immediate: 10000
+  collector: 10000
+
+[PASS] test_aForgedYesChangesNothing() (gas: 607932)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 606054)
+[PASS] test_control_aNoRefundsTheClient() (gas: 552298)
+[PASS] test_control_aYesPaysTheProvider() (gas: 593671)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 562023)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 561555)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 599511)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 582464)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 600206)
+[PASS] test_theEvaluatorsFeeIsNotStuck() (gas: 598835)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 4.04ms (3.11ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgePlatform
+[PASS] test_Review_distribution() (gas: 872671)
+Logs:
+  provider: 970000
+  platform: 20000
+  evaluator: 10000
+  collector: 10000
+
+[PASS] test_aForgedYesChangesNothing() (gas: 861796)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 865083)
+[PASS] test_control_aNoRefundsTheClient() (gas: 777466)
+[PASS] test_control_aYesPaysTheProvider() (gas: 838177)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 604760)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 604283)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 844020)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 639713)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 850596)
+[PASS] test_theEvaluatorsFeeIsNotStuck() (gas: 858370)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 9.60ms (7.75ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgePlatformOnly
+[PASS] test_Review_distribution() (gas: 812050)
+Logs:
+  provider: 980000
+  platform: 20000
+  evaluator: 0
+  collector: 0
+
+[PASS] test_aForgedYesChangesNothing() (gas: 816199)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 819486)
+[PASS] test_control_aNoRefundsTheClient() (gas: 757566)
+[PASS] test_control_aYesPaysTheProvider() (gas: 792580)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 584860)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 584383)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 798423)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 619813)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 804999)
+[SKIP] test_theEvaluatorsFeeIsNotStuck() (gas: 0)
+Suite result: ok. 10 passed; 0 failed; 1 skipped; finished in 5.04ms (8.39ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgeStandard
+[PASS] test_Review_distribution() (gas: 829024)
+Logs:
+  provider: 990000
+  platform: 0
+  evaluator: 10000
+  collector: 10000
+
+[PASS] test_aForgedYesChangesNothing() (gas: 818149)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 821436)
+[PASS] test_control_aNoRefundsTheClient() (gas: 757566)
+[PASS] test_control_aYesPaysTheProvider() (gas: 794530)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 584860)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 584383)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 800373)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 619813)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 806949)
+[PASS] test_theEvaluatorsFeeIsNotStuck() (gas: 814723)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 6.23ms (9.88ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgeNoFees
+[PASS] test_Review_distribution() (gas: 768403)
+Logs:
+  provider: 1000000
+  platform: 0
+  evaluator: 0
+  collector: 0
+
+[PASS] test_aForgedYesChangesNothing() (gas: 772552)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 775839)
+[PASS] test_control_aNoRefundsTheClient() (gas: 737666)
+[PASS] test_control_aYesPaysTheProvider() (gas: 748933)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 564960)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 564483)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 754776)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 599913)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 761352)
+[SKIP] test_theEvaluatorsFeeIsNotStuck() (gas: 0)
+Suite result: ok. 10 passed; 0 failed; 1 skipped; finished in 12.23ms (6.72ms CPU time)
+
+Ran 6 test suites in 13.21ms (41.19ms CPU time): 64 tests passed, 0 failed, 2 skipped (66 total tests)

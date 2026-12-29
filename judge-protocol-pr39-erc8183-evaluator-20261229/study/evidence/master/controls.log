@@ -1,0 +1,15 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 1.81s
+Compiler run successful!
+
+Ran 7 tests for test/evaluator/ReviewPlanControls.t.sol:ReviewPlanControls
+[PASS] test_Plan_duplicateRecipient() (gas: 492677)
+[PASS] test_Plan_missingProvider() (gas: 594824)
+[PASS] test_Plan_positiveInitialBalances() (gas: 915883)
+[PASS] test_Plan_recipientOrder() (gas: 842513)
+[PASS] test_Plan_short() (gas: 594513)
+[PASS] test_Plan_wrongRecipientSameTotal() (gas: 909494)
+[PASS] test_Plan_wrongSplitSameTotal() (gas: 904865)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 3.03ms (3.45ms CPU time)
+
+Ran 1 test suite in 4.67ms (3.03ms CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)

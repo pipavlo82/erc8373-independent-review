@@ -1,0 +1,33 @@
+--- a/contracts/test/evaluator/ReviewFees.t.sol
++++ b/contracts/test/evaluator/ReviewFees.t.sol
+@@ -7,6 +7,16 @@
+ 
+ /// The production JudgeEvaluator with the reference escrow and configurable fees.
+ abstract contract ReviewJudgeFees is JudgeProfile {
++    function _expectedCredits(uint256) internal view virtual override returns (Credit[] memory plan) {
++        (uint256 p, uint256 e) = rates();
++        uint256 treasury = BUDGET * p / 10000;
++        uint256 retained = BUDGET * e / 10000;
++        plan = new Credit[](3);
++        plan[0] = Credit(provider, BUDGET - treasury - retained);
++        plan[1] = Credit(escrow.platformTreasury(), treasury);
++        plan[2] = Credit(_evaluator(), retained);
++    }
++
+     function rates() internal pure virtual returns (uint256 platform, uint256 evaluator);
+ 
+     function _setUpTarget() internal override returns (bool) {
+@@ -112,6 +122,13 @@
+     address internal reviewer = makeAddr("reviewer");
+     address internal payee = makeAddr("fee-recipient");
+     bytes32 internal constant TERM = keccak256("fixed");
++    function _expectedCredits(uint256) internal view virtual override returns (Credit[] memory plan) {
++        plan = new Credit[](3);
++        plan[0] = Credit(provider, 990000);
++        plan[1] = Credit(_evaluator(), direct() ? 0 : 10000);
++        plan[2] = Credit(payee, direct() ? 10000 : 0);
++    }
++
+     function direct() internal pure virtual returns (bool);
+ 
+     function _setUpTarget() internal override returns (bool) {

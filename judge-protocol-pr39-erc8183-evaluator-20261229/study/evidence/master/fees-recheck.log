@@ -1,0 +1,155 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 3.77s
+Compiler run successful!
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewDeferred
+[PASS] test_Review_distribution() (gas: 466241)
+Logs:
+  provider: 990000
+  platform: 0
+  evaluator: 10000
+  immediate: 0
+  collector: 10000
+
+[PASS] test_aForgedYesChangesNothing() (gas: 446145)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 444267)
+[PASS] test_control_aNoRefundsTheClient() (gas: 393710)
+[PASS] test_control_aYesPaysTheProvider() (gas: 431887)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 403431)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 402963)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 437724)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 423872)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 438422)
+[PASS] test_theEvaluatorsFeeIsNotStuck() (gas: 442422)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 4.09ms (3.00ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewImmediate
+[PASS] test_Review_distribution() (gas: 465545)
+Logs:
+  provider: 990000
+  platform: 0
+  evaluator: 0
+  immediate: 10000
+  collector: 10000
+
+[FAIL: part of the budget is missing: 990000 != 1000000] test_aForgedYesChangesNothing() (gas: 533050)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 531172)
+[PASS] test_control_aNoRefundsTheClient() (gas: 393710)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_control_aYesPaysTheProvider() (gas: 518791)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 403431)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 402963)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_deadline_aYesSettlesInTheLastSecond() (gas: 524629)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 423872)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_theBarIsFixedOnceWorkIsDelivered() (gas: 525326)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_theEvaluatorsFeeIsNotStuck() (gas: 520533)
+Suite result: FAILED. 5 passed; 6 failed; 0 skipped; finished in 4.16ms (3.12ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgePlatformOnly
+[PASS] test_Review_distribution() (gas: 659722)
+Logs:
+  provider: 980000
+  platform: 20000
+  evaluator: 0
+  collector: 0
+
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aForgedYesChangesNothing() (gas: 724475)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 727763)
+[PASS] test_control_aNoRefundsTheClient() (gas: 597239)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_control_aYesPaysTheProvider() (gas: 700861)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 424529)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 424052)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_deadline_aYesSettlesInTheLastSecond() (gas: 706702)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 459480)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_theBarIsFixedOnceWorkIsDelivered() (gas: 713280)
+[SKIP] test_theEvaluatorsFeeIsNotStuck() (gas: 0)
+Suite result: FAILED. 5 passed; 5 failed; 1 skipped; finished in 7.84ms (6.59ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgePlatform
+[PASS] test_Review_distribution() (gas: 700442)
+Logs:
+  provider: 970000
+  platform: 20000
+  evaluator: 10000
+  collector: 10000
+
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aForgedYesChangesNothing() (gas: 750172)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 753460)
+[PASS] test_control_aNoRefundsTheClient() (gas: 597239)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_control_aYesPaysTheProvider() (gas: 726558)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 424529)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 424052)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_deadline_aYesSettlesInTheLastSecond() (gas: 732399)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 459480)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_theBarIsFixedOnceWorkIsDelivered() (gas: 738977)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_theEvaluatorsFeeIsNotStuck() (gas: 728300)
+Suite result: FAILED. 5 passed; 6 failed; 0 skipped; finished in 8.76ms (7.50ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgeStandard
+[PASS] test_Review_distribution() (gas: 676695)
+Logs:
+  provider: 990000
+  platform: 0
+  evaluator: 10000
+  collector: 10000
+
+[PASS] test_aForgedYesChangesNothing() (gas: 659324)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 662612)
+[PASS] test_control_aNoRefundsTheClient() (gas: 597239)
+[PASS] test_control_aYesPaysTheProvider() (gas: 635711)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 424529)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 424052)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 641552)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 459480)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 648130)
+[PASS] test_theEvaluatorsFeeIsNotStuck() (gas: 653899)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 6.47ms (7.46ms CPU time)
+
+Ran 11 tests for test/evaluator/ReviewFees.t.sol:ReviewJudgeNoFees
+[PASS] test_Review_distribution() (gas: 635975)
+Logs:
+  provider: 1000000
+  platform: 0
+  evaluator: 0
+  collector: 0
+
+[PASS] test_aForgedYesChangesNothing() (gas: 633627)
+[PASS] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 636915)
+[PASS] test_control_aNoRefundsTheClient() (gas: 597239)
+[PASS] test_control_aYesPaysTheProvider() (gas: 610014)
+[PASS] test_deadline_aLateNoIsRefused() (gas: 424529)
+[PASS] test_deadline_aLateYesIsRefused() (gas: 424052)
+[PASS] test_deadline_aYesSettlesInTheLastSecond() (gas: 615855)
+[PASS] test_deadline_theOrderInsideABlockDoesNotMatter() (gas: 459480)
+[PASS] test_theBarIsFixedOnceWorkIsDelivered() (gas: 622433)
+[SKIP] test_theEvaluatorsFeeIsNotStuck() (gas: 0)
+Suite result: ok. 10 passed; 0 failed; 1 skipped; finished in 6.65ms (7.06ms CPU time)
+
+Ran 6 test suites in 11.81ms (37.97ms CPU time): 47 tests passed, 17 failed, 2 skipped (66 total tests)
+
+Failing tests:
+Encountered 6 failing tests in test/evaluator/ReviewFees.t.sol:ReviewImmediate
+[FAIL: part of the budget is missing: 990000 != 1000000] test_aForgedYesChangesNothing() (gas: 533050)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 531172)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_control_aYesPaysTheProvider() (gas: 518791)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_deadline_aYesSettlesInTheLastSecond() (gas: 524629)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_theBarIsFixedOnceWorkIsDelivered() (gas: 525326)
+[FAIL: part of the budget is missing: 990000 != 1000000] test_theEvaluatorsFeeIsNotStuck() (gas: 520533)
+
+Encountered 6 failing tests in test/evaluator/ReviewFees.t.sol:ReviewJudgePlatform
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aForgedYesChangesNothing() (gas: 750172)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 753460)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_control_aYesPaysTheProvider() (gas: 726558)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_deadline_aYesSettlesInTheLastSecond() (gas: 732399)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_theBarIsFixedOnceWorkIsDelivered() (gas: 738977)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_theEvaluatorsFeeIsNotStuck() (gas: 728300)
+
+Encountered 5 failing tests in test/evaluator/ReviewFees.t.sol:ReviewJudgePlatformOnly
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aForgedYesChangesNothing() (gas: 724475)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_aYesSentTooEarlyDoesNotUseUpTheJob() (gas: 727763)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_control_aYesPaysTheProvider() (gas: 700861)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_deadline_aYesSettlesInTheLastSecond() (gas: 706702)
+[FAIL: part of the budget is missing: 980000 != 1000000] test_theBarIsFixedOnceWorkIsDelivered() (gas: 713280)
+
+Encountered a total of 17 failing tests, 47 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 17 failed tests
