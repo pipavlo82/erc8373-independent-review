@@ -1,0 +1,337 @@
+{
+  "TARGETS": [
+    [
+      "ConformanceReferenceImplementation",
+      "ERC reference code",
+      null
+    ],
+    [
+      "ConformanceCircleArcTestnet",
+      "Circle, Arc testnet",
+      "ARC_TESTNET_RPC"
+    ],
+    [
+      "ConformanceArcBountyArcMainnet",
+      "ArcBounty, Arc mainnet",
+      "ARC_MAINNET_RPC"
+    ],
+    [
+      "ConformanceG2JobsArcMainnet",
+      "G2 Jobs, Arc mainnet",
+      "ARC_MAINNET_RPC"
+    ],
+    [
+      "ConformanceVirtualsBase",
+      "Virtuals V3, Base",
+      "BASE_RPC"
+    ],
+    [
+      "ConformanceBnbChain",
+      "BNB Chain, BSC",
+      "BSC_RPC"
+    ],
+    [
+      "ConformanceReferencePR2144",
+      "ERC reference code as proposed in ethereum/ERCs#2144",
+      null
+    ],
+    [
+      "ConformanceReferencePR2144Narrowed",
+      "the same PR narrowed to the expectedBudget check (56c28eb)",
+      null
+    ],
+    [
+      "ConformanceBaseContracts142e669",
+      "erc-8183/base-contracts at 142e669",
+      null
+    ],
+    [
+      "ConformanceReferencePR2439",
+      "ERC reference code as proposed in ethereum/ERCs#2439 (ba3ec88)",
+      null
+    ]
+  ],
+  "PROPOSED": [
+    [
+      "test_proposed_complete_worksUntilSettleBy",
+      "complete works one second before settleBy"
+    ],
+    [
+      "test_proposed_complete_revertsFromSettleBy",
+      "complete reverts at settleBy"
+    ],
+    [
+      "test_proposed_reject_revertsFromSettleBy",
+      "reject of submitted work reverts at settleBy"
+    ],
+    [
+      "test_proposed_claimRefund_revertsBeforeSettleBy",
+      "claimRefund of submitted work reverts one second before settleBy"
+    ],
+    [
+      "test_proposed_claimRefund_opensAtSettleBy",
+      "claimRefund of submitted work succeeds at settleBy"
+    ],
+    [
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid",
+      "complete and claimRefund in one block at settleBy: either order ends the same way"
+    ],
+    [
+      "test_proposed_submit_revertsFromExpiredAt",
+      "submit reverts at expiredAt (our addition, in ethereum/ERCs#2439 since d8bbfe7)"
+    ],
+    [
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt",
+      "reject of a Funded job reverts at expiredAt (asked for in ethereum/ERCs#2439 on 2026-12-29)"
+    ]
+  ],
+  "HOOKS": [
+    [
+      "test_hooks_setProvider_isCalledAround",
+      "setProvider: the hook is called before and after it",
+      "SHALL"
+    ],
+    [
+      "test_hooks_setBudget_isCalledAround",
+      "setBudget: the hook is called before and after it",
+      "SHALL"
+    ],
+    [
+      "test_hooks_fund_isCalledAround",
+      "fund: the hook is called before and after it",
+      "SHALL"
+    ],
+    [
+      "test_hooks_submit_isCalledAround",
+      "submit: the hook is called before and after it",
+      "SHALL"
+    ],
+    [
+      "test_hooks_complete_isCalledAround",
+      "complete: the hook is called before and after it",
+      "SHALL"
+    ],
+    [
+      "test_hooks_reject_isCalledAround",
+      "reject: the hook is called before and after it",
+      "SHALL"
+    ],
+    [
+      "test_hooks_setProvider_data",
+      "setProvider: data is abi.encode(provider, optParams)",
+      "stated"
+    ],
+    [
+      "test_hooks_setBudget_data",
+      "setBudget: data is abi.encode(amount, optParams)",
+      "stated"
+    ],
+    [
+      "test_hooks_fund_data",
+      "fund: data is optParams as it is",
+      "stated"
+    ],
+    [
+      "test_hooks_submit_data",
+      "submit: data is abi.encode(deliverable, optParams)",
+      "stated"
+    ],
+    [
+      "test_hooks_complete_data",
+      "complete: data is abi.encode(reason, optParams)",
+      "stated"
+    ],
+    [
+      "test_hooks_reject_data",
+      "reject: data is abi.encode(reason, optParams)",
+      "stated"
+    ],
+    [
+      "test_hooks_aRefusalBeforeStopsTheCall",
+      "a hook that reverts in beforeAction stops the call",
+      "stated"
+    ],
+    [
+      "test_hooks_aRefusalAfterUndoesTheCall",
+      "a hook that reverts in afterAction undoes the call",
+      "stated"
+    ],
+    [
+      "test_hooks_aJobWithoutAHookWorks",
+      "a job without a hook works as if there were no hooks",
+      "SHALL"
+    ],
+    [
+      "test_hooks_claimRefund_isNeverHooked",
+      "claimRefund never calls the hook, so no hook can block a refund",
+      "SHALL"
+    ],
+    [
+      "test_hooks_reentry_aJobIsPaidOnce",
+      "a hook that calls back into the escrow cannot get one job paid twice",
+      "SHALL"
+    ],
+    [
+      "test_hooks_theHookHasNoPowers",
+      "the hook itself cannot change a job",
+      "MUST"
+    ],
+    [
+      "test_should_hooks_theirGasIsLimited",
+      "hook calls have a gas limit",
+      "SHOULD"
+    ]
+  ],
+  "RULES": [
+    [
+      "test_createJob_opensAJobForTheCaller",
+      "createJob opens an Open job with client = caller",
+      "SHALL"
+    ],
+    [
+      "test_createJob_revertsWithoutAnEvaluator",
+      "createJob reverts if the evaluator is zero",
+      "SHALL"
+    ],
+    [
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture",
+      "createJob reverts unless expiredAt is in the future",
+      "SHALL"
+    ],
+    [
+      "test_setProvider_clientOnlyOnceAndNeverZero",
+      "setProvider: client only, once, never zero (when a job may start without one)",
+      "SHALL"
+    ],
+    [
+      "test_fund_revertsWhileTheProviderIsUnset",
+      "fund reverts while the provider is unset",
+      "SHALL"
+    ],
+    [
+      "test_setBudget_theClientMaySetIt",
+      "setBudget may be called by the client",
+      "SHALL"
+    ],
+    [
+      "test_setBudget_theProviderMaySetIt",
+      "setBudget may be called by the provider",
+      "SHALL"
+    ],
+    [
+      "test_setBudget_revertsForAnyoneElse",
+      "setBudget reverts for anyone else",
+      "SHALL"
+    ],
+    [
+      "test_setBudget_revertsOnceFunded",
+      "setBudget reverts once the job is not Open",
+      "SHALL"
+    ],
+    [
+      "test_fund_revertsForAnyoneButTheClient",
+      "fund reverts unless the caller is the client",
+      "SHALL"
+    ],
+    [
+      "test_fund_revertsWhenTheBudgetIsZero",
+      "fund reverts if the budget is zero",
+      "SHALL"
+    ],
+    [
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne",
+      "fund reverts if budget != expectedBudget (front-running guard)",
+      "SHALL"
+    ],
+    [
+      "test_fund_movesExactlyTheBudgetIntoEscrow",
+      "fund pulls exactly the budget into escrow and sets Funded",
+      "SHALL"
+    ],
+    [
+      "test_fund_revertsOnceFunded",
+      "fund reverts unless the job is Open",
+      "SHALL"
+    ],
+    [
+      "test_submit_revertsForAnyoneButTheProvider",
+      "submit reverts unless the caller is the provider",
+      "SHALL"
+    ],
+    [
+      "test_submit_revertsUnlessFunded",
+      "submit reverts unless the job is Funded",
+      "SHALL"
+    ],
+    [
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable",
+      "submit sets Submitted and emits the deliverable",
+      "SHALL"
+    ],
+    [
+      "test_complete_revertsForAnyoneButTheEvaluator",
+      "complete reverts unless the caller is the evaluator",
+      "SHALL"
+    ],
+    [
+      "test_complete_revertsUnlessSubmitted",
+      "complete reverts unless the job is Submitted",
+      "SHALL"
+    ],
+    [
+      "test_complete_paysTheProviderFromTheEscrow",
+      "complete pays the provider (fees only on completion)",
+      "SHALL"
+    ],
+    [
+      "test_reject_anOpenJobByTheClientOnly",
+      "reject of an Open job: client only",
+      "SHALL"
+    ],
+    [
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull",
+      "reject of a Funded job: evaluator only, full refund",
+      "SHALL"
+    ],
+    [
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull",
+      "reject of a Submitted job: evaluator only, full refund",
+      "SHALL"
+    ],
+    [
+      "test_claimRefund_revertsBeforeExpiry",
+      "claimRefund reverts before expiredAt",
+      "SHALL"
+    ],
+    [
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull",
+      "claimRefund of a Funded job at expiredAt refunds in full",
+      "SHALL"
+    ],
+    [
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull",
+      "claimRefund of a Submitted job at expiredAt refunds in full",
+      "SHALL"
+    ],
+    [
+      "test_claimRefund_revertsForOpenOrSettledJobs",
+      "claimRefund reverts unless the job is Funded or Submitted",
+      "SHALL"
+    ],
+    [
+      "test_completed_isFinal",
+      "Completed is terminal, and its money moves once",
+      "SHALL"
+    ],
+    [
+      "test_rejectedAndExpired_areFinal",
+      "Rejected and Expired are terminal, and their money moves once",
+      "SHALL"
+    ],
+    [
+      "test_should_claimRefund_anyoneMayTriggerIt",
+      "anyone may trigger a refund after expiry",
+      "RECOMMENDED"
+    ]
+  ]
+}

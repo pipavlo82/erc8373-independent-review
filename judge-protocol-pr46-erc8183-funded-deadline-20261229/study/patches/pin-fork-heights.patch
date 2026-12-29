@@ -1,0 +1,113 @@
+diff --git a/contracts/script/conformance-matrix.mjs b/contracts/script/conformance-matrix.mjs
+index 707350b..b5f601f 100644
+--- a/contracts/script/conformance-matrix.mjs
++++ b/contracts/script/conformance-matrix.mjs
+@@ -4,6 +4,7 @@
+ // towards the first. Forks use public RPC endpoints unless ARC_TESTNET_RPC, ARC_MAINNET_RPC, BASE_RPC or BSC_RPC are set. Read-only: nothing is
+ // sent to any chain; every job is created on a local fork.
+ //   node script/conformance-matrix.mjs > ../docs/conformance-matrix.md
++// Set e.g. BASE_RPC_BLOCK=76803285 to replay a height. Otherwise sample each chain before Forge starts.
+ import { execFileSync } from "node:child_process";
+ import { fileURLToPath } from "node:url";
+ 
+@@ -101,8 +102,8 @@ export const PROPOSED = [
+ // Where each target keeps the evaluator's deadline (_settleBy in its test contract).
+ export const SETTLE_BY = ["expiredAt", "expiredAt", "expiredAt", "submission + review window", "expiredAt + 15 minutes", "expiredAt", "expiredAt", "expiredAt", "expiredAt + 1 hour", "expiredAt"];
+ 
+-function runForge() {
+-  const env = { ...process.env, ...RPC, ERC8183_CONFORMANCE: "1", ERC8183_PROPOSED: "1", ERC8183_HOOKS: "1" };
++function runForge(forks) {
++  const env = { ...process.env, ...forks, ERC8183_CONFORMANCE: "1", ERC8183_PROPOSED: "1", ERC8183_HOOKS: "1" };
+   const cwd = fileURLToPath(new URL("..", import.meta.url));
+   let out;
+   try {
+@@ -115,7 +116,32 @@ function runForge() {
+ 
+ async function blockOf(url) {
+   const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "eth_blockNumber", params: [] }) });
+-  return Number(BigInt((await res.json()).result));
++  const height = (await res.json()).result;
++  if (!res.ok || !/^0x[0-9a-f]+$/i.test(height)) throw new Error("no block number");
++  return Number(BigInt(height));
++}
++
++// Each network gets one height, including the two targets sharing Arc mainnet.
++export async function pinForks(rpc, env = process.env, sample = blockOf) {
++  const forks = { ...rpc };
++  const blocks = {};
++  for (const [name, url] of Object.entries(rpc)) {
++    const key = name + "_BLOCK";
++    let height = env[key];
++    if (height === undefined) {
++      try { height = await sample(url); }
++      catch {
++        forks[name] = ""; // setUp skips this target instead of falling back to latest
++        blocks[name] = "unknown";
++        continue;
++      }
++    }
++    if (!/^[1-9][0-9]*$/.test(String(height)) || !Number.isSafeInteger(Number(height))) {
++      throw new Error(key + " must be a positive decimal block number");
++    }
++    blocks[name] = forks[key] = String(height);
++  }
++  return { forks, blocks };
+ }
+ 
+ // Why a test of the suite skips itself because its rule does not apply, in its own words.
+@@ -152,12 +178,9 @@ export function matrix(results) {
+ }
+ 
+ if (process.argv[1] === fileURLToPath(import.meta.url)) {
+-  const results = runForge();
++  const { forks, blocks } = await pinForks(RPC);
++  const results = runForge(forks);
+   const { rows, proposedRows, hookRows, totals } = matrix(results);
+-  const blocks = {};
+-  for (const [name, url] of Object.entries(RPC)) {
+-    try { blocks[name] = await blockOf(url); } catch { blocks[name] = "unknown"; }
+-  }
+   const head = ["Rule", "Level", ...TARGETS.map(([, label]) => label)];
+   const line = (cells) => `| ${cells.join(" | ")} |`;
+   console.log(`Measured ${new Date().toISOString().slice(0, 10)} on forks of Arc testnet (block ${blocks.ARC_TESTNET_RPC}), Arc mainnet (block ${blocks.ARC_MAINNET_RPC}), Base (block ${blocks.BASE_RPC}) and BSC (block ${blocks.BSC_RPC}).\n`);
+diff --git a/contracts/test/conformance/BnbChain.t.sol b/contracts/test/conformance/BnbChain.t.sol
+index 218c972..5ee120b 100644
+--- a/contracts/test/conformance/BnbChain.t.sol
++++ b/contracts/test/conformance/BnbChain.t.sol
+@@ -15,7 +15,9 @@ contract ConformanceBnbChain is AnyEscrow {
+     function _setUpTarget() internal override returns (bool) {
+         string memory rpc = vm.envOr("BSC_RPC", string(""));
+         if (bytes(rpc).length == 0) return false;
+-        vm.createSelectFork(rpc);
++        uint256 height = vm.envOr("BSC_RPC_BLOCK", uint256(0));
++        if (height == 0) vm.createSelectFork(rpc);
++        else vm.createSelectFork(rpc, height);
+         assertEq(block.chainid, 56, "BSC_RPC serves another chain");
+         _learn(address(0));
+         return true;
+diff --git a/contracts/test/conformance/Targets.t.sol b/contracts/test/conformance/Targets.t.sol
+index d9cdb9f..f239ebb 100644
+--- a/contracts/test/conformance/Targets.t.sol
++++ b/contracts/test/conformance/Targets.t.sol
+@@ -83,7 +83,9 @@ abstract contract ArcFork is ReferenceShapes {
+     function _setUpTarget() internal virtual override returns (bool) {
+         string memory rpc = vm.envOr(_rpcVar(), string(""));
+         if (bytes(rpc).length == 0) return false;
+-        vm.createSelectFork(rpc);
++        uint256 height = vm.envOr(string.concat(_rpcVar(), "_BLOCK"), uint256(0));
++        if (height == 0) vm.createSelectFork(rpc);
++        else vm.createSelectFork(rpc, height);
+         assertEq(block.chainid, _chainId(), string.concat(_rpcVar(), " serves another chain"));
+         assertGt(_escrow().code.length, 0, "no escrow at this address");
+         (bool ok, bytes memory ret) = _escrow().staticcall(abi.encodeWithSignature("paymentToken()"));
+@@ -385,7 +387,9 @@ contract ConformanceVirtualsBase is ReferenceShapes {
+     function _setUpTarget() internal override returns (bool) {
+         string memory rpc = vm.envOr("BASE_RPC", string(""));
+         if (bytes(rpc).length == 0) return false;
+-        vm.createSelectFork(rpc);
++        uint256 height = vm.envOr("BASE_RPC_BLOCK", uint256(0));
++        if (height == 0) vm.createSelectFork(rpc);
++        else vm.createSelectFork(rpc, height);
+         assertEq(block.chainid, 8453, "BASE_RPC serves another chain");
+         (bool ok, bytes memory ret) = ESCROW.staticcall(abi.encodeWithSignature("paymentToken()"));
+         assertTrue(ok && abi.decode(ret, (address)) == BASE_USDC, "the escrow does not pay in Base USDC");

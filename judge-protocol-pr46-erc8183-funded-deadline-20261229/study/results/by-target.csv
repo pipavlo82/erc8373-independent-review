@@ -1,0 +1,11 @@
+target,required,recommended,hook_pass,hook_fail,hook_na,proposed
+ConformanceReferenceImplementation,25/29,1,11,7,1,3/8
+ConformanceCircleArcTestnet,25/29,1,11,7,1,3/8
+ConformanceArcBountyArcMainnet,25/29,1,11,7,1,3/8
+ConformanceG2JobsArcMainnet,28/29,1,0,0,19,5/8
+ConformanceVirtualsBase,22/29,1,11,7,1,4/8
+ConformanceBnbChain,28/29,1,18,1,0,4/8
+ConformanceReferencePR2144,29/29,1,11,7,1,3/8
+ConformanceReferencePR2144Narrowed,26/29,1,11,7,1,3/8
+ConformanceBaseContracts142e669,23/29,1,11,7,1,4/8
+ConformanceReferencePR2439,25/29,1,11,7,1,7/8

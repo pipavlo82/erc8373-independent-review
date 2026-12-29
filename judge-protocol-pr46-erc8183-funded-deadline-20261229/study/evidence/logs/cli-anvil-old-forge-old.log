@@ -1,0 +1,60 @@
+TAP version 13
+# TEST46 1 OBS46 ["Failure","FOUNDRY::SKIPthe hook is stored and never called: a kernel without hooks, which the draft allows"]
+# TEST46 1 OBS46 ["Failure","FOUNDRY::SKIPnot measured: createJob refuses the hook of the test"]
+# Subtest: an escrow that never calls its hook has none: the hook rules do not apply, and nothing fails
+not ok 1 - an escrow that never calls its hook has none: the hook rules do not apply, and nothing fails
+  ---
+  duration_ms: 4806.323301
+  type: 'test'
+  location: '<scratch>/diagnostic/conformance/test/check.test.mjs:180:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file://<scratch>/diagnostic/conformance/test/check.test.mjs:182:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: an escrow that refuses the hook of the tests: the hook rules are not measured, in one line, and never broken
+not ok 2 - an escrow that refuses the hook of the tests: the hook rules are not measured, in one line, and never broken
+  ---
+  duration_ms: 360.888394
+  type: 'test'
+  location: '<scratch>/diagnostic/conformance/test/check.test.mjs:188:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 2
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 2
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file://<scratch>/diagnostic/conformance/test/check.test.mjs:190:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5298.450231

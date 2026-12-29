@@ -1,0 +1,58 @@
+category,test,original,with_guard
+SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+SHALL,test_setBudget_revertsOnceFunded,pass,pass
+SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,FAIL: funded although expectedBudget differs from the budget,FAIL: funded although expectedBudget differs from the budget
+SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+SHALL,test_fund_revertsOnceFunded,pass,pass
+SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+SHALL,test_completed_isFinal,pass,pass
+SHALL,test_rejectedAndExpired_areFinal,pass,pass
+RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+HOOKS,test_hooks_fund_isCalledAround,pass,pass
+HOOKS,test_hooks_submit_isCalledAround,pass,pass
+HOOKS,test_hooks_complete_isCalledAround,pass,pass
+HOOKS,test_hooks_reject_isCalledAround,pass,pass
+HOOKS,test_hooks_setProvider_data,n/a,n/a
+HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+PROPOSED,test_proposed_complete_revertsFromSettleBy,pass,pass
+PROPOSED,test_proposed_reject_revertsFromSettleBy,pass,pass
+PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,pass,pass
+PROPOSED,test_proposed_submit_revertsFromExpiredAt,pass,pass
+PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,pass

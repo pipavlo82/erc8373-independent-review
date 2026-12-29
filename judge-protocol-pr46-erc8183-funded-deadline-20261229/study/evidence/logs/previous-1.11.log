@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: an escrow that never calls its hook has none: the hook rules do not apply, and nothing fails
+ok 1 - an escrow that never calls its hook has none: the hook rules do not apply, and nothing fails
+  ---
+  duration_ms: 11261.530144
+  type: 'test'
+  ...
+# Subtest: an escrow that refuses the hook of the tests: the hook rules are not measured, in one line, and never broken
+ok 2 - an escrow that refuses the hook of the tests: the hook rules are not measured, in one line, and never broken
+  ---
+  duration_ms: 200.326555
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11570.632935

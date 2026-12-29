@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: each height is sampled once and the string passed to Forge equals the label
+ok 1 - each height is sampled once and the string passed to Forge equals the label
+  ---
+  duration_ms: 2.9668
+  type: 'test'
+  ...
+# Subtest: a supplied height needs no latest-block query
+ok 2 - a supplied height needs no latest-block query
+  ---
+  duration_ms: 0.2304
+  type: 'test'
+  ...
+# Subtest: a missing block never becomes an unpinned fork
+ok 3 - a missing block never becomes an unpinned fork
+  ---
+  duration_ms: 0.2774
+  type: 'test'
+  ...
+# Subtest: invalid override values cannot select latest or round to an unintended height
+ok 4 - invalid override values cannot select latest or round to an unintended height
+  ---
+  duration_ms: 1.02
+  type: 'test'
+  ...
+# Subtest: malformed block response omits the network
+ok 5 - malformed block response omits the network
+  ---
+  duration_ms: 0.9731
+  type: 'test'
+  ...
+# Subtest: JSON-RPC block numbers are converted exactly once
+ok 6 - JSON-RPC block numbers are converted exactly once
+  ---
+  duration_ms: 0.3602
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 19.1694

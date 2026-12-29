@@ -1,0 +1,26 @@
+{
+  "ARC_TESTNET_RPC": {
+    "number": 79883189,
+    "hash": "0x4fdabb4cf2fed40a9147d050ee3812e7ae5fedbb4779f6fcfb8e2fcaf7a9e20e",
+    "stateRoot": "0xb30f14fbc53e892941b6d155b26f2706ea932f2872422586eadd8ade89308e86",
+    "timestamp": 1798551031
+  },
+  "ARC_MAINNET_RPC": {
+    "number": 38915708,
+    "hash": "0xd3a09b8651b942a44a8d5603edfaab9aa0737188c8e57a87f38c459d9efa1b3e",
+    "stateRoot": "0xc74e27100a71687e6ca260a0f4c8e87a6f8b377482de893ad9a09085c0b95b61",
+    "timestamp": 1798551032
+  },
+  "BASE_RPC": {
+    "number": 76803285,
+    "hash": "0xbb0bcc557edc539d22fe92cabca107d126ce393108321b7eff6ce725372d8982",
+    "stateRoot": "0x746191619f6cbe2909d6e6b3d3344f5d8392eb2cfd8a805709fc18726fefbbd4",
+    "timestamp": 1798551032
+  },
+  "BSC_RPC": {
+    "number": 142184146,
+    "hash": "0xc99f66be5fc63d6eebe59c841cb8635972a0d43accf9e3d71bb06af7b26c57eb",
+    "stateRoot": "0x713148906304561c31978f98fdaf12830c759d88d46b110fcfad029be6f36484",
+    "timestamp": 1798551032
+  }
+}

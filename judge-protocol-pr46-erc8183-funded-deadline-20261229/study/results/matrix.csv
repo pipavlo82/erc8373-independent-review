@@ -1,0 +1,571 @@
+target,category,test,published,measured
+ConformanceReferenceImplementation,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceReferenceImplementation,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceReferenceImplementation,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceReferenceImplementation,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceReferenceImplementation,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceReferenceImplementation,SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+ConformanceReferenceImplementation,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceReferenceImplementation,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceReferenceImplementation,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceReferenceImplementation,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceReferenceImplementation,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceReferenceImplementation,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,FAIL: funded although expectedBudget differs from the budget,FAIL: funded although expectedBudget differs from the budget
+ConformanceReferenceImplementation,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceReferenceImplementation,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceReferenceImplementation,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceReferenceImplementation,SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+ConformanceReferenceImplementation,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceReferenceImplementation,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceReferenceImplementation,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceReferenceImplementation,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceReferenceImplementation,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceReferenceImplementation,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferenceImplementation,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferenceImplementation,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceReferenceImplementation,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferenceImplementation,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferenceImplementation,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceReferenceImplementation,SHALL,test_completed_isFinal,pass,pass
+ConformanceReferenceImplementation,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceReferenceImplementation,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceReferenceImplementation,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceReferenceImplementation,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferenceImplementation,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferenceImplementation,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferenceImplementation,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferenceImplementation,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferenceImplementation,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceReferenceImplementation,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceReferenceImplementation,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceReferenceImplementation,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceReferenceImplementation,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceReferenceImplementation,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceReferenceImplementation,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceReferenceImplementation,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceReferenceImplementation,PROPOSED,test_proposed_submit_revertsFromExpiredAt,FAIL: work was accepted although the refund was open,FAIL: work was accepted although the refund was open
+ConformanceReferenceImplementation,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceCircleArcTestnet,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+ConformanceCircleArcTestnet,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceCircleArcTestnet,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,FAIL: funded although expectedBudget differs from the budget,FAIL: funded although expectedBudget differs from the budget
+ConformanceCircleArcTestnet,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+ConformanceCircleArcTestnet,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_completed_isFinal,pass,pass
+ConformanceCircleArcTestnet,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceCircleArcTestnet,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceCircleArcTestnet,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceCircleArcTestnet,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceCircleArcTestnet,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceCircleArcTestnet,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceCircleArcTestnet,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceCircleArcTestnet,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceCircleArcTestnet,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceCircleArcTestnet,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_submit_revertsFromExpiredAt,FAIL: work was accepted although the refund was open,FAIL: work was accepted although the refund was open
+ConformanceCircleArcTestnet,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceArcBountyArcMainnet,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+ConformanceArcBountyArcMainnet,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceArcBountyArcMainnet,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,FAIL: funded although expectedBudget differs from the budget,FAIL: funded although expectedBudget differs from the budget
+ConformanceArcBountyArcMainnet,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+ConformanceArcBountyArcMainnet,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_completed_isFinal,pass,pass
+ConformanceArcBountyArcMainnet,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceArcBountyArcMainnet,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceArcBountyArcMainnet,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_submit_revertsFromExpiredAt,FAIL: work was accepted although the refund was open,FAIL: work was accepted although the refund was open
+ConformanceArcBountyArcMainnet,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceG2JobsArcMainnet,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_setBudget_theClientMaySetIt,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_fund_revertsWhenTheBudgetIsZero,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_submit_revertsUnlessFunded,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,FAIL: claimRefund of submitted work at expiredAt reverts,FAIL: claimRefund of submitted work at expiredAt reverts
+ConformanceG2JobsArcMainnet,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_completed_isFinal,pass,pass
+ConformanceG2JobsArcMainnet,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceG2JobsArcMainnet,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_setProvider_isCalledAround,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_setBudget_isCalledAround,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_fund_isCalledAround,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_submit_isCalledAround,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_complete_isCalledAround,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_reject_isCalledAround,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_setBudget_data,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_fund_data,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_submit_data,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_complete_data,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_reject_data,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_aJobWithoutAHookWorks,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_claimRefund_isNeverHooked,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_reentry_aJobIsPaidOnce,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_hooks_theHookHasNoPowers,n/a,n/a
+ConformanceG2JobsArcMainnet,HOOKS,test_should_hooks_theirGasIsLimited,n/a,n/a
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_reject_revertsFromSettleBy,pass,pass
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,FAIL: claimRefund of submitted work at settleBy reverts,FAIL: claimRefund of submitted work at settleBy reverts
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,pass,pass
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_submit_revertsFromExpiredAt,pass,pass
+ConformanceG2JobsArcMainnet,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceVirtualsBase,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceVirtualsBase,SHALL,test_createJob_revertsWithoutAnEvaluator,FAIL: a zero evaluator was accepted,FAIL: a zero evaluator was accepted
+ConformanceVirtualsBase,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceVirtualsBase,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceVirtualsBase,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceVirtualsBase,SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+ConformanceVirtualsBase,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceVirtualsBase,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceVirtualsBase,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceVirtualsBase,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceVirtualsBase,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceVirtualsBase,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,pass,pass
+ConformanceVirtualsBase,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceVirtualsBase,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceVirtualsBase,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceVirtualsBase,SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+ConformanceVirtualsBase,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceVirtualsBase,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceVirtualsBase,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceVirtualsBase,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceVirtualsBase,SHALL,test_reject_anOpenJobByTheClientOnly,FAIL: the provider rejected an Open job,FAIL: the provider rejected an Open job
+ConformanceVirtualsBase,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceVirtualsBase,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceVirtualsBase,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceVirtualsBase,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceVirtualsBase,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,FAIL: claimRefund of submitted work at expiredAt reverts,FAIL: claimRefund of submitted work at expiredAt reverts
+ConformanceVirtualsBase,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,FAIL: an Open job was refunded,FAIL: an Open job was refunded
+ConformanceVirtualsBase,SHALL,test_completed_isFinal,pass,pass
+ConformanceVirtualsBase,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceVirtualsBase,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceVirtualsBase,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceVirtualsBase,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceVirtualsBase,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceVirtualsBase,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceVirtualsBase,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceVirtualsBase,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceVirtualsBase,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceVirtualsBase,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceVirtualsBase,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceVirtualsBase,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceVirtualsBase,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceVirtualsBase,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceVirtualsBase,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceVirtualsBase,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceVirtualsBase,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceVirtualsBase,PROPOSED,test_proposed_submit_revertsFromExpiredAt,pass,pass
+ConformanceVirtualsBase,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceBnbChain,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceBnbChain,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceBnbChain,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceBnbChain,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceBnbChain,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceBnbChain,SHALL,test_setBudget_theClientMaySetIt,pass,pass
+ConformanceBnbChain,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceBnbChain,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceBnbChain,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceBnbChain,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceBnbChain,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceBnbChain,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,pass,pass
+ConformanceBnbChain,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceBnbChain,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceBnbChain,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceBnbChain,SHALL,test_submit_revertsUnlessFunded,pass,pass
+ConformanceBnbChain,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceBnbChain,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceBnbChain,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceBnbChain,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceBnbChain,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceBnbChain,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceBnbChain,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceBnbChain,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceBnbChain,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceBnbChain,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+ConformanceBnbChain,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceBnbChain,SHALL,test_completed_isFinal,pass,pass
+ConformanceBnbChain,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceBnbChain,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_setProvider_isCalledAround,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_setProvider_data,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_setBudget_data,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_fund_data,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_submit_data,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_complete_data,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_reject_data,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_aJobWithoutAHookWorks,FAIL: a job without a hook is refused,FAIL: a job without a hook is refused
+ConformanceBnbChain,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceBnbChain,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceBnbChain,HOOKS,test_should_hooks_theirGasIsLimited,pass,pass
+ConformanceBnbChain,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceBnbChain,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceBnbChain,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceBnbChain,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceBnbChain,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceBnbChain,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceBnbChain,PROPOSED,test_proposed_submit_revertsFromExpiredAt,pass,pass
+ConformanceBnbChain,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceReferencePR2144,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceReferencePR2144,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceReferencePR2144,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceReferencePR2144,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceReferencePR2144,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceReferencePR2144,SHALL,test_setBudget_theClientMaySetIt,pass,pass
+ConformanceReferencePR2144,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceReferencePR2144,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceReferencePR2144,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceReferencePR2144,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceReferencePR2144,SHALL,test_fund_revertsWhenTheBudgetIsZero,pass,pass
+ConformanceReferencePR2144,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,pass,pass
+ConformanceReferencePR2144,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceReferencePR2144,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceReferencePR2144,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceReferencePR2144,SHALL,test_submit_revertsUnlessFunded,pass,pass
+ConformanceReferencePR2144,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceReferencePR2144,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceReferencePR2144,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceReferencePR2144,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceReferencePR2144,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceReferencePR2144,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferencePR2144,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferencePR2144,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceReferencePR2144,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferencePR2144,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferencePR2144,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceReferencePR2144,SHALL,test_completed_isFinal,pass,pass
+ConformanceReferencePR2144,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceReferencePR2144,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceReferencePR2144,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceReferencePR2144,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceReferencePR2144,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceReferencePR2144,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceReferencePR2144,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceReferencePR2144,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceReferencePR2144,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceReferencePR2144,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceReferencePR2144,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceReferencePR2144,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceReferencePR2144,PROPOSED,test_proposed_submit_revertsFromExpiredAt,FAIL: work was accepted although the refund was open,FAIL: work was accepted although the refund was open
+ConformanceReferencePR2144,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceReferencePR2144Narrowed,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+ConformanceReferencePR2144Narrowed,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceReferencePR2144Narrowed,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+ConformanceReferencePR2144Narrowed,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_completed_isFinal,pass,pass
+ConformanceReferencePR2144Narrowed,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceReferencePR2144Narrowed,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceReferencePR2144Narrowed,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_submit_revertsFromExpiredAt,FAIL: work was accepted although the refund was open,FAIL: work was accepted although the refund was open
+ConformanceReferencePR2144Narrowed,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceBaseContracts142e669,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+ConformanceBaseContracts142e669,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceBaseContracts142e669,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+ConformanceBaseContracts142e669,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_reject_anOpenJobByTheClientOnly,FAIL: the provider rejected an Open job,FAIL: the provider rejected an Open job
+ConformanceBaseContracts142e669,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,FAIL: claimRefund of submitted work at expiredAt reverts,FAIL: claimRefund of submitted work at expiredAt reverts
+ConformanceBaseContracts142e669,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,FAIL: an Open job was refunded,FAIL: an Open job was refunded
+ConformanceBaseContracts142e669,SHALL,test_completed_isFinal,pass,pass
+ConformanceBaseContracts142e669,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceBaseContracts142e669,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceBaseContracts142e669,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceBaseContracts142e669,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceBaseContracts142e669,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceBaseContracts142e669,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceBaseContracts142e669,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceBaseContracts142e669,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceBaseContracts142e669,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceBaseContracts142e669,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_complete_revertsFromSettleBy,FAIL: the evaluator could still pay the provider,FAIL: the evaluator could still pay the provider
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_reject_revertsFromSettleBy,FAIL: the evaluator could still reject the work,FAIL: the evaluator could still reject the work
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,FAIL: the order of two transactions decided who was paid,FAIL: the order of two transactions decided who was paid
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_submit_revertsFromExpiredAt,pass,pass
+ConformanceBaseContracts142e669,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open
+ConformanceReferencePR2439,SHALL,test_createJob_opensAJobForTheCaller,pass,pass
+ConformanceReferencePR2439,SHALL,test_createJob_revertsWithoutAnEvaluator,pass,pass
+ConformanceReferencePR2439,SHALL,test_createJob_revertsWhenExpiryIsNotInTheFuture,pass,pass
+ConformanceReferencePR2439,SHALL,test_setProvider_clientOnlyOnceAndNeverZero,pass,pass
+ConformanceReferencePR2439,SHALL,test_fund_revertsWhileTheProviderIsUnset,pass,pass
+ConformanceReferencePR2439,SHALL,test_setBudget_theClientMaySetIt,FAIL: setBudget by the client reverts,FAIL: setBudget by the client reverts
+ConformanceReferencePR2439,SHALL,test_setBudget_theProviderMaySetIt,pass,pass
+ConformanceReferencePR2439,SHALL,test_setBudget_revertsForAnyoneElse,pass,pass
+ConformanceReferencePR2439,SHALL,test_setBudget_revertsOnceFunded,pass,pass
+ConformanceReferencePR2439,SHALL,test_fund_revertsForAnyoneButTheClient,pass,pass
+ConformanceReferencePR2439,SHALL,test_fund_revertsWhenTheBudgetIsZero,FAIL: a zero-budget job was funded,FAIL: a zero-budget job was funded
+ConformanceReferencePR2439,SHALL,test_fund_revertsWhenTheBudgetIsNotTheExpectedOne,FAIL: funded although expectedBudget differs from the budget,FAIL: funded although expectedBudget differs from the budget
+ConformanceReferencePR2439,SHALL,test_fund_movesExactlyTheBudgetIntoEscrow,pass,pass
+ConformanceReferencePR2439,SHALL,test_fund_revertsOnceFunded,pass,pass
+ConformanceReferencePR2439,SHALL,test_submit_revertsForAnyoneButTheProvider,pass,pass
+ConformanceReferencePR2439,SHALL,test_submit_revertsUnlessFunded,FAIL: work was submitted on an unfunded job with no budget,FAIL: work was submitted on an unfunded job with no budget
+ConformanceReferencePR2439,SHALL,test_submit_recordsTheWorkAndEmitsTheDeliverable,pass,pass
+ConformanceReferencePR2439,SHALL,test_complete_revertsForAnyoneButTheEvaluator,pass,pass
+ConformanceReferencePR2439,SHALL,test_complete_revertsUnlessSubmitted,pass,pass
+ConformanceReferencePR2439,SHALL,test_complete_paysTheProviderFromTheEscrow,pass,pass
+ConformanceReferencePR2439,SHALL,test_reject_anOpenJobByTheClientOnly,pass,pass
+ConformanceReferencePR2439,SHALL,test_reject_aFundedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferencePR2439,SHALL,test_reject_aSubmittedJobByTheEvaluatorRefundsInFull,pass,pass
+ConformanceReferencePR2439,SHALL,test_claimRefund_revertsBeforeExpiry,pass,pass
+ConformanceReferencePR2439,SHALL,test_claimRefund_aFundedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferencePR2439,SHALL,test_claimRefund_aSubmittedJobAtExpiryRefundsInFull,pass,pass
+ConformanceReferencePR2439,SHALL,test_claimRefund_revertsForOpenOrSettledJobs,pass,pass
+ConformanceReferencePR2439,SHALL,test_completed_isFinal,pass,pass
+ConformanceReferencePR2439,SHALL,test_rejectedAndExpired_areFinal,pass,pass
+ConformanceReferencePR2439,RECOMMENDED,test_should_claimRefund_anyoneMayTriggerIt,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_setProvider_isCalledAround,FAIL: the hook is not called,FAIL: the hook is not called
+ConformanceReferencePR2439,HOOKS,test_hooks_setBudget_isCalledAround,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_fund_isCalledAround,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_submit_isCalledAround,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_complete_isCalledAround,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_reject_isCalledAround,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_setProvider_data,n/a,n/a
+ConformanceReferencePR2439,HOOKS,test_hooks_setBudget_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2439,HOOKS,test_hooks_fund_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2439,HOOKS,test_hooks_submit_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2439,HOOKS,test_hooks_complete_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2439,HOOKS,test_hooks_reject_data,"FAIL: the caller comes first, the draft lists no caller","FAIL: the caller comes first, the draft lists no caller"
+ConformanceReferencePR2439,HOOKS,test_hooks_aRefusalBeforeStopsTheCall,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_aRefusalAfterUndoesTheCall,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_aJobWithoutAHookWorks,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_claimRefund_isNeverHooked,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_reentry_aJobIsPaidOnce,pass,pass
+ConformanceReferencePR2439,HOOKS,test_hooks_theHookHasNoPowers,pass,pass
+ConformanceReferencePR2439,HOOKS,test_should_hooks_theirGasIsLimited,FAIL: the hook gets nearly all the gas the caller sends,FAIL: the hook gets nearly all the gas the caller sends
+ConformanceReferencePR2439,PROPOSED,test_proposed_complete_worksUntilSettleBy,pass,pass
+ConformanceReferencePR2439,PROPOSED,test_proposed_complete_revertsFromSettleBy,pass,pass
+ConformanceReferencePR2439,PROPOSED,test_proposed_reject_revertsFromSettleBy,pass,pass
+ConformanceReferencePR2439,PROPOSED,test_proposed_claimRefund_revertsBeforeSettleBy,pass,pass
+ConformanceReferencePR2439,PROPOSED,test_proposed_claimRefund_opensAtSettleBy,pass,pass
+ConformanceReferencePR2439,PROPOSED,test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid,pass,pass
+ConformanceReferencePR2439,PROPOSED,test_proposed_submit_revertsFromExpiredAt,pass,pass
+ConformanceReferencePR2439,PROPOSED,test_proposed_reject_ofAFundedJobRevertsFromExpiredAt,FAIL: a job without work was rejected although the refund was open,FAIL: a job without work was rejected although the refund was open

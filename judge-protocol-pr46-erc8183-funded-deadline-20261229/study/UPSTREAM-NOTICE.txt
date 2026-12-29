@@ -1,0 +1,54 @@
+Judge Protocol
+Copyright (c) 2026 Vijay Gopal (https://github.com/vijaygopalbalasa)
+
+Judge Protocol was designed, written and first published by Vijay Gopal.
+The MIT license lets anyone use, change and redistribute the code, on one
+condition: keep the copyright notice and the license text with every copy or
+substantial portion. Please keep this NOTICE too, and credit the original
+project when you build on it.
+
+Public record of the original work, all verifiable by anyone:
+- First public commit: 2026-08-07, https://github.com/vijaygopalbalasa/judge-protocol
+- JudgeEvaluator deployed on Arc testnet (chain 5042002) at
+  0x6EFF7d4BB514d341AbEd90bF4c667d0A980173AD on 2026-08-07 01:51 UTC,
+  transaction 0x92be31bfa2696030f8ba931297071f625bbe4e72b2f7f6ba5e3e01e31beefa55
+- Registered as ERC-8004 agent #870004 on Arc testnet's Identity Registry
+  (0x8004A818BFB912233c491871b3d84c89A494BD9e), owned by the deployer
+  0xf629006403580E2A7d94B666daA8374353a1d368
+- Every verdict on chain is signed by keys only the original operator holds;
+  a fork of this code is a different evaluator with no shared history.
+
+The names "Judge Protocol" and the Judge Protocol logo are not licensed under
+the MIT license. Forks and derivative services must use their own name and
+must not imply they are, or are endorsed by, Judge Protocol.
+
+Third-party material:
+- judge-service/test/fixtures/erc8412/ holds the ERC-8412 reference
+  conformance vectors and reference verifier by Richard (@richard7463), from
+  https://github.com/ethereum/ERCs/pull/2002 at commit 6ba1149, unchanged and
+  under CC0. They are used only to test this project's ERC-8412 profile.
+- judge-service/test/fixtures/erc8412/proposed/valid-proto-member.json is a vector proposed for
+  the same ERC by babyblueviper1 in https://github.com/richard7463/ERCs/pull/1 (commit 02aaae3),
+  unchanged and under CC0, after we reported the __proto__ hazard; it tests this project's port.
+- contracts/test/vendor/erc8412/PreregisteredCriteria.sol is the ERC-8412 reference
+  registry from the same commit, unchanged and under CC0, used to test
+  JudgeAttestor against the real registry.
+- contracts/test/conformance/vendor/erc8183-base-contracts/ holds ERC8183.sol, IERC8183Hook.sol and
+  IDisburser.sol from the ERC-8183 authors' repository https://github.com/erc-8183/base-contracts at
+  commit 142e669, unchanged and under the MIT license (their LICENSE file is copied beside them). They are
+  used only as a target of this project's ERC-8183 conformance tests.
+- rvr/conformance/rvr-v0/verification-profile-manifest.schema.json is from
+  Pavlo Tvardovskyi's ERC-8404 reference repository,
+  https://github.com/pipavlo82/recomputable-verification-receipts at commit
+  287c0ea, unchanged and under the Apache License 2.0 (a copy is in
+  rvr/LICENSE-rvr-core-Apache-2.0).
+- rvr/profiles/judge-protocol-rvr-v0/ follows that repository's profile layout.
+  Its adapter.py, test_profile.py and JSON schemas are changed from the
+  reference profiles there (Apache License 2.0), and each says so. SPEC.md, the
+  vectors and the Judge-specific derivation were written for this project.
+- The word-character ranges in rvr/profiles/judge-protocol-rvr-v0/SPEC.md,
+  judge-service/src/checkers/word-characters.js and web/word-characters.js are
+  derived from the Unicode Character Database 17.0.0
+  (extracted/DerivedGeneralCategory.txt), Copyright (c) 1991-2026 Unicode, Inc.,
+  under the Unicode License V3; its copyright and permission notice is in
+  LICENSE-Unicode-3.0. rvr/word_ranges.py rebuilds them from that file.

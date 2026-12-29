@@ -1,0 +1,103 @@
+Ran 7 tests for test/JudgeOnBnbKernelFork.t.sol:JudgeOnBnbKernelFork
+Suite result: ok. 0 passed; 0 failed; 7 skipped; finished in 763.54µs (119.74µs CPU time)
+Ran 57 tests for test/conformance/BnbChain.t.sol:ConformanceBnbChain
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.46ms (668.39µs CPU time)
+Ran 2 tests for test/conformance/EvaluatorFeeIncentive.t.sol:EvaluatorFeeIncentiveTest
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 1.30ms (522.35µs CPU time)
+Ran 58 tests for test/conformance/AnyEscrow.t.sol:AnyEscrowTerse
+Suite result: ok. 31 passed; 0 failed; 27 skipped; finished in 19.14ms (15.13ms CPU time)
+Ran 16 tests for test/ArcBountyDisputeFork.t.sol:ArcBountyDisputeForkTest
+Suite result: ok. 0 passed; 0 failed; 16 skipped; finished in 828.61µs (231.19µs CPU time)
+Ran 2 tests for test/ArcBountyTestnetFork.t.sol:ArcBountyTestnetForkTest
+Suite result: ok. 0 passed; 0 failed; 2 skipped; finished in 151.83µs (36.28µs CPU time)
+Ran 10 tests for test/ArcMainnetFork.t.sol:ArcMainnetForkTest
+Suite result: ok. 0 passed; 0 failed; 10 skipped; finished in 725.16µs (149.33µs CPU time)
+Ran 5 tests for test/AvalancheFork.t.sol:AvalancheForkTest
+Suite result: ok. 0 passed; 0 failed; 5 skipped; finished in 793.63µs (76.56µs CPU time)
+Ran 57 tests for test/conformance/BaseContracts.t.sol:ConformanceBaseContracts142e669
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.99ms (948.76µs CPU time)
+Ran 21 tests for test/evaluator/EvaluatorProfile.t.sol:EvaluatorProfileCatchesPlantedBugs
+Suite result: ok. 21 passed; 0 failed; 0 skipped; finished in 59.52ms (58.72ms CPU time)
+Ran 10 tests for test/evaluator/EvaluatorProfile.t.sol:EvaluatorProfileJudge
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 7.85ms (6.33ms CPU time)
+Ran 10 tests for test/evaluator/EvaluatorProfile.t.sol:EvaluatorProfileJudgeOnArcMainnet
+Suite result: ok. 0 passed; 0 failed; 10 skipped; finished in 719.36µs (165.02µs CPU time)
+Ran 10 tests for test/evaluator/EvaluatorProfile.t.sol:EvaluatorProfileProofEvaluator8183
+Suite result: ok. 0 passed; 0 failed; 10 skipped; finished in 727.26µs (147.03µs CPU time)
+Ran 6 tests for test/conformance/HookDialects.t.sol:HookDialectsTest
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 3.87ms (3.02ms CPU time)
+Ran 57 tests for test/conformance/AnyEscrow.t.sol:AnyEscrowHooked
+Suite result: ok. 49 passed; 0 failed; 8 skipped; finished in 87.32ms (84.48ms CPU time)
+Ran 58 tests for test/conformance/AnyEscrow.t.sol:AnyEscrowNeedsAHook
+Suite result: ok. 31 passed; 0 failed; 27 skipped; finished in 15.53ms (12.36ms CPU time)
+Ran 57 tests for test/conformance/AnyEscrow.t.sol:AnyEscrowPR2144
+Suite result: ok. 30 passed; 0 failed; 27 skipped; finished in 16.27ms (13.45ms CPU time)
+Ran 59 tests for test/conformance/AnyEscrow.t.sol:AnyEscrowSpec
+Suite result: ok. 32 passed; 0 failed; 27 skipped; finished in 16.35ms (13.76ms CPU time)
+Ran 7 tests for test/SettlementDeadline.t.sol:SettlementDeadlineTest
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 112.57ms (111.06ms CPU time)
+Ran 3 tests for test/conformance/SubmitAfterExpiry.t.sol:SubmitAfterExpiryTest
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 1.31ms (919.57µs CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceArcBountyArcMainnet
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.21ms (571.53µs CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceCircleArcTestnet
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.48ms (851.60µs CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceG2JobsArcMainnet
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.77ms (843.81µs CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceProposedSelfCheck
+Suite result: ok. 38 passed; 0 failed; 19 skipped; finished in 8.71ms (7.25ms CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceReferenceImplementation
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.31ms (593.12µs CPU time)
+Ran 57 tests for test/conformance/AnyEscrow.t.sol:AnyEscrowSpecSettleBy
+Suite result: ok. 38 passed; 0 failed; 19 skipped; finished in 17.38ms (14.85ms CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceReferencePR2144
+Suite result: ok. 30 passed; 0 failed; 27 skipped; finished in 8.02ms (6.91ms CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceReferencePR2144Narrowed
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.64ms (677.38µs CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceReferencePR2439
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.80ms (874.19µs CPU time)
+Ran 57 tests for test/conformance/AnyEscrow.t.sol:AnyEscrowSpecWithFee
+Suite result: ok. 30 passed; 0 failed; 27 skipped; finished in 15.52ms (12.88ms CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceSuiteSelfCheck
+Suite result: ok. 30 passed; 0 failed; 27 skipped; finished in 9.20ms (7.76ms CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceSuiteSelfCheckWithFee
+Suite result: ok. 30 passed; 0 failed; 27 skipped; finished in 6.41ms (5.60ms CPU time)
+Ran 57 tests for test/conformance/Targets.t.sol:ConformanceVirtualsBase
+Suite result: ok. 0 passed; 0 failed; 57 skipped; finished in 1.92ms (947.16µs CPU time)
+Ran 10 tests for test/JudgeAttestor.t.sol:JudgeAttestorTest
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 3.91ms (2.82ms CPU time)
+Ran 29 tests for test/JudgeEvaluator.t.sol:JudgeEvaluatorTest
+Suite result: ok. 29 passed; 0 failed; 0 skipped; finished in 11.90ms (10.57ms CPU time)
+Ran 12 tests for test/JudgeEvaluatorBaseLayout.t.sol:JudgeEvaluatorBaseLayoutTest
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 7.87ms (6.09ms CPU time)
+Ran 44 tests for test/JudgeArbitrator.t.sol:JudgeArbitratorTest
+Suite result: ok. 44 passed; 0 failed; 0 skipped; finished in 27.42ms (25.05ms CPU time)
+Ran 1 test for test/MutationKills.t.sol:JudgeReputationHookV2MutationKillsTest
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 189.31µs (26.49µs CPU time)
+Ran 6 tests for test/MutationKills.t.sol:JudgeRouterMutationKillsTest
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 1.55ms (1.04ms CPU time)
+Ran 9 tests for test/OlympixReviewArbitrator.t.sol:OlympixReviewArbitratorTest
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 3.53ms (3.14ms CPU time)
+Ran 17 tests for test/OlympixReviewEvaluator.t.sol:OlympixReviewEvaluatorTest
+Suite result: ok. 17 passed; 0 failed; 0 skipped; finished in 4.76ms (3.77ms CPU time)
+Ran 6 tests for test/OlympixReviewHookPolicy.t.sol:OlympixReviewHookPolicyTest
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 3.37ms (2.50ms CPU time)
+Ran 36 tests for test/JudgeDeterministicPolicy.t.sol:JudgeDeterministicPolicyTest
+Suite result: ok. 36 passed; 0 failed; 0 skipped; finished in 72.97ms (84.43ms CPU time)
+Ran 15 tests for test/OlympixScanBnb.t.sol:OlympixScanBnbTest
+Suite result: ok. 15 passed; 0 failed; 0 skipped; finished in 4.36ms (3.42ms CPU time)
+Ran 8 tests for test/MutationKills.t.sol:JudgeDeterministicPolicyMutationKillsTest
+Suite result: ok. 8 passed; 0 failed; 0 skipped; finished in 1.47ms (723.75µs CPU time)
+Ran 21 tests for test/MutationKills.t.sol:JudgeEvaluatorBaseLayoutMutationKillsTest
+Suite result: ok. 21 passed; 0 failed; 0 skipped; finished in 6.46ms (5.27ms CPU time)
+Ran 12 tests for test/MutationKills.t.sol:JudgeEvaluatorMutationKillsTest
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 3.81ms (3.00ms CPU time)
+Ran 4 tests for test/SettlementDeadline.t.sol:SettlementDeadlineBaseLayoutTest
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 111.43ms (110.35ms CPU time)
+Ran 45 tests for test/JudgeReputationHookV2.t.sol:JudgeReputationHookV2Test
+Suite result: ok. 45 passed; 0 failed; 0 skipped; finished in 436.62ms (548.41ms CPU time)
+Ran 7 tests for test/MutationKills.t.sol:JudgeArbitratorMutationKillsTest
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 1.11ms (985.12µs CPU time)
+Ran 72 tests for test/conformance/Hooks.t.sol:ConformanceHooksSelfCheck
+Suite result: ok. 64 passed; 0 failed; 8 skipped; finished in 536.99ms (597.84ms CPU time)
+Ran 51 test suites in 624.41ms (1.67s CPU time): 764 tests passed, 0 failed, 843 skipped (1607 total tests)

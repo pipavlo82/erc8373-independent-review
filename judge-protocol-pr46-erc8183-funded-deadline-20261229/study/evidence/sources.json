@@ -1,0 +1,57 @@
+{
+  "repo": "https://github.com/vijaygopalbalasa/judge-protocol.git",
+  "head": "a67d73a4892abdaf87a5087b0a74ae90080bf720",
+  "tree": "41323e7aa5d83f00c257b21ba97da8632c3fa64e",
+  "merge": "d284ebf7758f7d24c06a4964983632fac64f06f6",
+  "previous": "a217f807273a9856d2ca4eef84467e3f20fd3ebe",
+  "dependencies": {
+    "forge-std": "bf647bd6046f2f7da30d0c2bf435e5c76a780c1b",
+    "openzeppelin-contracts": "cab19933c33c2ad1d4c7a84864a3601dddfd16f3",
+    "openzeppelin-contracts-upgradeable": "14f52c54d3a1eefbda3d4071efba24d3c1e07e8a"
+  },
+  "ercs_pr2439": "ba3ec88fc267618bbb06c9b055c230bd56bdf1bd",
+  "reader": "The amounts are raw token deltas relative to the same Funded snapshot. Job IDs on forks refer only to test jobs created locally.",
+  "headers": {
+    "ARC_TESTNET_RPC": [
+      "https://rpc.testnet.arc.io",
+      79883189
+    ],
+    "ARC_MAINNET_RPC": [
+      "https://rpc.mainnet.arc.io",
+      38915708
+    ],
+    "BASE_RPC": [
+      "https://mainnet.base.org",
+      76803285
+    ],
+    "BSC_RPC": [
+      "https://bsc-dataseed.bnbchain.org",
+      142184146
+    ]
+  },
+  "bsc_replay_url": "https://bnb-mainnet.g.alchemy.com/public",
+  "forge_ci": "1.11.0 a85487150c92bfc121bd8e574288c60373253c0c",
+  "forge_comparison": "1.7.1 4072e48705af9d93e3c0f6e29e93b5e9a40caed8",
+  "node": "22.24.0",
+  "solc": "0.8.28+commit.7893614a",
+  "chain_id": {
+    "ARC_TESTNET_RPC": 5042002,
+    "ARC_MAINNET_RPC": 5042,
+    "BASE_RPC": 8453,
+    "BSC_RPC": 56
+  },
+  "earlier_traces_sha256": "0536da3e6b33d7e421e7e83e4d28df472c0da7a17fc33b1a1a1bbff67b7fb67d",
+  "git_blob_sha1": {
+    "docs/conformance-matrix.md": "e536813eeaf8488259e6df810cc7c17a90d99560",
+    "contracts/script/conformance-matrix.mjs": "707350bd4da5160c8e79b6a337b0a3768f10d057",
+    "contracts/test/conformance/Targets.t.sol": "d9cdb9f38af6b72166e3f80a9879db9323d2c38c",
+    "contracts/test/conformance/BnbChain.t.sol": "218c97246737354173f70629d1f763916041636f",
+    "contracts/test/conformance/ERC8183Conformance.sol": "b20f97eabca1c44a3e1c8a4872054b2c109c75bb",
+    "contracts/test/conformance/reference/AgenticCommercePR2439.sol": "2572dd027101a15ec0827471d448280b90ba5669"
+  },
+  "ercs_followup": "9c6e8dd3594362ca961bfdc5cb839ea4527f2f2e",
+  "erc_markdown_sha256": {
+    "ba3ec88fc267618bbb06c9b055c230bd56bdf1bd": "d486be30b29b0ea28a63bc071aacfdc3c256a29e40a7d1d27506833f52221e6c",
+    "9c6e8dd3594362ca961bfdc5cb839ea4527f2f2e": "56e55a2324525320825f774cf0e5233d6c490c68517e7f31664ac61d638733c8"
+  }
+}

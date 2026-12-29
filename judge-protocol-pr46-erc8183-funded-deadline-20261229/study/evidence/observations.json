@@ -1,0 +1,2886 @@
+{
+  "matrix": {
+    "ConformanceBaseContracts142e669": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Failure",
+        "this call must succeed: claimRefund of submitted work at expiredAt"
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Failure",
+        "an Open job was refunded"
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Failure",
+        "the provider rejected an Open job"
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    },
+    "ConformanceBnbChain": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Failure",
+        "a job without a hook is refused"
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_submit_data()": [
+        "Success",
+        null
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Success",
+        null
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Success",
+        null
+      ]
+    },
+    "ConformanceArcBountyArcMainnet": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Failure",
+        "funded although expectedBudget differs from the budget"
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Failure",
+        "work was accepted although the refund was open"
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    },
+    "ConformanceCircleArcTestnet": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Failure",
+        "funded although expectedBudget differs from the budget"
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Failure",
+        "work was accepted although the refund was open"
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    },
+    "ConformanceG2JobsArcMainnet": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Failure",
+        "this call must succeed: claimRefund of submitted work at expiredAt"
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_complete_data()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_fund_data()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_reject_data()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_setBudget_data()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_submit_data()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Failure",
+        "this call must succeed: claimRefund of submitted work at settleBy"
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Success",
+        null
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Skipped",
+        "this escrow has no hooks"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Success",
+        null
+      ]
+    },
+    "ConformanceReferenceImplementation": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Failure",
+        "funded although expectedBudget differs from the budget"
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Failure",
+        "work was accepted although the refund was open"
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    },
+    "ConformanceReferencePR2144": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Failure",
+        "work was accepted although the refund was open"
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Success",
+        null
+      ]
+    },
+    "ConformanceReferencePR2144Narrowed": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Failure",
+        "work was accepted although the refund was open"
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    },
+    "ConformanceReferencePR2439": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Failure",
+        "funded although expectedBudget differs from the budget"
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Success",
+        null
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    },
+    "ConformanceVirtualsBase": {
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Failure",
+        "this call must succeed: claimRefund of submitted work at expiredAt"
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Failure",
+        "an Open job was refunded"
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Failure",
+        "a zero evaluator was accepted"
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still pay the provider"
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Failure",
+        "the order of two transactions decided who was paid"
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Failure",
+        "the evaluator could still reject the work"
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Failure",
+        "the provider rejected an Open job"
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    }
+  },
+  "orders": {
+    "ConformanceBaseContracts142e669": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,31337,1,1,172801,172800,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172800,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceBnbChain": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,56,142184146,57307,1798723832,1798723831,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,56,142184146,57307,1798723832,1798723831,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,56,142184146,57307,1798723832,1798723832,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,56,142184146,57307,1798723832,1798723832,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,56,142184146,57307,1798723832,1798723833,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,56,142184146,57307,1798723832,1798723833,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceArcBountyArcMainnet": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,5042,38915708,20,1798723832,1798723831,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,20,1798723832,1798723831,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,20,1798723832,1798723832,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,20,1798723832,1798723832,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,5042,38915708,20,1798723832,1798723833,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,20,1798723832,1798723833,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceCircleArcTestnet": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,5042002,79883189,197494,1798723831,1798723830,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042002,79883189,197494,1798723831,1798723830,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,5042002,79883189,197494,1798723831,1798723831,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042002,79883189,197494,1798723831,1798723831,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,5042002,79883189,197494,1798723831,1798723832,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042002,79883189,197494,1798723831,1798723832,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceG2JobsArcMainnet": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,5042,38915708,7,1798723832,1798723831,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,7,1798723832,1798723831,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,7,1798723832,1798723832,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,7,1798723832,1798723832,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,5042,38915708,7,1798723832,1798723833,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,5042,38915708,7,1798723832,1798723833,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceReferenceImplementation": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,31337,1,1,172801,172800,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172800,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceReferencePR2144": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,31337,1,1,172801,172800,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172800,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceReferencePR2144Narrowed": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,31337,1,1,172801,172800,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172800,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceReferencePR2439": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,31337,1,1,172801,172800,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172800,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    },
+    "ConformanceVirtualsBase": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,8453,76803285,83488,1798723832,1798723831,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,8453,76803285,83488,1798723832,1798723831,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,8453,76803285,83488,1798723832,1798723832,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,8453,76803285,83488,1798723832,1798723832,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,8453,76803285,83488,1798723832,1798723833,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,8453,76803285,83488,1798723832,1798723833,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ]
+    }
+  },
+  "reference": {
+    "ConformanceReferencePR2439": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,31337,1,1,172801,172800,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172800,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ],
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Failure",
+        "funded although expectedBudget differs from the budget"
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Success",
+        null
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Failure",
+        "a job without work was rejected although the refund was open"
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    }
+  },
+  "with_guard": {
+    "ConformanceReferencePR2439": {
+      "test_Review46_recordBothOrders()": [
+        "ROW46,31337,1,1,172801,172800,reject,1,4,1000000,0,-1000000,0,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172800,claimRefund,0,1,0,0,0,1,4,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,reject,0,1,0,0,0,1,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172801,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,reject,0,1,0,0,0,1,5,1000000,0,-1000000",
+        "ROW46,31337,1,1,172801,172802,claimRefund,1,5,1000000,0,-1000000,0,5,1000000,0,-1000000"
+      ],
+      "test_claimRefund_aFundedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_aSubmittedJobAtExpiryRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsBeforeExpiry()": [
+        "Success",
+        null
+      ],
+      "test_claimRefund_revertsForOpenOrSettledJobs()": [
+        "Success",
+        null
+      ],
+      "test_complete_paysTheProviderFromTheEscrow()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsForAnyoneButTheEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_complete_revertsUnlessSubmitted()": [
+        "Success",
+        null
+      ],
+      "test_completed_isFinal()": [
+        "Success",
+        null
+      ],
+      "test_createJob_opensAJobForTheCaller()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWhenExpiryIsNotInTheFuture()": [
+        "Success",
+        null
+      ],
+      "test_createJob_revertsWithoutAnEvaluator()": [
+        "Success",
+        null
+      ],
+      "test_fund_movesExactlyTheBudgetIntoEscrow()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsForAnyoneButTheClient()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_fund_revertsWhenTheBudgetIsNotTheExpectedOne()": [
+        "Failure",
+        "funded although expectedBudget differs from the budget"
+      ],
+      "test_fund_revertsWhenTheBudgetIsZero()": [
+        "Failure",
+        "a zero-budget job was funded"
+      ],
+      "test_fund_revertsWhileTheProviderIsUnset()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aJobWithoutAHookWorks()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalAfterUndoesTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_aRefusalBeforeStopsTheCall()": [
+        "Success",
+        null
+      ],
+      "test_hooks_claimRefund_isNeverHooked()": [
+        "Success",
+        null
+      ],
+      "test_hooks_complete_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_complete_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_fund_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_fund_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reentry_aJobIsPaidOnce()": [
+        "Success",
+        null
+      ],
+      "test_hooks_reject_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_reject_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setBudget_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_setBudget_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_setProvider_data()": [
+        "Skipped",
+        "the hook is not called here"
+      ],
+      "test_hooks_setProvider_isCalledAround()": [
+        "Failure",
+        "the hook is not called"
+      ],
+      "test_hooks_submit_data()": [
+        "Failure",
+        "the caller comes first, the draft lists no caller"
+      ],
+      "test_hooks_submit_isCalledAround()": [
+        "Success",
+        null
+      ],
+      "test_hooks_theHookHasNoPowers()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_opensAtSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_claimRefund_revertsBeforeSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_revertsFromSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_complete_worksUntilSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_oneBlock_theOrderDoesNotDecideWhoIsPaid()": [
+        "Success",
+        null
+      ],
+      "test_proposed_reject_ofAFundedJobRevertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_proposed_reject_revertsFromSettleBy()": [
+        "Success",
+        null
+      ],
+      "test_proposed_submit_revertsFromExpiredAt()": [
+        "Success",
+        null
+      ],
+      "test_reject_aFundedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_aSubmittedJobByTheEvaluatorRefundsInFull()": [
+        "Success",
+        null
+      ],
+      "test_reject_anOpenJobByTheClientOnly()": [
+        "Success",
+        null
+      ],
+      "test_rejectedAndExpired_areFinal()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsForAnyoneElse()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_revertsOnceFunded()": [
+        "Success",
+        null
+      ],
+      "test_setBudget_theClientMaySetIt()": [
+        "Failure",
+        "this call must succeed: setBudget by the client"
+      ],
+      "test_setBudget_theProviderMaySetIt()": [
+        "Success",
+        null
+      ],
+      "test_setProvider_clientOnlyOnceAndNeverZero()": [
+        "Success",
+        null
+      ],
+      "test_should_claimRefund_anyoneMayTriggerIt()": [
+        "Success",
+        null
+      ],
+      "test_should_hooks_theirGasIsLimited()": [
+        "Failure",
+        "the hook gets nearly all the gas the caller sends"
+      ],
+      "test_submit_recordsTheWorkAndEmitsTheDeliverable()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsForAnyoneButTheProvider()": [
+        "Success",
+        null
+      ],
+      "test_submit_revertsUnlessFunded()": [
+        "Failure",
+        "work was submitted on an unfunded job with no budget"
+      ]
+    }
+  }
+}

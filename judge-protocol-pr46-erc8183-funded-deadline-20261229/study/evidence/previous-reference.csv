@@ -1,0 +1,13 @@
+variant,initial,grace,time_minus_E,first,second,first_ok,second_ok,final,client,provider,escrow,core_event,test,forge_status
+reference,Funded,0,-1,Reject,Refund,1,0,Rejected,100,0,0,JobRejected,test_Funded_Reject_Refund_Eminus1,Success
+reference,Funded,0,-1,Refund,Reject,0,1,Rejected,100,0,0,JobRejected,test_Funded_Refund_Reject_Eminus1,Success
+reference,Funded,0,0,Reject,Refund,1,0,Rejected,100,0,0,JobRejected,test_Funded_Reject_Refund_Eplus0,Success
+reference,Funded,0,0,Refund,Reject,1,0,Expired,100,0,0,JobExpired,test_Funded_Refund_Reject_Eplus0,Success
+reference,Funded,0,1,Reject,Refund,1,0,Rejected,100,0,0,JobRejected,test_Funded_Reject_Refund_Eplus1,Success
+reference,Funded,0,1,Refund,Reject,1,0,Expired,100,0,0,JobExpired,test_Funded_Refund_Reject_Eplus1,Success
+reference_guard,Funded,0,-1,Reject,Refund,1,0,Rejected,100,0,0,JobRejected,test_Funded_Reject_Refund_Eminus1,Success
+reference_guard,Funded,0,-1,Refund,Reject,0,1,Rejected,100,0,0,JobRejected,test_Funded_Refund_Reject_Eminus1,Success
+reference_guard,Funded,0,0,Reject,Refund,0,1,Expired,100,0,0,JobExpired,test_Funded_Reject_Refund_Eplus0,Success
+reference_guard,Funded,0,0,Refund,Reject,1,0,Expired,100,0,0,JobExpired,test_Funded_Refund_Reject_Eplus0,Success
+reference_guard,Funded,0,1,Reject,Refund,0,1,Expired,100,0,0,JobExpired,test_Funded_Reject_Refund_Eplus1,Success
+reference_guard,Funded,0,1,Refund,Reject,1,0,Expired,100,0,0,JobExpired,test_Funded_Refund_Reject_Eplus1,Success
