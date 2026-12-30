@@ -1,0 +1,58 @@
+[
+  {
+    "os": "win32",
+    "node": "v22.15.0",
+    "delimiter": ";",
+    "foundry": "forge Version: 1.5.1-v1.5.1",
+    "original": {
+      "kind": "home",
+      "version": "forge Version: 1.7.1"
+    },
+    "platform": {
+      "kind": "PATH",
+      "version": "forge Version: 1.5.1-v1.5.1"
+    }
+  },
+  {
+    "os": "win32",
+    "node": "v22.15.0",
+    "delimiter": ";",
+    "foundry": "forge Version: 1.7.1",
+    "original": {
+      "kind": "home",
+      "version": "forge Version: 1.7.1"
+    },
+    "platform": {
+      "kind": "PATH",
+      "version": "forge Version: 1.7.1"
+    }
+  },
+  {
+    "os": "win32",
+    "node": "v22.15.0",
+    "delimiter": ";",
+    "foundry": "forge Version: 1.10.1",
+    "original": {
+      "kind": "home",
+      "version": "forge Version: 1.7.1"
+    },
+    "platform": {
+      "kind": "PATH",
+      "version": "forge Version: 1.10.1"
+    }
+  },
+  {
+    "os": "win32",
+    "node": "v22.15.0",
+    "delimiter": ";",
+    "foundry": "forge Version: 1.11.0",
+    "original": {
+      "kind": "home",
+      "version": "forge Version: 1.7.1"
+    },
+    "platform": {
+      "kind": "PATH",
+      "version": "forge Version: 1.11.0"
+    }
+  }
+]

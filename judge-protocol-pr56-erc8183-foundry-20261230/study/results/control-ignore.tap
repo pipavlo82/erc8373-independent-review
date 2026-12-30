@@ -1,0 +1,43 @@
+TAP version 13
+# Subtest: a forge that keeps quiet about a read without an answer: not measured all the same
+not ok 1 - a forge that keeps quiet about a read without an answer: not measured all the same
+  ---
+  duration_ms: 30072.479
+  type: 'test'
+  location: '<checkout>\\conformance\\test\\check.test.mjs:339:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    /the RPC failed during the run.*eth_getStorageAt: HTTP 500 limited/
+    + actual - expected
+    
+      [
+    +   0,
+    +   true
+    -   2,
+    -   false
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 2
+    1: false
+  actual:
+    0: 0
+    1: true
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///<checkout>/conformance/test/check.test.mjs:385:14)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 30278.1028

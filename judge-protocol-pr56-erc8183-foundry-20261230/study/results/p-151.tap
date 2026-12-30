@@ -1,0 +1,262 @@
+TAP version 13
+# Subtest: published: from the address alone, the same results as the target written for it
+ok 1 - published: from the address alone, the same results as the target written for it
+  ---
+  duration_ms: 18391.4142
+  type: 'test'
+  ...
+# Subtest: pr2144: from the address alone, the same results as the target written for it
+ok 2 - pr2144: from the address alone, the same results as the target written for it
+  ---
+  duration_ms: 1195.1206
+  type: 'test'
+  ...
+# Subtest: pr2144Narrowed: from the address alone, the same results as the target written for it
+ok 3 - pr2144Narrowed: from the address alone, the same results as the target written for it
+  ---
+  duration_ms: 1388.8393
+  type: 'test'
+  ...
+# Subtest: pr2439: from the address alone, the same results as the target written for it
+ok 4 - pr2439: from the address alone, the same results as the target written for it
+  ---
+  duration_ms: 1218.7078
+  type: 'test'
+  ...
+# Subtest: baseContracts: from the address alone, the same results as the target written for it
+ok 5 - baseContracts: from the address alone, the same results as the target written for it
+  ---
+  duration_ms: 1336.3705
+  type: 'test'
+  ...
+# Subtest: an escrow that follows every rule: exit 0, and the count says so
+ok 6 - an escrow that follows every rule: exit 0, and the count says so
+  ---
+  duration_ms: 1056.0944
+  type: 'test'
+  ...
+# Subtest: an escrow that writes every call another way is measured too
+ok 7 - an escrow that writes every call another way is measured too
+  ---
+  duration_ms: 1072.9274
+  type: 'test'
+  ...
+# Subtest: an escrow with two tokens: it names both and asks which, and measures once told
+ok 8 - an escrow with two tokens: it names both and asks which, and measures once told
+  ---
+  duration_ms: 2420.2158
+  type: 'test'
+  ...
+# Subtest: it says when submitted work becomes refundable
+ok 9 - it says when submitted work becomes refundable
+  ---
+  duration_ms: 2641.0971
+  type: 'test'
+  ...
+# Subtest: a broken rule: exit 1, with the rule, what happened and the name to accept it by
+ok 10 - a broken rule: exit 1, with the rule, what happened and the name to accept it by
+  ---
+  duration_ms: 1380.5077
+  type: 'test'
+  ...
+# Subtest: accepted rules do not fail the run, and are still counted as not followed
+ok 11 - accepted rules do not fail the run, and are still counted as not followed
+  ---
+  duration_ms: 2659.0371
+  type: 'test'
+  ...
+# Subtest: an accepted rule that passes is pointed out, so the list can shrink
+ok 12 - an accepted rule that passes is pointed out, so the list can shrink
+  ---
+  duration_ms: 1550.0223
+  type: 'test'
+  ...
+# Subtest: a rule nobody knows cannot be accepted
+ok 13 - a rule nobody knows cannot be accepted
+  ---
+  duration_ms: 111.3763
+  type: 'test'
+  ...
+# Subtest: the proposed rules never decide the draft's count, and fail the run only when asked for
+ok 14 - the proposed rules never decide the draft's count, and fail the run only when asked for
+  ---
+  duration_ms: 3463.2215
+  type: 'test'
+  ...
+# Subtest: an escrow with the draft's hooks: every hook rule is followed, and the 29 are counted as before
+ok 15 - an escrow with the draft's hooks: every hook rule is followed, and the 29 are counted as before
+  ---
+  duration_ms: 3322.4842
+  type: 'test'
+  ...
+# Subtest: the published reference code with hooks: what it does another way, without touching the draft's count
+ok 16 - the published reference code with hooks: what it does another way, without touching the draft's count
+  ---
+  duration_ms: 5347.0982
+  type: 'test'
+  ...
+# Subtest: an escrow that never calls its hook has none: the hook rules do not apply, and nothing fails
+ok 17 - an escrow that never calls its hook has none: the hook rules do not apply, and nothing fails
+  ---
+  duration_ms: 3316.8329
+  type: 'test'
+  ...
+# Subtest: an escrow that refuses the hook of the tests: the hook rules are not measured, in one line, and never broken
+ok 18 - an escrow that refuses the hook of the tests: the hook rules are not measured, in one line, and never broken
+  ---
+  duration_ms: 2019.0429
+  type: 'test'
+  ...
+# Subtest: an escrow that takes no job without a hook is measured with one that does nothing, and the answer says so
+ok 19 - an escrow that takes no job without a hook is measured with one that does nothing, and the answer says so
+  ---
+  duration_ms: 5579.282
+  type: 'test'
+  ...
+# Subtest: an address without a contract: not measured, exit 2, no rule reported
+ok 20 - an address without a contract: not measured, exit 2, no rule reported
+  ---
+  duration_ms: 2926.9508
+  type: 'test'
+  ...
+# Subtest: a contract that is not an escrow: not measured, exit 2, no rule reported
+ok 21 - a contract that is not an escrow: not measured, exit 2, no rule reported
+  ---
+  duration_ms: 2561.5591
+  type: 'test'
+  ...
+# Subtest: an escrow that takes only evaluators it knows: not measured, exit 2, no rule reported
+ok 22 - an escrow that takes only evaluators it knows: not measured, exit 2, no rule reported
+  ---
+  duration_ms: 2464.3922
+  type: 'test'
+  ...
+# Subtest: a paused escrow: not measured, exit 2, no rule reported
+ok 23 - a paused escrow: not measured, exit 2, no rule reported
+  ---
+  duration_ms: 2299.147
+  type: 'test'
+  ...
+# Subtest: a contract that accepts any call and does nothing: not measured, exit 2, no rule reported
+ok 24 - a contract that accepts any call and does nothing: not measured, exit 2, no rule reported
+  ---
+  duration_ms: 2139.3874
+  type: 'test'
+  ...
+# Subtest: an escrow whose states are numbered another way: not measured, exit 2, no rule reported
+ok 25 - an escrow whose states are numbered another way: not measured, exit 2, no rule reported
+  ---
+  duration_ms: 2295.6851
+  type: 'test'
+  ...
+# Subtest: a call this tool has no form for: that rule is left open, and the run does not pass until somebody accepts that
+ok 26 - a call this tool has no form for: that rule is left open, and the run does not pass until somebody accepts that
+  ---
+  duration_ms: 3823.2339
+  type: 'test'
+  ...
+# Subtest: text from a contract is printed as text: one line, no workflow commands, no markup
+ok 27 - text from a contract is printed as text: one line, no workflow commands, no markup
+  ---
+  duration_ms: 1081.8379
+  type: 'test'
+  ...
+# Subtest: logs that the escrow or its token emits are not taken for what this tool learned
+ok 28 - logs that the escrow or its token emits are not taken for what this tool learned
+  ---
+  duration_ms: 2577.5457
+  type: 'test'
+  ...
+# Subtest: a token that answers with Foundry's own word for a skipped test cannot wave a rule off, and its words are not printed
+ok 29 - a token that answers with Foundry's own word for a skipped test cannot wave a rule off, and its words are not printed
+  ---
+  duration_ms: 1456.076
+  type: 'test'
+  ...
+# Subtest: a skipped test counts as a rule that does not apply only for a reason of the suite's own
+ok 30 - a skipped test counts as a rule that does not apply only for a reason of the suite's own
+  ---
+  duration_ms: 2.1632
+  type: 'test'
+  ...
+# Subtest: Foundry 1.7 calls a skipped test failed if a call reverted before the skip: the same answer as from the other versions
+ok 31 - Foundry 1.7 calls a skipped test failed if a call reverted before the skip: the same answer as from the other versions
+  ---
+  duration_ms: 0.4991
+  type: 'test'
+  ...
+# Subtest: an RPC that gives out during the run, whenever that is: not measured, never a broken rule
+ok 32 - an RPC that gives out during the run, whenever that is: not measured, never a broken rule
+  ---
+  duration_ms: 14778.2311
+  type: 'test'
+  ...
+# Subtest: a forge that keeps quiet about a read without an answer: not measured all the same
+ok 33 - a forge that keeps quiet about a read without an answer: not measured all the same
+  ---
+  duration_ms: 46620.6323
+  type: 'test'
+  ...
+# Subtest: an RPC that is too busy for a moment is asked again
+ok 34 - an RPC that is too busy for a moment is asked again
+  ---
+  duration_ms: 2744.5072
+  type: 'test'
+  ...
+# Subtest: a proxy for the internet does not get in the way of a chain on this computer
+ok 35 - a proxy for the internet does not get in the way of a chain on this computer
+  ---
+  duration_ms: 1293.0017
+  type: 'test'
+  ...
+# Subtest: an RPC that answers nonsense: not measured, and not the exit code of a broken rule
+ok 36 - an RPC that answers nonsense: not measured, and not the exit code of a broken rule
+  ---
+  duration_ms: 113.143
+  type: 'test'
+  ...
+# Subtest: --name=value works too, and a wrong argument is refused without repeating it: it may be the RPC address
+ok 37 - --name=value works too, and a wrong argument is refused without repeating it: it may be the RPC address
+  ---
+  duration_ms: 1459.5961
+  type: 'test'
+  ...
+# Subtest: the RPC address is taken out of outside words before they are cut to length, whole or in parts
+ok 38 - the RPC address is taken out of outside words before they are cut to length, whole or in parts
+  ---
+  duration_ms: 1.8009
+  type: 'test'
+  ...
+# Subtest: forge-std is used only at the commit this was tested with
+ok 39 - forge-std is used only at the commit this was tested with
+  ---
+  duration_ms: 810.3766
+  type: 'test'
+  ...
+# Subtest: an RPC that does not answer: exit 2, and its address, which may hold a key, is not printed
+ok 40 - an RPC that does not answer: exit 2, and its address, which may hold a key, is not printed
+  ---
+  duration_ms: 98.5553
+  type: 'test'
+  ...
+# Subtest: wrong arguments: exit 2 and how to use it
+ok 41 - wrong arguments: exit 2 and how to use it
+  ---
+  duration_ms: 336.0429
+  type: 'test'
+  ...
+# Subtest: in GitHub Actions: settings from the environment, a summary and outputs
+ok 42 - in GitHub Actions: settings from the environment, a summary and outputs
+  ---
+  duration_ms: 1190.0666
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 152698.1552

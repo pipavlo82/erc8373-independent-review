@@ -1,0 +1,96 @@
+{
+  "rev": "57d5a636a10228b69bf2a7b8f7d9e2833f92d079",
+  "forge": "forge Version: 1.11.0",
+  "node": "v22.15.0",
+  "platform": "win32",
+  "block": 30,
+  "rows": [
+    {
+      "scenario": "clean",
+      "exit": 0,
+      "measured": true,
+      "changed": 0,
+      "shall": {
+        "passed": 29,
+        "of": 29
+      },
+      "hook": null,
+      "rpcReason": null
+    },
+    {
+      "scenario": "difference",
+      "exit": 1,
+      "measured": true,
+      "changed": 0,
+      "shall": {
+        "passed": 25,
+        "of": 29
+      },
+      "hook": null,
+      "rpcReason": null
+    },
+    {
+      "scenario": "deaf",
+      "exit": 0,
+      "measured": true,
+      "changed": 0,
+      "shall": {
+        "passed": 29,
+        "of": 29
+      },
+      "hook": "the hook is stored and never called: a kernel without hooks, which the draft allows",
+      "rpcReason": null
+    },
+    {
+      "scenario": "refusedHook",
+      "exit": 2,
+      "measured": true,
+      "changed": 0,
+      "shall": {
+        "passed": 29,
+        "of": 29
+      },
+      "hook": "not measured: createJob refuses the hook of the test",
+      "rpcReason": null
+    },
+    {
+      "scenario": "one500",
+      "exit": 2,
+      "measured": false,
+      "changed": 1,
+      "shall": null,
+      "hook": null,
+      "rpcReason": "the RPC failed during the run, so try again or use another one: eth_getStorageAt: HTTP 500 local test condition"
+    },
+    {
+      "scenario": "oneNull",
+      "exit": 2,
+      "measured": false,
+      "changed": 1,
+      "shall": null,
+      "hook": null,
+      "rpcReason": "the RPC failed during the run, so try again or use another one: eth_getStorageAt: {\"jsonrpc\":\"2.0\",\"id\":13,\"result\":null}"
+    },
+    {
+      "scenario": "oneBusy",
+      "exit": 0,
+      "measured": true,
+      "changed": 1,
+      "shall": {
+        "passed": 29,
+        "of": 29
+      },
+      "hook": null,
+      "rpcReason": null
+    },
+    {
+      "scenario": "one500OnDifference",
+      "exit": 2,
+      "measured": false,
+      "changed": 1,
+      "shall": null,
+      "hook": null,
+      "rpcReason": "the RPC failed during the run, so try again or use another one: eth_getStorageAt: HTTP 500 local test condition"
+    }
+  ]
+}
