@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReceiptOS N3 configuration reading, draft 2",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "receiptos.n3.configuration-reading.draft2"
+    },
+    "receiptId": {
+      "type": "string"
+    },
+    "evidenceSetDigest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "maxLength": 64
+    },
+    "checks": {
+      "type": "object",
+      "properties": {
+        "receipt_digest": {
+          "enum": [
+            "passed",
+            "failed",
+            "never_ran"
+          ]
+        },
+        "registry_binding": {
+          "const": "never_ran"
+        },
+        "gate_trace": {
+          "const": "never_ran"
+        },
+        "selector_scores": {
+          "const": "never_ran"
+        }
+      },
+      "required": [
+        "receipt_digest",
+        "registry_binding",
+        "gate_trace",
+        "selector_scores"
+      ],
+      "additionalProperties": false
+    },
+    "computedReceiptId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "computedRegistryDigest": {
+      "const": null
+    },
+    "selectorInvoked": {
+      "const": false
+    },
+    "configurationBinding": {
+      "type": "object",
+      "properties": {
+        "embeddedEqualsPinned": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "storedDigestEqualsRecomputed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "embeddedEqualsPinned",
+        "storedDigestEqualsRecomputed"
+      ],
+      "additionalProperties": false
+    },
+    "outcome": {
+      "enum": [
+        "UNVERIFIABLE",
+        "REFUTED",
+        "NOT_DECIDED"
+      ]
+    },
+    "reasonCode": {
+      "enum": [
+        "CONFIG_PIN_MISMATCH",
+        "RECEIPT_MISMATCH",
+        "CONFIG_BINDING_MISMATCH",
+        "DRAFT_SCOPE_ENDED"
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "receiptId",
+    "evidenceSetDigest",
+    "checks",
+    "computedReceiptId",
+    "computedRegistryDigest",
+    "selectorInvoked",
+    "configurationBinding",
+    "outcome",
+    "reasonCode"
+  ],
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "properties": {
+        "outcome": {
+          "const": "UNVERIFIABLE"
+        },
+        "reasonCode": {
+          "const": "CONFIG_PIN_MISMATCH"
+        },
+        "checks": {
+          "properties": {
+            "receipt_digest": {
+              "const": "never_ran"
+            }
+          }
+        },
+        "computedReceiptId": {
+          "type": "null"
+        },
+        "configurationBinding": {
+          "properties": {
+            "embeddedEqualsPinned": {
+              "const": null
+            },
+            "storedDigestEqualsRecomputed": {
+              "const": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "outcome": {
+          "const": "REFUTED"
+        },
+        "reasonCode": {
+          "const": "RECEIPT_MISMATCH"
+        },
+        "checks": {
+          "properties": {
+            "receipt_digest": {
+              "const": "failed"
+            }
+          }
+        },
+        "computedReceiptId": {
+          "type": "string",
+          "pattern": "^kvrx-[0-9a-f]{64}$",
+          "maxLength": 69
+        },
+        "configurationBinding": {
+          "properties": {
+            "embeddedEqualsPinned": {
+              "const": null
+            },
+            "storedDigestEqualsRecomputed": {
+              "const": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "outcome": {
+          "const": "REFUTED"
+        },
+        "reasonCode": {
+          "const": "CONFIG_BINDING_MISMATCH"
+        },
+        "checks": {
+          "properties": {
+            "receipt_digest": {
+              "const": "passed"
+            }
+          }
+        },
+        "computedReceiptId": {
+          "type": "string",
+          "pattern": "^kvrx-[0-9a-f]{64}$",
+          "maxLength": 69
+        },
+        "configurationBinding": {
+          "properties": {
+            "embeddedEqualsPinned": {
+              "type": "boolean"
+            },
+            "storedDigestEqualsRecomputed": {
+              "type": "boolean"
+            }
+          },
+          "not": {
+            "properties": {
+              "embeddedEqualsPinned": {
+                "const": true
+              },
+              "storedDigestEqualsRecomputed": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "outcome": {
+          "const": "NOT_DECIDED"
+        },
+        "reasonCode": {
+          "const": "DRAFT_SCOPE_ENDED"
+        },
+        "checks": {
+          "properties": {
+            "receipt_digest": {
+              "const": "passed"
+            }
+          }
+        },
+        "computedReceiptId": {
+          "type": "string",
+          "pattern": "^kvrx-[0-9a-f]{64}$",
+          "maxLength": 69
+        },
+        "configurationBinding": {
+          "properties": {
+            "embeddedEqualsPinned": {
+              "const": true
+            },
+            "storedDigestEqualsRecomputed": {
+              "const": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}
