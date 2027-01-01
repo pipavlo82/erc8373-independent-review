@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.6.0 -- WORKSPACE/current-pr/.venv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.12.3', 'Platform': 'Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.6.0'}, 'Plugins': {'cov': '7.1.0', 'xdist': '3.9.0', 'metadata': '3.1.1', 'html': '4.2.0'}}
+rootdir: WORKSPACE/current-pr
+configfile: pyproject.toml
+plugins: cov-7.1.0, xdist-3.9.0, metadata-3.1.1, html-4.2.0
+collecting ... collected 6 items
+
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_ignores_consolidating_target[mainnet] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [ 16%]
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_ignores_target_reregistered_after_finality[mainnet] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [ 33%]
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_target_above_max_effective_balance[mainnet] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [ 50%]
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_leaves_pending_partial_withdrawal[mainnet] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [ 66%]
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_pending_partial_withdrawal_above_balance[mainnet] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [ 83%]
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_sweep_threshold.py::test_fork_sweep_threshold_out_of_range_ignored[mainnet] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [100%]
+
+- generated xml file: ARTIFACTS/results/current-pr-mainnet.xml -
+========================= 6 passed in 64.50s (0:01:04) =========================

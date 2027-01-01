@@ -1,0 +1,28 @@
+Building up
+Building pr
+Building current-pr
+Testing up minimal
+Testing current-pr minimal
+Testing pr minimal
+minimal 2 passed
+Testing up mainnet
+minimal 6 passed
+Testing current-pr mainnet
+minimal 4 passed
+Testing pr mainnet
+mainnet 2 passed
+mainnet 4 passed
+mainnet 6 passed
+minimal C1 OK
+minimal C2 OK
+minimal C3 OK
+minimal C4 OK
+minimal C5 OK
+minimal C6 OK
+mainnet C1 OK
+mainnet C2 OK
+mainnet C3 OK
+mainnet C4 OK
+mainnet C5 OK
+mainnet C6 OK
+Reproduced all six cases on both presets, including the original state hashes.

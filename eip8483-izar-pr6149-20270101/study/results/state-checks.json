@@ -1,0 +1,524 @@
+[
+  {
+    "preset": "minimal",
+    "id": "C1",
+    "original": "up",
+    "pre": {
+      "ssz_sha256": "c6b4628f0d6a4c670e7e1feb73e718473d2a53d26f8ab449a0f4d4ddfdb3db91",
+      "ssz_bytes": 30969,
+      "compressed_sha256": "d16711844e54ed9c2ba7269231f091972e14cc3196c0731fbc308d41be663449",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "2a17591dc93aeb37d82d5bbc3492288883e60f0e9e17359c8a4c87e2e7c2fad7",
+      "ssz_bytes": 22353,
+      "compressed_sha256": "f0f19fb22fe97b37c65d43412cfa40abccf4054fb922ef4fef9f8898e5943205",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 64,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2048000000000,
+        1024000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2048000000000,
+        0,
+        3072000000000
+      ],
+      "total_balance_gwei": 130048000000000,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 2,
+      "target_limit_gwei": 2048000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "minimal",
+    "id": "C2",
+    "original": "up",
+    "pre": {
+      "ssz_sha256": "b4b4def96818eef580046048cc632a5f6c1310174d3f499287f77924131626ec",
+      "ssz_bytes": 30969,
+      "compressed_sha256": "7d63418d680f5bf6871bddbc28a08ce1ca726b14449f4bd7cad7e3031d6d0644",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "a130411d371e8dc8bfc0037a71b4954f48f352589797dec98377777bb0704c3d",
+      "ssz_bytes": 22353,
+      "compressed_sha256": "4133bd33ead2a4911103c93156438fadf2ce14bead7d94e756f59de2d76e91f8",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 64,
+      "slot": 8,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2048000000000,
+        1024000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2048000000000,
+        1024000000000,
+        2048000000000
+      ],
+      "total_balance_gwei": 130048000000000,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "target_slot": 1,
+      "target_points_to": 1,
+      "target_limit_gwei": 2048000000000,
+      "source_exit_epoch": 1,
+      "source_withdrawable_epoch": 2049,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "minimal",
+    "id": "C3",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "7919b43901dfd5529556088e6e654e36b0d20dea81928cb40cb6aca760e064b4",
+      "ssz_bytes": 30969,
+      "compressed_sha256": "bcd26b22db44cdaab49a5cd9d4cfa6485ef37110aade77161577b236e3b2f0ac",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "e094a70774ae8ed36f46b8e014fac276786cde09c92c449fcd12576b3c39ac1e",
+      "ssz_bytes": 22369,
+      "compressed_sha256": "580f3de229cf2cca28cfd708727ec81630e76bd0c85c062c9c43e9df7c448507",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 64,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2048000000000,
+        2048000000001,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2048000000000,
+        2048000000001,
+        2048000000000
+      ],
+      "total_balance_gwei": 131072000000001,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 1,
+      "target_limit_gwei": 2048000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "minimal",
+    "id": "C4",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "58091eb9c1d04fdc3ed956a477cdf933179767b1b0824e21fe1fff1ec6e22fcf",
+      "ssz_bytes": 30993,
+      "compressed_sha256": "c0cd8f5d3ce7a074d94b437bf25883ee2cf4699389609e956a06b68a17363aaa",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "dddc86318e64c974c4a6d38048d9e7bf9cd50d61cfffe8267a35eda94c5b5b2b",
+      "ssz_bytes": 22369,
+      "compressed_sha256": "28ee6603450b93bf86af7e614d94d8fa0b5e319ff1a53fb3d5d4495420543071",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 64,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        100000000000,
+        2048000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        30000000000,
+        2118000000000,
+        2048000000000
+      ],
+      "total_balance_gwei": 129124000000000,
+      "pending_before_gwei": [
+        30000000000
+      ],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 1,
+      "target_limit_gwei": 8192000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "minimal",
+    "id": "C5",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "245f44fcf962af9de75c8d3425877fbe2515f1f4a4b13cdbd4402e74a47b2258",
+      "ssz_bytes": 30993,
+      "compressed_sha256": "47eae85b29ea93006bd73fb5fc112b566fb78c43b26caa0ceafbb293ac9972e2",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "d3a1bc3060c2b451c8f3715751c0244eacac39e08040858299010eea5af24d01",
+      "ssz_bytes": 22369,
+      "compressed_sha256": "cfd2e31f95e4bd74d5860ed1022bac068c957178de5fc94aec7f797d283da090",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 64,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2015999999999,
+        2048000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2015999999999,
+        2048000000000,
+        2048000000000
+      ],
+      "total_balance_gwei": 131039999999999,
+      "pending_before_gwei": [
+        2016000000000
+      ],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 1,
+      "target_limit_gwei": 8192000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "minimal",
+    "id": "C6",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "f40af2f95998027c9a348c5292feb3415c48cacb266afc00e86f1a76e39bc59d",
+      "ssz_bytes": 30969,
+      "compressed_sha256": "eace36bb7e5134ea802980a1672f1e86fe8e1b1b904d91a8dfe14e3e12d10f14",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "91d2bf1009444c89043434881ea7dd4338086c348c6eb4b8cb6852afdc1c2315",
+      "ssz_bytes": 22385,
+      "compressed_sha256": "f1d7c12b7d2edd2b14115d05435a1fd17f3c437889e3d4126b8b4369933fc82e",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 64,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        32000000000,
+        32000000000,
+        32000000000
+      ],
+      "first_three_after_gwei": [
+        32000000000,
+        32000000000,
+        32000000000
+      ],
+      "total_balance_gwei": 2048000000000,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "input_eth": [
+        1,
+        31,
+        32,
+        8192,
+        8193,
+        65535
+      ],
+      "applied_eth": [
+        2048,
+        2048,
+        32,
+        8192,
+        2048,
+        2048
+      ],
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "mainnet",
+    "id": "C1",
+    "original": "up",
+    "pre": {
+      "ssz_sha256": "987af8605002b471e453635d3d960e3d35a6f2e94e84cf7101d3bc4bb019fee8",
+      "ssz_bytes": 3198449,
+      "compressed_sha256": "0557283d50a8fefdf294ff9426b536dcfdca637bc2e24f261bc9037fc20304c7",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "ec9275b3b5a2704c2b18d75c0299077a40232009a9fc5ecc2146ef50a845cdcf",
+      "ssz_bytes": 2789513,
+      "compressed_sha256": "6c4c01ea08a72f1d0580891faa46c096ece04ea1f5d3894ccdc8b2acab87d49c",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 256,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2048000000000,
+        1024000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2048000000000,
+        0,
+        3072000000000
+      ],
+      "total_balance_gwei": 523264000000000,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 2,
+      "target_limit_gwei": 2048000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "mainnet",
+    "id": "C2",
+    "original": "up",
+    "pre": {
+      "ssz_sha256": "6afaaf81e6544bd26075c871e4225b2e842548ff6915f5e75407262e534fcc6d",
+      "ssz_bytes": 3198449,
+      "compressed_sha256": "8b62aef46b8c19087d24106afdd71f3a1e85d0ade9e4b1bb9cbdfd3425ef39dc",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "890e5a4b7a1a74733eb32ff2aaccadcf20eaa8e16f6b308ed8d935ed4e73bcbe",
+      "ssz_bytes": 2789513,
+      "compressed_sha256": "f8f08ca68f01746fe3b9945db6aa871f48c0c3f8a1385ffd218dcd37b04d4578",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 256,
+      "slot": 32,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2048000000000,
+        1024000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2048000000000,
+        1024000000000,
+        2048000000000
+      ],
+      "total_balance_gwei": 523264000000000,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "target_slot": 1,
+      "target_points_to": 1,
+      "target_limit_gwei": 2048000000000,
+      "source_exit_epoch": 1,
+      "source_withdrawable_epoch": 2049,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "mainnet",
+    "id": "C3",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "84f872cfdc348780a7d9cda9bea79c93430c22f2e70d7eed3cb1bffcb8b542a6",
+      "ssz_bytes": 3198449,
+      "compressed_sha256": "41a7068b023a7a4c0c4088c3991ce2a078874473757c293e2813edaa18505a83",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "10d041dcc3fc6359b2659632a18e4be5f9ad00bae42c2cd1611c7ada7b8678b3",
+      "ssz_bytes": 2789529,
+      "compressed_sha256": "114eea2d37d754e4f3d8a0f9224a16e02fbc92e10b2a21015e52d0f8fd2272fa",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 256,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2048000000000,
+        2048000000001,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2048000000000,
+        2048000000001,
+        2048000000000
+      ],
+      "total_balance_gwei": 524288000000001,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 1,
+      "target_limit_gwei": 2048000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "mainnet",
+    "id": "C4",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "c8d94338faa6408e62e7d8acaff008709bd21c987d099ccc16240e6dcee17942",
+      "ssz_bytes": 3198473,
+      "compressed_sha256": "263ec519dcf34bac1f8e788f1ab1a220ee014bdaf7f75a359fb4c6c8e467312f",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "dca6905a37308c906a6c7d828ca399c7f1b395623023cb3bb7f2f9ed1f402013",
+      "ssz_bytes": 2789529,
+      "compressed_sha256": "00d5b2db212d186d6f32c90c3322438ceaef6b43b3bebab2d3a664597f92095a",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 256,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        100000000000,
+        2048000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        30000000000,
+        2118000000000,
+        2048000000000
+      ],
+      "total_balance_gwei": 522340000000000,
+      "pending_before_gwei": [
+        30000000000
+      ],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 1,
+      "target_limit_gwei": 8192000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "mainnet",
+    "id": "C5",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "5813da4fccc14a387ce60766da30ddc85d3f7412699993411543888daac3093a",
+      "ssz_bytes": 3198473,
+      "compressed_sha256": "a0cb9db814413e88007a1fee071d2c42f9f35f1998b8565b42c67fa9e1d2d9ab",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "a9a2e64b5c78eed7ed3ef8347ffcd7e5140e008c5d49db20a5c5e7aaebea08f1",
+      "ssz_bytes": 2789529,
+      "compressed_sha256": "fa85eb04dfd9f527022a7802a02a79235fc7aba240cd93d5fba73a5bc8cf1d50",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 256,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        2015999999999,
+        2048000000000,
+        2048000000000
+      ],
+      "first_three_after_gwei": [
+        2015999999999,
+        2048000000000,
+        2048000000000
+      ],
+      "total_balance_gwei": 524255999999999,
+      "pending_before_gwei": [
+        2016000000000
+      ],
+      "pending_after": 0,
+      "target_slot": 0,
+      "target_points_to": 1,
+      "target_limit_gwei": 8192000000000,
+      "source_exit_epoch": 0,
+      "source_withdrawable_epoch": 2048,
+      "all_balances_match": true
+    }
+  },
+  {
+    "preset": "mainnet",
+    "id": "C6",
+    "original": "pr",
+    "pre": {
+      "ssz_sha256": "ca581fe164a5951263df8280e25f36008a0a0691ce4cbd4ee8b43b462c2ce8d5",
+      "ssz_bytes": 3198449,
+      "compressed_sha256": "2438137cc64b2b30b315518204d480843a9186b7dfcbcf848eb33a88775c2001",
+      "equal_bytes": true
+    },
+    "post": {
+      "ssz_sha256": "334c1b5b5ac3b2d67ae9dc4c65961bffe075b38e0c3980b1fd56b22ca0d8bda2",
+      "ssz_bytes": 2789545,
+      "compressed_sha256": "1cf933a228bd2840416d6bd2149991efeda4da801b32b2b009429838d96d5ca8",
+      "equal_bytes": true
+    },
+    "observed": {
+      "validators": 256,
+      "slot": 0,
+      "finalized_slot": 0,
+      "first_three_before_gwei": [
+        32000000000,
+        32000000000,
+        32000000000
+      ],
+      "first_three_after_gwei": [
+        32000000000,
+        32000000000,
+        32000000000
+      ],
+      "total_balance_gwei": 8192000000000,
+      "pending_before_gwei": [],
+      "pending_after": 0,
+      "input_eth": [
+        1,
+        31,
+        32,
+        8192,
+        8193,
+        65535
+      ],
+      "applied_eth": [
+        2048,
+        2048,
+        32,
+        8192,
+        2048,
+        2048
+      ],
+      "all_balances_match": true
+    }
+  }
+]

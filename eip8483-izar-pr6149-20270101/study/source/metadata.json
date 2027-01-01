@@ -1,0 +1,96 @@
+{
+  "repo": "https://github.com/ethereum/consensus-specs",
+  "pull_request": 6149,
+  "python": "3.12.3",
+  "uv": "0.14.0",
+  "git": "git version 2.43.0",
+  "UP": {
+    "sha": "96c24f0bf94be8d38c7e116b8fa94e05d41c4e95",
+    "tree": "28e7cfe38c42294190cb61a5b034aa3f51f70ef5",
+    "parents": [
+      "4520cf84bdf07bc9ad0abac9090d57bfa2ace50c"
+    ]
+  },
+  "PR": {
+    "sha": "9be6f39abe580597c7e369d689a6650de926aaa0",
+    "tree": "464d9afb8ad14a8aabaa09ab170d4e0a92670233",
+    "parents": [
+      "fcc2faa420e03a279afd49b439e8cc03d510c324"
+    ]
+  },
+  "MERGE": {
+    "sha": "5765dd52f739581b74297f905f889a00559678d6",
+    "tree": "464d9afb8ad14a8aabaa09ab170d4e0a92670233",
+    "parents": [
+      "fcc2faa420e03a279afd49b439e8cc03d510c324",
+      "9be6f39abe580597c7e369d689a6650de926aaa0"
+    ]
+  },
+  "BASE": {
+    "sha": "fcc2faa420e03a279afd49b439e8cc03d510c324",
+    "tree": "bfe932de97b03374121c4cf0968557a41969652b",
+    "parents": [
+      "c15b4d0880e58be770efe8dccc19fb7da1a92e20"
+    ]
+  },
+  "integrated_tree": "21948a428d88b060fc35f2fb4a762328997c40e0",
+  "lanes": {
+    "up": {
+      "source_sha256": {
+        "pyproject.toml": "fb53e8048bf75b2c4d4479237149e8155c6767580c854aa8da665570e7507fbd",
+        "uv.lock": "c09e8c2647a54eebb541016f5711795793c988ae460ae8432c16f2c16a3584f0",
+        "specs/heze/beacon-chain.md": "2451bd784b2397a5c080c939819c54f465c9ca51be901c461dc1621b91b77f05",
+        "specs/izar/fork.md": "89bf605793dde1e4265a23f66c39e2feef199574ff1a655acdd5e3238abb1a50",
+        "tests/core/pyspec/eth_consensus_specs/test/helpers/izar/fork.py": "21eb797a1bda417838d8e4c96dc60e1ca52ca430ef68b7f316a1a5253dcee703",
+        "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py": "30ed397a801005473889b84474a938433f34cf2a34c86c5e28124be7f9f0d873",
+        "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_sweep_threshold.py": "fd9e179f917edc4845d37690cca4cde352478f07f9a99cf424e0680926d3b4b4"
+      },
+      "generated_pyspec_sha256": {
+        "tests/core/pyspec/eth_consensus_specs/heze/minimal.py": "9defe0beaae74a59a2aa9313394bd715447238b7997aabfc6d84c978c0326b07",
+        "tests/core/pyspec/eth_consensus_specs/heze/mainnet.py": "36276a00506d078778e3a6243746ba4a65c83f515b85e6e692daecd205f1acb6",
+        "tests/core/pyspec/eth_consensus_specs/izar/minimal.py": "f1503028249c54119dd9d6294a4122f649fecfdef0e66ad98e29000ba8a7cd70",
+        "tests/core/pyspec/eth_consensus_specs/izar/mainnet.py": "22b97417cfddb361d120484d44254f0ed4281464e66a1c069784709249efb3b9"
+      },
+      "tree": "28e7cfe38c42294190cb61a5b034aa3f51f70ef5",
+      "head": "96c24f0bf94be8d38c7e116b8fa94e05d41c4e95"
+    },
+    "pr": {
+      "source_sha256": {
+        "pyproject.toml": "fb53e8048bf75b2c4d4479237149e8155c6767580c854aa8da665570e7507fbd",
+        "uv.lock": "c09e8c2647a54eebb541016f5711795793c988ae460ae8432c16f2c16a3584f0",
+        "specs/heze/beacon-chain.md": "2451bd784b2397a5c080c939819c54f465c9ca51be901c461dc1621b91b77f05",
+        "specs/izar/fork.md": "2ebacaa9f0e61f6d1cb15e4508541550145ef0adb6ca805dbd67dc42c0581ed1",
+        "tests/core/pyspec/eth_consensus_specs/test/helpers/izar/fork.py": "7d9ad7ea1be21bb13e8dc5ee3b33c0d962df7829d0daa470c41e2a52ad29e16d",
+        "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py": "d3ab84ecffe1fc07558be707ed71387715b0199d5c0be7be7fe84b3ad59d29b0",
+        "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_sweep_threshold.py": "cfe43483e79261b438a1029082b2a627aa41e93e056df5041362797b392d6631"
+      },
+      "generated_pyspec_sha256": {
+        "tests/core/pyspec/eth_consensus_specs/heze/minimal.py": "e59dc14ad51243d753e040ba877bee50dd5fb8ea87ddac0fdb67595eb0bfcb19",
+        "tests/core/pyspec/eth_consensus_specs/heze/mainnet.py": "4c553a27fd8e4a5617c6966db32750ffa62e242fa4830c9ef65dfc11db381ac1",
+        "tests/core/pyspec/eth_consensus_specs/izar/minimal.py": "541c15107c9cd05ffbd015dd5153bef6c80fb93a434ddb120e9a9403bbfd00b9",
+        "tests/core/pyspec/eth_consensus_specs/izar/mainnet.py": "bdb3d3471753d3db9a36a372da3c18e5896a3c6a3165e986ece2ec4b15172919"
+      },
+      "tree": "464d9afb8ad14a8aabaa09ab170d4e0a92670233",
+      "head": "9be6f39abe580597c7e369d689a6650de926aaa0"
+    },
+    "current-pr": {
+      "source_sha256": {
+        "pyproject.toml": "fb53e8048bf75b2c4d4479237149e8155c6767580c854aa8da665570e7507fbd",
+        "uv.lock": "c09e8c2647a54eebb541016f5711795793c988ae460ae8432c16f2c16a3584f0",
+        "specs/heze/beacon-chain.md": "2451bd784b2397a5c080c939819c54f465c9ca51be901c461dc1621b91b77f05",
+        "specs/izar/fork.md": "89bf605793dde1e4265a23f66c39e2feef199574ff1a655acdd5e3238abb1a50",
+        "tests/core/pyspec/eth_consensus_specs/test/helpers/izar/fork.py": "21eb797a1bda417838d8e4c96dc60e1ca52ca430ef68b7f316a1a5253dcee703",
+        "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py": "d3ab84ecffe1fc07558be707ed71387715b0199d5c0be7be7fe84b3ad59d29b0",
+        "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_sweep_threshold.py": "cfe43483e79261b438a1029082b2a627aa41e93e056df5041362797b392d6631"
+      },
+      "generated_pyspec_sha256": {
+        "tests/core/pyspec/eth_consensus_specs/heze/minimal.py": "9defe0beaae74a59a2aa9313394bd715447238b7997aabfc6d84c978c0326b07",
+        "tests/core/pyspec/eth_consensus_specs/heze/mainnet.py": "36276a00506d078778e3a6243746ba4a65c83f515b85e6e692daecd205f1acb6",
+        "tests/core/pyspec/eth_consensus_specs/izar/minimal.py": "f1503028249c54119dd9d6294a4122f649fecfdef0e66ad98e29000ba8a7cd70",
+        "tests/core/pyspec/eth_consensus_specs/izar/mainnet.py": "22b97417cfddb361d120484d44254f0ed4281464e66a1c069784709249efb3b9"
+      },
+      "tree": "21948a428d88b060fc35f2fb4a762328997c40e0",
+      "head": "96c24f0bf94be8d38c7e116b8fa94e05d41c4e95"
+    }
+  }
+}

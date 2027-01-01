@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.6.0 -- WORKSPACE/up/.venv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.12.3', 'Platform': 'Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.6.0'}, 'Plugins': {'cov': '7.1.0', 'xdist': '3.9.0', 'metadata': '3.1.1', 'html': '4.2.0'}}
+rootdir: WORKSPACE/up
+configfile: pyproject.toml
+plugins: cov-7.1.0, xdist-3.9.0, metadata-3.1.1, html-4.2.0
+collecting ... collected 2 items
+
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_ignores_consolidating_target[minimal] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [ 50%]
+tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_ignores_target_reregistered_after_finality[minimal] <- tests/core/pyspec/eth_consensus_specs/test/context.py PASSED [100%]
+
+- generated xml file: ARTIFACTS/results/up-vectors-minimal.xml -
+============================== 2 passed in 3.03s ===============================

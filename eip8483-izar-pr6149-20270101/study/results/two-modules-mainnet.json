@@ -1,0 +1,26 @@
+{
+  "lane": "current-pr",
+  "preset": "mainnet",
+  "id": "two-modules-mainnet",
+  "started_utc": "2027-01-01T01:09:51Z",
+  "ended_utc": "2027-01-01T01:11:28Z",
+  "exit_code": 0,
+  "head": "96c24f0bf94be8d38c7e116b8fa94e05d41c4e95",
+  "tree": "21948a428d88b060fc35f2fb4a762328997c40e0",
+  "tracked_worktree_clean": true,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-vv",
+    "-ra",
+    "--tb=short",
+    "--color=no",
+    "-p",
+    "no:sugar",
+    "--preset=mainnet",
+    "--junitxml=<artifacts>/results/two-modules-mainnet.xml",
+    "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py",
+    "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_sweep_threshold.py"
+  ]
+}

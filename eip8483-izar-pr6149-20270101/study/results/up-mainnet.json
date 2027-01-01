@@ -1,0 +1,26 @@
+{
+  "lane": "up",
+  "preset": "mainnet",
+  "id": "up-mainnet",
+  "started_utc": "2027-01-01T01:08:32Z",
+  "ended_utc": "2027-01-01T01:08:59Z",
+  "exit_code": 0,
+  "head": "96c24f0bf94be8d38c7e116b8fa94e05d41c4e95",
+  "tree": "28e7cfe38c42294190cb61a5b034aa3f51f70ef5",
+  "tracked_worktree_clean": true,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-vv",
+    "-ra",
+    "--tb=short",
+    "--color=no",
+    "-p",
+    "no:sugar",
+    "--preset=mainnet",
+    "--junitxml=<artifacts>/results/up-mainnet.xml",
+    "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_ignores_consolidating_target",
+    "tests/core/pyspec/eth_consensus_specs/test/izar/fork/test_izar_fork_consolidations.py::test_fork_pq_consolidation_ignores_target_reregistered_after_finality"
+  ]
+}

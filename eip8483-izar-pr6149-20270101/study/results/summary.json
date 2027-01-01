@@ -1,0 +1,100 @@
+[
+  {
+    "run": "up-minimal",
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 2.242
+  },
+  {
+    "run": "up-vectors-minimal",
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 3.032
+  },
+  {
+    "run": "pr-minimal",
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 3.357
+  },
+  {
+    "run": "pr-vectors-minimal",
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 3.664
+  },
+  {
+    "run": "current-pr-minimal",
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 3.634
+  },
+  {
+    "run": "current-pr-vectors-minimal",
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 3.634
+  },
+  {
+    "run": "two-modules-minimal",
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 5.013
+  },
+  {
+    "run": "up-mainnet",
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 24.084
+  },
+  {
+    "run": "up-vectors-mainnet",
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 26.685
+  },
+  {
+    "run": "pr-mainnet",
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 51.546
+  },
+  {
+    "run": "pr-vectors-mainnet",
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 55.232
+  },
+  {
+    "run": "current-pr-mainnet",
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 64.505
+  },
+  {
+    "run": "current-pr-vectors-mainnet",
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 67.274
+  },
+  {
+    "run": "two-modules-mainnet",
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 93.123
+  }
+]
