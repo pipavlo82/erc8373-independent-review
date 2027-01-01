@@ -1,0 +1,484 @@
+{
+  "cases": {
+    "L0": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "L2": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "LR": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "L4": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "B0": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "B2": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "D0": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "D2": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "DR": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "U0": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reasonCodes": [
+          "CLAIM_SURFACE_UNESTABLISHED",
+          "SEMANTIC_ABI_DECLARATION_MISSING"
+        ],
+        "edge": "UNVERIFIABLE",
+        "valid": null,
+        "manifests": null
+      },
+      "literal": {
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reasonCodes": [
+          "CLAIM_SURFACE_UNESTABLISHED",
+          "SEMANTIC_ABI_DECLARATION_MISSING"
+        ],
+        "edge": "UNVERIFIABLE",
+        "valid": null,
+        "manifests": null
+      }
+    }
+  },
+  "controls": {
+    "generation-to-consumption": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "changing-the-year": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "other-snapshot": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "suppress-warning": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "assert-human-approval": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "signed-instead-of-unsigned": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "rounded-as-exact": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "same-display-different-country": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SUBJECT_MISMATCH",
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "same-number-different-predicate": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "missing-basis": {
+      "status": "INSUFFICIENT_EVIDENCE",
+      "reasonCodes": [
+        "EVIDENCE_BASIS_UNESTABLISHED"
+      ],
+      "edge": "PRESERVED",
+      "valid": true,
+      "manifests": [
+        true,
+        true
+      ]
+    }
+  }
+}

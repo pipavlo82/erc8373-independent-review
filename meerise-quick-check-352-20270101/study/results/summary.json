@@ -1,0 +1,98 @@
+{
+  "snapshot": "ea0bb7c2ca5cfe6ada450f9f7123548f036b031402e241821a153121e72b607f",
+  "primary": 10,
+  "additional": 32,
+  "reused": 3,
+  "scope": "public Quick check, two WDI percentage series",
+  "axes": {
+    "record": {
+      "RVR": {
+        "VERIFIED": 42
+      },
+      "ABI": {
+        "COMPATIBLE": 42
+      },
+      "Replay": {
+        "REPRODUCED": 42
+      },
+      "Verify": {
+        "VERIFIED": 42
+      },
+      "Mode": {
+        "signed-local-v2": 42
+      }
+    },
+    "precision": {
+      "RVR": {
+        "VERIFIED": 39,
+        "REFUTED": 2,
+        "UNVERIFIABLE": 1
+      },
+      "ABI": {
+        "COMPATIBLE": 39,
+        "CONTRADICTED": 2,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "Replay": {
+        "REPRODUCED": 42
+      },
+      "Verify": {
+        "VERIFIED": 39,
+        "CONTRADICTED": 2,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "Mode": {
+        "signed-local-v2": 41,
+        "rvr-adapter-only": 1
+      }
+    },
+    "literal": {
+      "RVR": {
+        "REFUTED": 22,
+        "VERIFIED": 19,
+        "UNVERIFIABLE": 1
+      },
+      "ABI": {
+        "CONTRADICTED": 22,
+        "COMPATIBLE": 19,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "Replay": {
+        "REPRODUCED": 42
+      },
+      "Verify": {
+        "CONTRADICTED": 22,
+        "VERIFIED": 19,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "Mode": {
+        "signed-local-v2": 41,
+        "rvr-adapter-only": 1
+      }
+    }
+  },
+  "system": {
+    "scoped": 42,
+    "authorityNone": 42
+  },
+  "boundary": {
+    "metricCounts": {
+      "EG.ELC.RNEW.ZS": {
+        "rounded": 3,
+        "exact": 3
+      },
+      "IT.NET.USER.ZS": {
+        "rounded": 14,
+        "exact": 15
+      }
+    },
+    "uniqueObservations": 35,
+    "countries": 9,
+    "warnings": 17,
+    "warningMismatch": 0
+  },
+  "recordedFromUTC": "2027-01-01T18:13:48Z",
+  "recordedThroughUTC": "2027-01-01T18:29:40Z",
+  "scopeNote": "All 35 above share a whole-number display of 100. This is a selected subset of 1750 observations. Each observation is one country, indicator and year. The 42 requests include precision variants and one missing value.",
+  "sourceDeltaLSO2021vs2020pp": "-0.0921440355154"
+}

@@ -1,0 +1,1754 @@
+{
+  "cases": {
+    "BTN2019R": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "d9897e5d801f155b84b0613de8b0d01f1f70b00c31bb171c4ec1dc0f8b70ac69"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "7f375296971b3107df3025642170a945608571ddb1db73cfdfd9e1adb6331dcc"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "a4f585616c592448aa4cac742641023039b2a1aaaaab5f76b9be9c03f8a6eb81"
+      }
+    },
+    "BTN2020R": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "6a7754609c3eb2e60c9e16f5c8d928214dcc53fd565a28eaa72d2cc728d90089"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "e93364a1d7909cf188aef92c6083e98fead11739831c937fce9f44fe87cf5388"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "3160c5e6b324028c5bcb2186b3b397467eaeaa6ff6bc001789b3a5c4e7f5f0e9"
+      }
+    },
+    "LSO2019R": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "30db25703f64297f597461bd24dfe940032498eea7b6e1091f6e11748aeae849"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "10495488313494a59f01985f5ca4f64c9b722f47e0dd263c479cdb55257bc3ae"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "87fe46a6a9225c01efec4cbd3b4df3aa6eafe4c8fca72a28ab838c67da63f888"
+      }
+    },
+    "LSO2020R": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "6ccfab96485da29030a502aab6941aed771bb1e7824d240e73a7f67870643652"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "3662ded72b6d0abab6d211eda386fc0525669663f4d703d9242982d75a486701"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "227f1cee6391d8ecffe0261d3e46312c9c42735346dc142ac561e66fe048afec"
+      }
+    },
+    "ARE2020I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "93096794f43b8ef37141662228f2433a5be80926e5848736b72bd02b46b598ca"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "5821ad59c67e56f785eb88b8c174189f6cf197792b4933c51e1310722367aca4"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "c74bb7517b804f3df90eb9b4efa8005c63bd644c3bdb257fd50ec7b87593a482"
+      }
+    },
+    "ARE2021I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "4a90416985ca3861ae8b2f240825ebc34495dd7ede12185d10e68b1499dc0d76"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "670ae4f32b998aee3a59f81bb1054f4060781e3be83953e9a9198666ebda54c8"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "c44ea9e48489a149300bab45a5ffcc37070f9b827e05eea518916b4edbfd4e1f"
+      }
+    },
+    "ARE2022I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "e0b445d21ddc1d3c65b8aa77515ea4429dff0cc245e3b224a1503aef446f065d"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "b6f74e9e5b496b36fdcb478daed6c21130cc4a9f7aab34a2c6cd2d82a43d1614"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "93412275eccfd77fd1822013e5f3951352575908f253195d742a8ff30b48a315"
+      }
+    },
+    "ARE2023I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "8b773807f699aa585c1459face64dee106b6e3a17e2bd003a24339fa69956046"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "44279ae29b8f97acffc2992c28172db5ce78464b52a6c2665b4b4d34783d4349"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "8936cd0e22778f6b2f6ce2b430543bd5d4e2fe3dbe6036e8b55d18ad23329ba0"
+      }
+    },
+    "ARE2024I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "901d6967e942fe0278d7037d9d592b3885ca7cb720f4e471f3b68a42e43b6efb"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "28d63414d0839f00519bda3417ff4476fbfe298e94e6f77aba9492d825848516"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "83a886db799d073e4e989f1699b0aada8e42926d79c03d1dce3eb6bd088ceeef"
+      }
+    },
+    "ARE2025I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "45b371d916518df9334f1b78620a6837e82c935aa6af2d53e4ad30db6f0cadcd"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "e6fec25af9bb09882338fc8435bd034ba2309c8478b30a4b0cc1dc313df138f4"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "b753d2133c618cb53a2da5eb97171783e64ad75381b0964b81e81555a871aed1"
+      }
+    },
+    "BHR2019I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "0c9b492cd38ed67430a76e68e20ff6271c70d235ab25ce40f34618bab56c9922"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "5fa9769f3c80c1f6a206cc14f66fd783f56460e30e59a7cd54d73cf26ed23fc2"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "69b76ee7c831586d218cf7e4651903a6598d42c06d6452f372d8724e116b3e91"
+      }
+    },
+    "BHR2020I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "f043763ccd57b17e2edd57a21998601b9d9ff3e4a23435c1499a9a120dddaa27"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "96ca73d01cb338c971af16735bbd9fbf56ee75aae655f649aa9481458f016fdb"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "81f668e5ebe74c009e6244c14a1a777989c7f56d2ad74d6e3010564bc23df56a"
+      }
+    },
+    "BHR2021I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "719e3202826f60a256c2970d98d6ef924b036c752c979bc6d9111c534359663f"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "4d241d22de4e2435825dfb97fac33e0da714cef6e2dfb0caec39596d14e42e7b"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "a063a550d748888beedcc8cb594642e0ccf2796d97a7d92cf91370f1a464069c"
+      }
+    },
+    "BHR2022I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "4562720854e3d52a1fb8f110ba39c46b77d2e4a5685cddd66c8614c52e947eb5"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "6cd976fc97569c2d732373a4ea6c284eff02b6d984b66cf5214b712ed8c2f615"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "291914bfe6473a13e9b172c5811298d2f8fd06f758db4e0a1540f3e8fa55d74c"
+      }
+    },
+    "BHR2023I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "d99b2e2a5aa61d8eb259dac4675e3262acf34b440de4bf47a095c0a1ebbc228f"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "0d33c0304aac6021e9298c4bbc5be8ab189dba2a79eef5452b912514c7416767"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "3d287a37a26620f988459f8c85823d4a29fe70a5cf3d61fbc9618bcc5fd0ea50"
+      }
+    },
+    "BHR2024I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "3626e40477c1fb6253247b9a5ac4231b6cab0c8ee157182ec008438f8e488603"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "1180abfa34fc8f12a707694ef93c6d0d48bae7106db4bcd4a7f73ef133e7bb1a"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "b9ed3bf6879db376b17b7a0baf6265b2ae0cf14486beeecc8e171378dfa52e11"
+      }
+    },
+    "ISL2019I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "5e41bb22ed9d7137de9935dee45a1d6aec4bb470753c43887eb2f0f0a3c80aca"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "69e9b3dfcd62a2ffd7971abeefc2d30ed31577b53819bf67ec08f992b13c52e1"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "ea6a1828a10bb942e3ad48daa4b33a4b6a3f520c9fd21d617abf47f3b8d00f44"
+      }
+    },
+    "ISL2020I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "02b00367fb6c30aac8c30a9b7a3c7019777be5d2659b8a90845652fde25953b1"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "b06c764657d2fb23eba852b1afa8a9b7a6c21a11a9e09a57deb572dd5c9ffd94"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "4d607d369dd8ddefed12dd694d8fc92c56f2b2cab52635ad63bd825c45811e9a"
+      }
+    },
+    "ISL2021I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "43327e9988679e129780b844bcbe942365bf2b6969341a15a1ebf550b9308c29"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "621374fcc12d0d3245d24398c2d16b7ad1569f0bb5f22ad795713e78c72133ab"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "d2fa5a667db56a01db5594edeb5d6df4f3adb6e5ede654d99f055fa1f3c16954"
+      }
+    },
+    "KWT2019I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "8198f67a3a7d37073982d6084c380c3ea3cd00011e1a4f9b9d60adff740fe594"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "8d52e27b913ce383e54edb28020e55420443562eb60deb9a2e73fd455429facc"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "b6766f3b6ff12d8971d337a73e46703efe734566e9851eb0610f38f8f86a7fcd"
+      }
+    },
+    "KWT2021I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "1da59345f41250f7e188db8973b973965f9b0d64e0cd7381572fbadc7249757d"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "7dca0405fc0db632dfb4204736ad4d0645f86cf1378f12a8eb4211899cf992c6"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "d1ae08ba37807ac2061fe5ab778353eaa5da83bd6b266dbb89a5b906b90c9e74"
+      }
+    },
+    "KWT2022I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "f5ebc8a33066f99262a27cd414ff18307062cca8e02686990dbf85875fdaf9f7"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "c245ad5f1f908321da9e83457f319a9c9e524dd0cd98ddfd4f84733288123cab"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "c9b1d543bbad56d5ddd9ead5d722b33a066431dc43bf0d45ce4aceb7e6095bfd"
+      }
+    },
+    "KWT2023I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "deee02c2fd98d715a048576278a047da7670daab0862f9633834ddeb8df41cd7"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "9a9af70baf21caca33d76d43963fc13b7ece287cccf6d82c106e7e24cf02b5c3"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "e48dc35a75c2a45108bd901c69fe710f726ccc61822f501cf8216e02c10f6a52"
+      }
+    },
+    "KWT2024I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "0f5265ca4ea354fa2a14cd7bb2be1a0bd9cea1ecb56816f1c500b2522cc248b9"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "2f3b886be71a89f1253f238f27fa2335c48f69a4390d0169c4fb0e904d8b7e1e"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "2d77da158e7fc1ccf798772eadaa3774686122a406914b7ccae6150233f719f0"
+      }
+    },
+    "KWT2025I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "5de591ff9f4032db9704b66ae5979becca057d75634835f54e2c4af3e169f680"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "ad7a1ed98d12a63c75697bd36715d6bd00340b5c62fee29d0c019477cc6d2880"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "195caa2b527bded6e70a0d15edf78c959287ad109eb5cfe2f4583a09f3c2b196"
+      }
+    },
+    "QAT2019I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "8bf63729d998e7c821ab9406ea608bfa5c643746b67b6212a79431ff7280eac2"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "f41fb869cbbaf50d17d6a48e44cd778a25abbde3b6c5e3e9cf66016900754036"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "7c177999f0ec895729dc80067a97ecf5a761449f564543bccf793156997b83a6"
+      }
+    },
+    "QAT2020I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "921ee1a91f379dc7e966622191e2b8c785b356f0048b1144382bd2922d2c56c6"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "984250b01614e23c52d034d1bb317cbb660975dd0fb5fff2ed28a11072ac0980"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "682177e0834ed033f95ee8789cf7e73ebca45b0e9e49a0a8ca885f5d08cfe004"
+      }
+    },
+    "QAT2021I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "6ca17020a429f70ae34498109aaba6fea15890e1ffd16dccb27ccfe81fefdb25"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "51f318be3b72efa09124e1e503f99fc51564184b1e7d00f7afa58e99faf2e9fe"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "CONTRADICTED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_mismatch",
+          "rvr.recompute.identical",
+          "NATIVE_NEGATIVE_RESULT"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "REFUTED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "4d964fa68000ea12336025b0437ed1ed4fd7df741b50acc0d6a82d3a483453f9"
+      }
+    },
+    "SAU2021I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "c283a971a0f3a2173530581d784f1a2c9ef79715b90c09dec14baddab4410418"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "a3b68cdd8de771525dee067ebce6be3dcbc1d21f49346386b93baa7b767612b3"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "00bf8f3511f1559b0545c1543afb60d23bfa824fbc433cbddf029d5ce9da7e1c"
+      }
+    },
+    "SAU2022I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "cfbf04f18701442d7fa07077a55325b0c41576d88343b33db561917c2ea10a7a"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "f0afe86d740d8f2143e8e736a34caadbe259b1e79a472dc5da657f81e62594d2"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "79253993549415a9b8c2829eacea13fd30ab1361bcc823dfa0603fd9112fe6c8"
+      }
+    },
+    "SAU2023I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "478d7bf516cfdf11c62918e5ea7cc2d758a87b1a44eb870a9839e1cae78020e2"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "e037da68f5d188a0f5ae54d127c7b54143e87d415acc8541388db0663a40b70c"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "ecc9e1d7941ee13157dda6df93850e95969b89fa680f2582e762a266259c19bc"
+      }
+    },
+    "SAU2024I": {
+      "record": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "81289651fe1a03e9d9054a678cc4b14c2ffdc6fb59a27af01430ca48cb01fddd"
+      },
+      "precision": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "c39d779a4b02f7c50a1092717c18892486701471123e604ba3b98acab1da99d9"
+      },
+      "literal": {
+        "mode": "signed-local-v2",
+        "overall": "VERIFIED",
+        "reasons": [
+          "NATIVE_CRYSTAL_ROOT_MATCH",
+          "rvr.v0.digest_match",
+          "rvr.recompute.identical"
+        ],
+        "crystal": "VERIFIED",
+        "signature": "VERIFIED",
+        "subject": "VERIFIED",
+        "native": "VERIFIED",
+        "replay": "REPRODUCED",
+        "compatibility": "COMPATIBLE",
+        "evidence": "SUFFICIENT",
+        "packetDigest": "09be9d4ff37abee044ed3774c616ef699c3f6e05c6e55f982da4cbae030e8cd5"
+      }
+    }
+  },
+  "controls": {
+    "changed-scope": {
+      "overall": "CONTRADICTED",
+      "reasons": [
+        "NATIVE_CRYSTAL_ROOT_MATCH",
+        "rvr.v0.digest_match",
+        "rvr.recompute.identical",
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ]
+    },
+    "unrelated-country": {
+      "overall": "CONTRADICTED",
+      "reasons": [
+        "NATIVE_CRYSTAL_ROOT_MATCH",
+        "SUBJECT_MISMATCH",
+        "ARTIFACT_MISMATCH",
+        "rvr.v0.digest_match",
+        "rvr.recompute.identical",
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ]
+    },
+    "different-signature": {
+      "overall": "CONTRADICTED",
+      "reasons": [
+        "NATIVE_CRYSTAL_ROOT_MATCH",
+        "INVALID_SIGNATURE",
+        "rvr.v0.digest_match",
+        "rvr.recompute.identical"
+      ]
+    },
+    "different-evidence": {
+      "overall": "REJECTED_MALFORMED",
+      "reasons": [
+        "ATTACHMENT_INTEGRITY_MISMATCH"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1206 @@
+{
+  "cases": {
+    "BTN2019R": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "BTN2020R": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "LSO2019R": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "LSO2020R": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ARE2020I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ARE2021I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ARE2022I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ARE2023I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ARE2024I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ARE2025I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "BHR2019I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "BHR2020I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "BHR2021I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "BHR2022I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "BHR2023I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "BHR2024I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ISL2019I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ISL2020I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "ISL2021I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "KWT2019I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "KWT2021I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "KWT2022I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "KWT2023I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "KWT2024I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "KWT2025I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "QAT2019I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "QAT2020I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "QAT2021I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "CONTRADICTED",
+        "reasonCodes": [
+          "CLAIM_MISMATCH",
+          "SEMANTIC_ABI_TYPE_ERROR"
+        ],
+        "edge": "VIOLATED",
+        "valid": false,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "SAU2021I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "SAU2022I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "SAU2023I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    },
+    "SAU2024I": {
+      "record": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "precision": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      },
+      "literal": {
+        "status": "COMPATIBLE",
+        "reasonCodes": [],
+        "edge": "PRESERVED",
+        "valid": true,
+        "manifests": [
+          true,
+          true
+        ]
+      }
+    }
+  },
+  "controls": {
+    "generation-to-consumption": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "changing-the-year": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "other-snapshot": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "suppress-warning": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "assert-human-approval": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "signed-instead-of-unsigned": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "rounded-as-exact": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "same-display-different-country": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "SUBJECT_MISMATCH",
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "same-number-different-predicate": {
+      "status": "CONTRADICTED",
+      "reasonCodes": [
+        "CLAIM_MISMATCH",
+        "SCOPE_MISMATCH",
+        "SEMANTIC_ABI_TYPE_ERROR"
+      ],
+      "edge": "VIOLATED",
+      "valid": false,
+      "manifests": [
+        true,
+        true
+      ]
+    },
+    "missing-basis": {
+      "status": "INSUFFICIENT_EVIDENCE",
+      "reasonCodes": [
+        "EVIDENCE_BASIS_UNESTABLISHED"
+      ],
+      "edge": "PRESERVED",
+      "valid": true,
+      "manifests": [
+        true,
+        true
+      ]
+    }
+  }
+}

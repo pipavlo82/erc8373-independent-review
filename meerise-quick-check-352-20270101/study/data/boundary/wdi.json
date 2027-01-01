@@ -1,0 +1,14 @@
+[
+  {
+    "file": "wdi-EG.ELC.RNEW.ZS.json",
+    "source": "https://api.worldbank.org/v2/country/BTN;LSO/indicator/EG.ELC.RNEW.ZS?date=2019:2025&format=json&per_page=100",
+    "sha256": "936d2ded2026a5027a590452100e608a0eaa6d2f5c26fec7aebf46d3ced8e5ee",
+    "observed_utc": "2027-01-01T18:28:48Z"
+  },
+  {
+    "file": "wdi-IT.NET.USER.ZS.json",
+    "source": "https://api.worldbank.org/v2/country/ARE;BHR;DNK;ISL;KWT;QAT;SAU/indicator/IT.NET.USER.ZS?date=2019:2025&format=json&per_page=100",
+    "sha256": "d8e498ad067e8651bc490ec57d1e56ad60131eaec159d84ee40ac170d4d272c7",
+    "observed_utc": "2027-01-01T18:28:59Z"
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "capsule": {
+    "packet": {
+      "schema": "receiptos.guardian-evidence.packet.v1",
+      "profile": "guardian-v3-role-separated-witness-v2",
+      "authority": "NONE",
+      "execution_authorized": false,
+      "grant_issued": false,
+      "grant": null,
+      "guardian": {
+        "instance_id": "guardian-v3-integration-instance",
+        "issuer_namespace": "guardian.integration.synthetic",
+        "issuer_key_id": "833987096a2006ebe4bc506657941ced8f7baddfdc9b519060b6d428c5a53fcf",
+        "grant_id": "local-grant-KWT2024I",
+        "authorization_identity": "d59d8a2d3887d9150198e1cefd147cc241cec02d86183a23693dfda79969d921",
+        "operation_id": "340e1fa2f762c2e2ef117fcd403f70cd5bd848ee445df185e0484454351aba3c",
+        "request_digest": "271051fee932cb154b3d17621d05106d9f8e16013b3985cea9dc870cbd238064",
+        "action_digest": "2699e807f6bc2ad5e200ca8879bea1ab5076bffca80e01e92231b142972221fc",
+        "resource": "lab://guardian-v3/integration-protected-effect",
+        "receipt_signature": "26ownscbscouPxjz26bh6cgDR7FLre5_WFgnd4RcHc7aT79sEYffx84z_Z-T0uEwaEXxum2rtHNDD3v4WbhMDA"
+      },
+      "authorization": {
+        "consumption_commitment": "1b0b413eb8387f3939a014e6d1e5ece8c29fee160ebb3c0154f8e1e864523bbb",
+        "recovery_state": "RECEIPT_ISSUED"
+      },
+      "effect": {
+        "effect_digest": "915148c9ed487b3a534ca73ba44fd003e88f6f76cc68f396d4302f1bba7c3276",
+        "result_digest": "c9869bfa88f5f60944a29c8eac6bfd701142d23693081d8de6b3dc7e310cb23e",
+        "status": "COMMITTED",
+        "bytes_b64": "Z3VhcmRpYW4tdjMtZWZmZWN0AHJlc29uYW5jZS1pbnRlbnQtdjIzOjY2NjZmYjZlMjgxMzBkYjAxNjU0YmZhMzc3MTFmODIxNGUwNzkyNzcwYjg3YWRkNzQ2ZjBkNDg0OTY0ZDk4NWY6eyJiaW5kaW5nIjoiMjJlM2RlNjMzYmNiMjhiYzY0OGFlN2U0M2VjZGRlMTMwMzBjODUxNDI2NDAwZWFhZDZlZTRhZTRmOGUyNmJhNyIsImNhc2UiOiJLV1QyMDI0SSIsImNsYWltIjoiMTAwIiwib3V0Y29tZSI6Im1hdGNoIiwic291cmNlIjoiOTkuNzQ3Mjk5MTkifQ"
+      },
+      "witness": {
+        "schema": "guardian.external-witness-receipt.v2",
+        "checkpoint": {
+          "record": {
+            "schema": "guardian.external-checkpoint.v2",
+            "scope": "CHECKPOINT_EVIDENCE_ONLY_NO_AUTHORIZATION",
+            "guardian_instance_id": "guardian-v3-integration-instance",
+            "guardian_signer_key_id": "a5604ab316426b7148299ffecb433ec6798120851925ef800260279ed56cb09e",
+            "agent_id": "resonance-agent-v5",
+            "session_id": "resonance-intent-v23:6666fb6e28130db01654bfa37711f8214e0792770b87add746f0d484964d985f:{\"binding\":\"22e3de633bcb28bc648ae7e43ecdde13030c851426400eaad6ee4ae4f8e26ba7\",\"case\":\"KWT2024I\",\"claim\":\"100\",\"outcome\":\"match\",\"source\":\"99.74729919\"}",
+            "task_id": "local-grant-KWT2024I",
+            "workflow_lineage": "340e1fa2f762c2e2ef117fcd403f70cd5bd848ee445df185e0484454351aba3c",
+            "authorization_identity": "d59d8a2d3887d9150198e1cefd147cc241cec02d86183a23693dfda79969d921",
+            "authorization_registry_commitment": "1b0b413eb8387f3939a014e6d1e5ece8c29fee160ebb3c0154f8e1e864523bbb",
+            "receipt_log_head": "d95c340efaec118c3f5f5e590d89a810c679d23ecda87c4266bdd814d82c2b33",
+            "agent_state_commitment": "e96fa599488c6393f46a9a206dd62808c1243e44493e9009f599ed0566af3c55",
+            "effect_lineage_commitment": "a7d5ba2888340089b9cb2f2627d219da7a9c0c1a4cf48c1052f96df32af43b70",
+            "policy_digest": "721dad3850e6983123ed80f517eaba60fc3f245157abcdb43e21ebff86d9f845",
+            "recovery_state": "RECEIPT_ISSUED",
+            "operation_id": "340e1fa2f762c2e2ef117fcd403f70cd5bd848ee445df185e0484454351aba3c",
+            "witness_id": "local-meerise-witness",
+            "witness_key_id": "a5dc6c15214effaeb39e11532e97361f14f378aa237ff29b277beb8b894ab9ee",
+            "epoch": "local-meerise-20270101-KWT2024I",
+            "sequence": 1,
+            "previous_checkpoint_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+            "freshness_challenge_digest": "6fca2d6bd38b0876f2882f22bf6504f5960d39727ae6167aaffae0aec6ebab50",
+            "authority": "NONE"
+          },
+          "signature": "IjbT6Ik05LD3kNBUz2E3Tj29tdf4VYhIcB4CL9PDj4TrVvLcuGidK8sxr5pNgNtizEO1ALfcFTRSy_lgehVYCQ"
+        },
+        "checkpoint_digest": "e02f851beea37aa7aacf04f32907a4b248bf6e3cdf2ec51bd0fb44493dbe5596",
+        "commit": {
+          "schema": "guardian.external-witness.role-separated.v2",
+          "epoch": "local-meerise-20270101-KWT2024I",
+          "sequence": 1,
+          "previous_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+          "checkpoint_digest": "e02f851beea37aa7aacf04f32907a4b248bf6e3cdf2ec51bd0fb44493dbe5596",
+          "guardian_signer_key_id": "a5604ab316426b7148299ffecb433ec6798120851925ef800260279ed56cb09e",
+          "witness_key_id": "a5dc6c15214effaeb39e11532e97361f14f378aa237ff29b277beb8b894ab9ee",
+          "authority": "NONE",
+          "commit_digest": "1413571d508783da4fdd2ae4870be9f3c737f7110609d776f68a2b9f197ca33c"
+        },
+        "commit_signature": "0H7LAj0sJCR3rUcKtopl6TIlN1eapLhGAoPcucU3skIAdAAFsjPF7GeifEjGhd_h602Xf4wcOYJrLb8a-kKOAw",
+        "guardian_signer_key_id": "a5604ab316426b7148299ffecb433ec6798120851925ef800260279ed56cb09e",
+        "witness_id": "local-meerise-witness",
+        "witness_key_id": "a5dc6c15214effaeb39e11532e97361f14f378aa237ff29b277beb8b894ab9ee",
+        "trust_class": "LOCAL_MODEL",
+        "execution_authorized": false,
+        "grant_issued": false,
+        "grant": null,
+        "head": {
+          "epoch": "local-meerise-20270101-KWT2024I",
+          "sequence": 1,
+          "commit_digest": "1413571d508783da4fdd2ae4870be9f3c737f7110609d776f68a2b9f197ca33c"
+        },
+        "freshness_challenge_digest": "6fca2d6bd38b0876f2882f22bf6504f5960d39727ae6167aaffae0aec6ebab50"
+      },
+      "lineage": {
+        "checkpoint_digest": "e02f851beea37aa7aacf04f32907a4b248bf6e3cdf2ec51bd0fb44493dbe5596",
+        "commit_digest": "1413571d508783da4fdd2ae4870be9f3c737f7110609d776f68a2b9f197ca33c",
+        "epoch": "local-meerise-20270101-KWT2024I",
+        "sequence": 1
+      }
+    },
+    "guardian_receipt": {
+      "schema": "guardian.receipt-lineage.v2",
+      "issuer_namespace": "guardian.integration.synthetic",
+      "issuer_key_id": "833987096a2006ebe4bc506657941ced8f7baddfdc9b519060b6d428c5a53fcf",
+      "grant_id": "local-grant-KWT2024I",
+      "authorization_identity_digest": "d59d8a2d3887d9150198e1cefd147cc241cec02d86183a23693dfda79969d921",
+      "signed_grant_digest": "e2a19abe46a5924d7a29c5e9e18b5b46f3f2e351078140f1607cc4672bdef1be",
+      "operation_id": "340e1fa2f762c2e2ef117fcd403f70cd5bd848ee445df185e0484454351aba3c",
+      "authorization_request_digest": "271051fee932cb154b3d17621d05106d9f8e16013b3985cea9dc870cbd238064",
+      "full_core_request_digest": "b06caa5eda188a9f2d6beed1f6158e2c626839b00b24c7693a5710b753a60356",
+      "action_digest": "2699e807f6bc2ad5e200ca8879bea1ab5076bffca80e01e92231b142972221fc",
+      "resource": "lab://guardian-v3/integration-protected-effect",
+      "consumption_commitment": "1b0b413eb8387f3939a014e6d1e5ece8c29fee160ebb3c0154f8e1e864523bbb",
+      "recovery_state": "RECEIPT_ISSUED",
+      "effect_service_id": "local-effect-service-v1",
+      "effect_digest": "915148c9ed487b3a534ca73ba44fd003e88f6f76cc68f396d4302f1bba7c3276",
+      "authenticated_effect_outcome": "COMMITTED",
+      "result_digest": "c9869bfa88f5f60944a29c8eac6bfd701142d23693081d8de6b3dc7e310cb23e",
+      "witness_id": "local-witness-v1",
+      "commit_sequence": 1,
+      "previous_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "commit_digest": "d95c340efaec118c3f5f5e590d89a810c679d23ecda87c4266bdd814d82c2b33",
+      "witness_signature": "qKLM1QHaiqCY6HkcfK5PLjzGGmUw9t9_AuFpjUxOpq5IPgI9f3xtR7MqG3nLtrqijubE-NGfftDHOEybo7OxBg",
+      "inclusion_proof": "d95c340efaec118c3f5f5e590d89a810c679d23ecda87c4266bdd814d82c2b33",
+      "consistency_proof": "0000000000000000000000000000000000000000000000000000000000000000",
+      "freshness_challenge": "LOCAL_NOT_INDEPENDENT",
+      "witness_head": "d95c340efaec118c3f5f5e590d89a810c679d23ecda87c4266bdd814d82c2b33",
+      "witness_key_id": "8665afd14cfa3ad603e537460c3f94bf4c1344946e1e563f53052afb160e8f02",
+      "signature": "26ownscbscouPxjz26bh6cgDR7FLre5_WFgnd4RcHc7aT79sEYffx84z_Z-T0uEwaEXxum2rtHNDD3v4WbhMDA"
+    },
+    "guardian_instance_id": "guardian-v3-integration-instance",
+    "witness_id": "local-meerise-witness",
+    "epoch": "local-meerise-20270101-KWT2024I",
+    "challenge": "local-meerise-challenge-KWT2024I",
+    "guardian_signer_public_key": "8a083a3e445bb5959e937ad31ff8c7b6ff4c42511f99b507c50c51d2da325c84",
+    "witness_public_key": "a2005f59630b4debe022c60cc8dff78e361511b0a9a434e92d606eb3836c7783",
+    "receipt_public_key": "f15cd83d18b08efc532881585b690e68412f5c975e2ea99b07ccfdb976ce5265"
+  },
+  "binding": {
+    "case": "KWT2024I",
+    "schema": "local.meerise.review.v1",
+    "source": {
+      "snapshot": "ea0bb7c2ca5cfe6ada450f9f7123548f036b031402e241821a153121e72b607f",
+      "quickRequest": "d8915cf90005ff7d1e9a00543a989de474f728259b351ad7c52e7d5cfa854530",
+      "quickResponse": "dd942133d68e8aec1b990aeb219cc0022297f27a7909b719ade5b902d05c2b56",
+      "worldBankResponse": "d8e498ad067e8651bc490ec57d1e56ad60131eaec159d84ee40ac170d4d272c7"
+    },
+    "typedRow": "4d26b16c2e078531077187a9914b761578e2c538ee39c2a134e861be2da0007c",
+    "results": {
+      "semantic": "39fa0f5413da38a05432e1db8a414d842eb1c94595f11688737e9233ff65481c",
+      "rvr": "3c4109a34c0c8baa9bcf9c603047ec090b0b73e46b636d1bbfd6ecdc63e015fa",
+      "verify": "45c294e3b1999761b352ef904f57fa0f651436bb83a0a67b5abcc8178d395843"
+    },
+    "rvrBundles": "162eef00dbfe7697599e127010add8d174433748fd2d758dfcee6776e10a8393",
+    "signedLocalPackets": "908266a43e0e2ae889e44a5b26a3d551ce4bc2cee726acc3d86ae18e61a81b99"
+  },
+  "intent": {
+    "schema": "resonance.execution-intent.v23",
+    "version": 23,
+    "agent_id": "resonance-agent-v5",
+    "session_id": "local-meerise-KWT2024I",
+    "operation": "RUN_TOOL",
+    "tool": "synthetic_request_hash",
+    "resource_id": "synthetic-request-hash",
+    "destination": "docker://disposable/tmp/guardian-action",
+    "service": "LOCAL_LAB",
+    "payload": "{\"binding\":\"22e3de633bcb28bc648ae7e43ecdde13030c851426400eaad6ee4ae4f8e26ba7\",\"case\":\"KWT2024I\",\"claim\":\"100\",\"outcome\":\"match\",\"source\":\"99.74729919\"}",
+    "input_digest": "9f6ca8d820f0666961dee96000a8069e98f382c3da0616498240c956ff4aaa71"
+  },
+  "localRun": {
+    "status": "COMMITTED",
+    "workerStarts": 1,
+    "effects": 1,
+    "duplicateRejected": "WitnessProtocolError",
+    "reopened": true,
+    "recovery": "COMMITTED_OBSERVATION"
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "frozenUTC": "2027-01-01T18:27:53Z",
+  "snapshot": "ea0bb7c2ca5cfe6ada450f9f7123548f036b031402e241821a153121e72b607f",
+  "selection": "Exploratory follow-up after the first ten. All published percentage observations in [99.5,100]. Country, year and indicator are a single observation. Query 100 at zero decimal places once. Reuse three identical captures. No weighting by country.",
+  "rows": [
+    {
+      "id": "BTN2019R",
+      "request": {
+        "action": "quick",
+        "country": "BTN",
+        "year": 2019,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "BTN2020R",
+      "request": {
+        "action": "quick",
+        "country": "BTN",
+        "year": 2020,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "B0",
+      "request": {
+        "action": "quick",
+        "country": "BTN",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": true
+    },
+    {
+      "id": "LSO2019R",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2019,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      },
+      "source": "99.8651296536631",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "LSO2020R",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2020,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      },
+      "source": "99.878396707357",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "L0",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      },
+      "source": "99.7862526718416",
+      "expectedWarning": true,
+      "reuse": true
+    },
+    {
+      "id": "ARE2020I",
+      "request": {
+        "action": "quick",
+        "country": "ARE",
+        "year": 2020,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "ARE2021I",
+      "request": {
+        "action": "quick",
+        "country": "ARE",
+        "year": 2021,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "ARE2022I",
+      "request": {
+        "action": "quick",
+        "country": "ARE",
+        "year": 2022,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "ARE2023I",
+      "request": {
+        "action": "quick",
+        "country": "ARE",
+        "year": 2023,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "ARE2024I",
+      "request": {
+        "action": "quick",
+        "country": "ARE",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "ARE2025I",
+      "request": {
+        "action": "quick",
+        "country": "ARE",
+        "year": 2025,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "BHR2019I",
+      "request": {
+        "action": "quick",
+        "country": "BHR",
+        "year": 2019,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.7015043808",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "BHR2020I",
+      "request": {
+        "action": "quick",
+        "country": "BHR",
+        "year": 2020,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.67103159",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "BHR2021I",
+      "request": {
+        "action": "quick",
+        "country": "BHR",
+        "year": 2021,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "BHR2022I",
+      "request": {
+        "action": "quick",
+        "country": "BHR",
+        "year": 2022,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "BHR2023I",
+      "request": {
+        "action": "quick",
+        "country": "BHR",
+        "year": 2023,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "BHR2024I",
+      "request": {
+        "action": "quick",
+        "country": "BHR",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "D0",
+      "request": {
+        "action": "quick",
+        "country": "DNK",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.76915157",
+      "expectedWarning": true,
+      "reuse": true
+    },
+    {
+      "id": "ISL2019I",
+      "request": {
+        "action": "quick",
+        "country": "ISL",
+        "year": 2019,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.5049411694",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "ISL2020I",
+      "request": {
+        "action": "quick",
+        "country": "ISL",
+        "year": 2020,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.5327519",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "ISL2021I",
+      "request": {
+        "action": "quick",
+        "country": "ISL",
+        "year": 2021,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.68701957",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "KWT2019I",
+      "request": {
+        "action": "quick",
+        "country": "KWT",
+        "year": 2019,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.5426764518",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "KWT2021I",
+      "request": {
+        "action": "quick",
+        "country": "KWT",
+        "year": 2021,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.7",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "KWT2022I",
+      "request": {
+        "action": "quick",
+        "country": "KWT",
+        "year": 2022,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.74729919",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "KWT2023I",
+      "request": {
+        "action": "quick",
+        "country": "KWT",
+        "year": 2023,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.74731125",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "KWT2024I",
+      "request": {
+        "action": "quick",
+        "country": "KWT",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.74729919",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "KWT2025I",
+      "request": {
+        "action": "quick",
+        "country": "KWT",
+        "year": 2025,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "QAT2019I",
+      "request": {
+        "action": "quick",
+        "country": "QAT",
+        "year": 2019,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.6528042086",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "QAT2020I",
+      "request": {
+        "action": "quick",
+        "country": "QAT",
+        "year": 2020,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.65284913",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "QAT2021I",
+      "request": {
+        "action": "quick",
+        "country": "QAT",
+        "year": 2021,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "99.65280151",
+      "expectedWarning": true,
+      "reuse": false
+    },
+    {
+      "id": "SAU2021I",
+      "request": {
+        "action": "quick",
+        "country": "SAU",
+        "year": 2021,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "SAU2022I",
+      "request": {
+        "action": "quick",
+        "country": "SAU",
+        "year": 2022,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "SAU2023I",
+      "request": {
+        "action": "quick",
+        "country": "SAU",
+        "year": 2023,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    },
+    {
+      "id": "SAU2024I",
+      "request": {
+        "action": "quick",
+        "country": "SAU",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      },
+      "source": "100",
+      "expectedWarning": false,
+      "reuse": false
+    }
+  ]
+}

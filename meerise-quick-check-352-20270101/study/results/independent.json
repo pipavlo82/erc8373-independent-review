@@ -1,0 +1,36 @@
+{
+  "percentages": {
+    "IT.NET.USER.ZS": {
+      "observations": 1139,
+      "exact": 15,
+      "warning": [
+        14,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "EG.ELC.RNEW.ZS": {
+      "observations": 611,
+      "exact": 3,
+      "warning": [
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "wholePercent100": 35,
+  "seen": 42,
+  "views": {
+    "VERIFIED": 100,
+    "REFUTED": 24,
+    "UNVERIFIABLE": 2
+  },
+  "verifyPackets": 124,
+  "system": 42,
+  "signaturesChecked": 250
+}

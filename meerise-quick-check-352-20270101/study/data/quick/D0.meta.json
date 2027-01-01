@@ -1,0 +1,8 @@
+{
+  "method": "POST",
+  "url": "https://meerise.com/check-a-claim.php",
+  "receivedUtc": "2027-01-01T18:14:01Z",
+  "httpStatus": 200,
+  "requestSha256": "841294193a7d49b5e14d2a4ab711cad5db477616e5f48a6c100604baa6ae1a33",
+  "responseSha256": "9bf8bc8c95b917ddc5deb71fcf6427af50ad92bedc3f1c9f3f819345873ca21a"
+}

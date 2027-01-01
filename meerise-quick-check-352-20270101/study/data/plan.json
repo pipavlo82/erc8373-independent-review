@@ -1,0 +1,107 @@
+{
+  "snapshotSha256": "ea0bb7c2ca5cfe6ada450f9f7123548f036b031402e241821a153121e72b607f",
+  "inputs": [
+    {
+      "id": "L0",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      }
+    },
+    {
+      "id": "L2",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100.00"
+      }
+    },
+    {
+      "id": "LR",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "99.79"
+      }
+    },
+    {
+      "id": "L4",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "99.7863"
+      }
+    },
+    {
+      "id": "B0",
+      "request": {
+        "action": "quick",
+        "country": "BTN",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      }
+    },
+    {
+      "id": "B2",
+      "request": {
+        "action": "quick",
+        "country": "BTN",
+        "year": 2021,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100.00"
+      }
+    },
+    {
+      "id": "D0",
+      "request": {
+        "action": "quick",
+        "country": "DNK",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100"
+      }
+    },
+    {
+      "id": "D2",
+      "request": {
+        "action": "quick",
+        "country": "DNK",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "100.00"
+      }
+    },
+    {
+      "id": "DR",
+      "request": {
+        "action": "quick",
+        "country": "DNK",
+        "year": 2024,
+        "metric": "IT.NET.USER.ZS",
+        "value": "99.8"
+      }
+    },
+    {
+      "id": "U0",
+      "request": {
+        "action": "quick",
+        "country": "LSO",
+        "year": 2022,
+        "metric": "EG.ELC.RNEW.ZS",
+        "value": "100"
+      }
+    }
+  ],
+  "fixedUtc": "2027-01-01T18:13:48Z",
+  "interpretation": "Numeric match at requested decimals, exact equality of the source value, and wording support are separate. Missing observations are inconclusive."
+}

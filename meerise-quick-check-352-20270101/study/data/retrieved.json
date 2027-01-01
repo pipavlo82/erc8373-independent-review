@@ -1,0 +1,20 @@
+[
+  {
+    "file": "wb/LSO-2021.json",
+    "source": "https://api.worldbank.org/v2/country/LSO/indicator/EG.ELC.RNEW.ZS?date=2021&format=json",
+    "sha256": "0128764ac8c12dee45186e88467b5dcb158ce60918c879bb2541d59d6bb54b65",
+    "observed_utc": "2027-01-01T18:15:40Z"
+  },
+  {
+    "file": "wb/BTN-2021.json",
+    "source": "https://api.worldbank.org/v2/country/BTN/indicator/EG.ELC.RNEW.ZS?date=2021&format=json",
+    "sha256": "0c6734c1832cdfb532c2773614a647f103383e2b10fade5994bfa70ef44de3ba",
+    "observed_utc": "2027-01-01T18:15:40Z"
+  },
+  {
+    "file": "wb/DNK-2024.json",
+    "source": "https://api.worldbank.org/v2/country/DNK/indicator/IT.NET.USER.ZS?date=2024&format=json",
+    "sha256": "ca19fbb711d49444aadc549a60bde8804d6b458171c38d788c39087d7309bad3",
+    "observed_utc": "2027-01-01T18:15:40Z"
+  }
+]

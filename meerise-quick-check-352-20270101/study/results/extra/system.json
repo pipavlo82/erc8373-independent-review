@@ -1,0 +1,1746 @@
+{
+  "cases": {
+    "BTN2019R": {
+      "case": "BTN2019R",
+      "bindingDigest": "d9172c28ee678651af31062493375cff84b929173d89368b22e3480dd9472f11",
+      "capsuleDigest": "5eca2a7cafd525b4b5d1d2a4a3b436d7ad82601fa892fd59cdd3bd8582570f4c",
+      "effectBytesDigest": "2a4f231bd8e89535d2e7c424b209cbdac9357cb6fbe537b04f9e88ec4f62adf4",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "05bd08b4c90c0c2b638c958b2ce23fef06d871b13f45dc0989a5a7e8525ac233",
+        "result_digest": "59fc133cfe39acfeb29893a942d8ac33021957b44fb24f84d024ee5bdd27eb26",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "BTN2020R": {
+      "case": "BTN2020R",
+      "bindingDigest": "93ab1ca279bdd1cf81a981c04c015d775070ca4ffc17ce5faee545459a45f5e1",
+      "capsuleDigest": "bd7706a11111c85984bad36e85573848383c7400df6fdfdf8012b2a434ace12d",
+      "effectBytesDigest": "50cccec3ac39b35b64e450a75fca2c72ca25e2ebbff987a1a0084fec51347eab",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "19c4e079e22ee3107b60a420720915034aa7e8a75449443053948ed40ac7c458",
+        "result_digest": "55d30915252b9d1c72dd0c9c3f5f814f2cdba95a7acc964c96097518c364c4e0",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "LSO2019R": {
+      "case": "LSO2019R",
+      "bindingDigest": "bdacda8b50ec41ebcc5cc1a3d267fa9c255b606f65358308c7c8f8830c7fd283",
+      "capsuleDigest": "d3b3003697a727a88f201151eb7432c9eafb8eb2a29fe304b04a6d0f9c07ee2a",
+      "effectBytesDigest": "71f80b86a3e9170744b64a15725455c8bbd9c88e0a7ba7d60be5f4b3b76dcf08",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "499b0494995577319d3a009041dd67e91a05c2d7cb351a67fd28a1c8c34fdb03",
+        "result_digest": "8e13a6a84dffd8a93f4a3207f04dcb0656546b26052e92a1a8f002d6dec7540d",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "LSO2020R": {
+      "case": "LSO2020R",
+      "bindingDigest": "f675ded0261d764c07063bf1d55727e604e1eec2b0487174bbb66877436e78ce",
+      "capsuleDigest": "2fc417adda0f474ae0a23f8fdabd55025c5001b6b921f225cd70b5a50c9d189f",
+      "effectBytesDigest": "5dfbbd7bd59fa8e508fa58f1f84ad3e6f84ef98cfe6236edc8e93021d0045f7e",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "00c986a425241235e693df6af171e5467feefea680ca1faeacae8e459ff7858b",
+        "result_digest": "0688d70772b467517b029333f118a713a1927c2e702390dabb284fd88529ac46",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ARE2020I": {
+      "case": "ARE2020I",
+      "bindingDigest": "90ca3dd3f8fe8fc6f843d40475b401056f1b325eb7dfb66073dc0afb89eb6d14",
+      "capsuleDigest": "e84d87064266b52b5aa9f89b301d20f634709dff44bdcc4f9b1abe7394facd1f",
+      "effectBytesDigest": "2bde7fce1f75e8e533395329874123d943d9f77428107ed3c74ee4b371f1dbeb",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "8827338771a07ad2bfcfbc84ce2cdb398bf92693cb1c470bae5a1ca6ae009b54",
+        "result_digest": "7cb57636adf7b7551a6805c2e689092d77e8f3072dcd1d5b11429c9e115990b5",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ARE2021I": {
+      "case": "ARE2021I",
+      "bindingDigest": "b10e25ebe27dd0947fcb2526196763610b27ca536075ddbc460c79ffc650af94",
+      "capsuleDigest": "b80202cc6bb7481dc0a9607190ec935c04cd95a2ea6481daf126d24370957730",
+      "effectBytesDigest": "d7ea3b1bb4463cc83e5db7c60542a113f93145f470c638afb27a2d4c976fe458",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "d7982526717b1774755707b574460019b5b5b4c25c3aa5b024cbcb03a3edd96d",
+        "result_digest": "61d8b5c341a82de3eb408f082f3ab5eb28420555a74ce230ed1ccb384a067a78",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ARE2022I": {
+      "case": "ARE2022I",
+      "bindingDigest": "da1ec2e5a45933013557d6446fc58a4457ed808c73b09b1921061308ef728610",
+      "capsuleDigest": "ba5e0c8af84b3e0ace62bcbc7b6bfe31581768b0bd60b4bbffc55009bacefd5c",
+      "effectBytesDigest": "0af4d925655c2f67feb691fc768836ec7bf6a98452cf4d61c6e9bfb2250ed2cb",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "f0705b8833a0298617d56102282175a8862184b6d64e8e3890a531f19a93d05f",
+        "result_digest": "74cf0dfc28cba79c0d8009c32f17b8941fd5c00ee8fc4dedc36959b4ea6603e6",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ARE2023I": {
+      "case": "ARE2023I",
+      "bindingDigest": "79b0f6a00d1b6b728ad9990f83ea25840559c706ddfb9c41d8ab5030f8760d6e",
+      "capsuleDigest": "a9aa48a6fdb5e302b7b1f54172062d573305362970a2a8211bd6793dcea021d2",
+      "effectBytesDigest": "fa7073e872ab2a8e9c382ecbf6d897fe68b7f1f529ed7efac42b5be796af6269",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "6c66b03ad887057311ed201ce6d60b29dadabae4b07353867c961f2faaef1836",
+        "result_digest": "53282fff6462e37e4947322c6e8e17e0e3f66644053ea92d52cd85fd5f57431b",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ARE2024I": {
+      "case": "ARE2024I",
+      "bindingDigest": "1c3b9c297034af8bfbccc2b8caf0972f56af62b18c84956dd927a9823302064e",
+      "capsuleDigest": "e562d534759a5598498320247705f571735e9e668168bb0f838aef55e878e14a",
+      "effectBytesDigest": "da0166bfdcaeec298500c34ab33adf0daf6a5e954b3f119db3e67a64be7bbb2a",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "bb4a59af3755c63e69e75362b275cee96a21f949172f2c3129fe3527048fed29",
+        "result_digest": "456c362562291987b870582ae13010f22dfb77914f87fbdba58bf4825075cc85",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ARE2025I": {
+      "case": "ARE2025I",
+      "bindingDigest": "f81b1424c4f3c849551dc43ca49240b04319051a23bae05d049b2f4b78ae16a1",
+      "capsuleDigest": "9ac0738fefbbf7d86e8fb319e174800de836e23c59012c0db6b23f4f19a4d09c",
+      "effectBytesDigest": "fef8adbaf6096e29b566913e24351b2fa248be95243fc15160e9b59ffe6cabf4",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "17186b8667a5260b1674d8abfc1598f663e818436816146b3a034d3af3fb23c3",
+        "result_digest": "209b085f745b6c4c426ec6597197ab2bfe9755719183c998f72b47240cba4193",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "BHR2019I": {
+      "case": "BHR2019I",
+      "bindingDigest": "0c17bd617861ae2425b3770077c79c741556468740984210673f2db32bcb4f7f",
+      "capsuleDigest": "44e92a31268a6fa1708003b1904702b6dae3531311f8c994b3d843d906d7ef9d",
+      "effectBytesDigest": "79e9186ac8c313108a41efe96249c3e40ae91bf8b36297295023d3491544d5e2",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "01686fe58dd2d414b20e09698d41766d6e8ed674a41fbbc5bca2487bb85b65c9",
+        "result_digest": "9c7a9c302ae7aa97fdc5a6060fe7626dd6ff0d1e8758f81a305c6a8c2bb3bbf8",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "BHR2020I": {
+      "case": "BHR2020I",
+      "bindingDigest": "7b690e3eabfe7c3171cd5b62f86b11074ff214da617f0c54393240408b991fb9",
+      "capsuleDigest": "c42e7fe60452a62068f3cf173c5c966938a2fc982465b046420bbf12cfebac30",
+      "effectBytesDigest": "800588412950afd80a16f65902ee71e59f16bf3f2ec1082de654f256c7c37319",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "fe0cbc6b03e7d83545c229003197db2520d79e90ac760dbdc9e62783d51ecb27",
+        "result_digest": "5a9e04b727c63cad9f4e8d8590495d0de9d6fd27ecf0b676fa1fc612efa114f5",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "BHR2021I": {
+      "case": "BHR2021I",
+      "bindingDigest": "d94619965f997c53bed9a871a6aed98bfd0d0b5b261a5de383b3beaba749d3aa",
+      "capsuleDigest": "88c2df8db995b6c1461a890d2a5159309b453e3109656c747076e46906fb9dfd",
+      "effectBytesDigest": "f685034787e18aedb0debb7a7f05f8544852455e80957e53102832b6fc56bc16",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "206942c8c5b9c4249d645c69c140c5c386783a04c7263bed802ccd919f3f80ce",
+        "result_digest": "0f34e315f752bdfcaba83ce59a1a6277c54e03a5c97be63d72dc82e88955d015",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "BHR2022I": {
+      "case": "BHR2022I",
+      "bindingDigest": "c6287993435cdcb382d46b23d6c27e51b5e12aa0b5026f0e3822d7778f278198",
+      "capsuleDigest": "dd334f538c1cfd0515b6b226b39045f23890fd4e94fd5241e23372dee28177a6",
+      "effectBytesDigest": "d5291f4ba4792bc7fd1b4bf56d96a4012d77c9b3e00232c77a8b0cce9f4922be",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "03897a9c4f643acf80156e8ecb1d6e73ae537ba8ac42d2a08206b9e00ee0798c",
+        "result_digest": "6f166d12921cd79293142846932704248c1d8dd38b8c0d906ecf616cd604cd54",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "BHR2023I": {
+      "case": "BHR2023I",
+      "bindingDigest": "3f5029bbd03f60a1ee6ef8788cf8542db1af52d1289d0a9e4897291a171b3ee4",
+      "capsuleDigest": "f23a89717c479689346a97be735cab14e7860fd4fa5ba3e48023f14648d156d2",
+      "effectBytesDigest": "89e9fd869cd384388709951197f41ac20523bb2123062b16a49c0fb4a8b5f6ad",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "419f0b440547d6ef1c60ba7d469fd2916f26d5f9faffccc336be5a76e696f4bc",
+        "result_digest": "0a424e46c637b8b4664766bf84f48dad4596116d3bf930d56efdeb07ef75799b",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "BHR2024I": {
+      "case": "BHR2024I",
+      "bindingDigest": "a73ddf055fab6795c16383de8d716668d0931b2ac6126b4b58eff8a4bb984bad",
+      "capsuleDigest": "1f88b2496ab4b8f46438f805c74e51de73723dc5f54e0435596e57a862fa4ce3",
+      "effectBytesDigest": "cf835e3a520b67d31541e54b386c3faff5db771c3f8734532259cfa8b3fea15f",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "db9f4f647e71a0632285b561004e334207a940343f54a76130bdd4958424ea5c",
+        "result_digest": "6a30b83d46b6bc2e3f55d5c985de9940bc14d2c3ab7156e3d0d44fce643ba006",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ISL2019I": {
+      "case": "ISL2019I",
+      "bindingDigest": "c1cdbeaeb3c5855fbca45031993284f6fc142f9e491cd8530584134152d30b7e",
+      "capsuleDigest": "9d4913d5763859f8a20db84a3712e78aa82c302dd62e6df0b970c9bbd49666a3",
+      "effectBytesDigest": "2d784776fb6502413a598753e804559e74c8c42c70e52ccb3f87db52a8059929",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "831f3953133a4aee642e6f4d720c179d5cb8e31319aeb22113665ce5009f6ca6",
+        "result_digest": "4568212bc35c72b4793b9b5d70d5de51af7ec2b013e0d7beafac62de6cbb21d4",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ISL2020I": {
+      "case": "ISL2020I",
+      "bindingDigest": "7e2dd23cbc6599f343845fcae230628ef7e7d9de06bc938d0a27f7dd1bdf2f13",
+      "capsuleDigest": "ca6844b05401fd30d5aa2f43f3480c457c16b481747af825fb1770b793b0990c",
+      "effectBytesDigest": "a85ff3e6b8eca35ee97cd21996deb089dbe6c8424d8b938147118c4ed2c343de",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "ff813b0ce8d8db018ef4f9c1f2cb79e1cb4b7b4fa186302f3794942f16dc4fc2",
+        "result_digest": "f2d70e8ddf7416717575739726ea5166529808a209de956104f8ca546cb43af8",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "ISL2021I": {
+      "case": "ISL2021I",
+      "bindingDigest": "d2246aab187b100856b7ef2d7c783bd72bca78c7d35e25d5e07f328c764c51a3",
+      "capsuleDigest": "e3eef3d46f02c0eb613d609e644ee427564626de9b76c9b98727562ba8fd9c0b",
+      "effectBytesDigest": "6aa02226cf9aba01873700e197e50df5077c41a974bae79a4dc2fabca5adfa78",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "fa38ef01ebb35fdd20fb5dfa680d89946e0aacf8dfbf087a16bef78c74c44926",
+        "result_digest": "db534563c86796e111016fb1f85e93dd114b88fa5ada375927e356b0c0d3af00",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "KWT2019I": {
+      "case": "KWT2019I",
+      "bindingDigest": "4fa10e2afbecb52ee1519e49181890fc7a3f55658e916e6e2eaa214411d05499",
+      "capsuleDigest": "7f9b294abe1b1dae66a5f2de680f8016e45121a63807bee6f0ccddd8a5251e4f",
+      "effectBytesDigest": "6b8d65502cc723ac9ae41216fe833ae26a76703a8e77b5739cf925f7b7c6b47d",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "44a4f5f9497d5b2d3e342c8d6dd768a1d5f0e5548b7f7e61644704e5247f2986",
+        "result_digest": "cf7441779ad5a71faf38bc286293350700f3ffdca9fda50c41f1563a196665b8",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "KWT2021I": {
+      "case": "KWT2021I",
+      "bindingDigest": "b0694c50e0269c696425e9c17661f64e0332e07b69612322223b244da1e10402",
+      "capsuleDigest": "3f2f38e5b05b7b35c884f720a8822c68eed5777ad11479f1737d1ff4e40fee77",
+      "effectBytesDigest": "2c011f07f2fe7560d434aa873320ca9966617234f087e4bb88579aef9ae9d3c1",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "ce05c4b5df3748a4aa60a3531d5c93567133cd658be4c7837f99f7f4a167a948",
+        "result_digest": "3d1e3b3dc17e1838a25b91f0d3544141af44866a954d8395e614b893eedd5551",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "KWT2022I": {
+      "case": "KWT2022I",
+      "bindingDigest": "ab53fcd4bac5e20ee3d0fcb2ea6a0380d820244e42f7e7810e3545b5cd854db1",
+      "capsuleDigest": "f7a7ac8ef5a2dfa199a09c008e707d991953a694e66937ca46227e56e49a65ac",
+      "effectBytesDigest": "e96f7e138b9a24b19e273894223dca7f12707e090a2f1964f557f75381f1a521",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "431ca9c3ece4f5f6203318cbcb4c3f0786e09c9ea3b104ef0028a4dd28acb8ca",
+        "result_digest": "ab00e5a1d61029c8ddfdeebb26b117c89a68bd9fcd4dc5cc56168830906f6ad9",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "KWT2023I": {
+      "case": "KWT2023I",
+      "bindingDigest": "e88b3a7bb3a18071657d25d1c0459600abeef0fcd83a61c02be0b94d0eb18a11",
+      "capsuleDigest": "1faba70dfbfe792317c2182052aee52e7d5ef6ec2e79689b842986e0abdccbd1",
+      "effectBytesDigest": "c01e5f07959430bfd63cc45b8a19ea457a781c55b0717bbe04e770bf5ef34d61",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "c8c6496fc97c684803bea80446726dd77a4752630bf2c11051f0c4d0ac553809",
+        "result_digest": "fd4e7c5d2b96d6f70622b71ee402587f49dbe52071e0294dd3b7102efb6ded3b",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "KWT2024I": {
+      "case": "KWT2024I",
+      "bindingDigest": "22e3de633bcb28bc648ae7e43ecdde13030c851426400eaad6ee4ae4f8e26ba7",
+      "capsuleDigest": "edd237ce5288b8f772ab353df11cd9be7656a0485f5b758d7646dabe8b36e3c1",
+      "effectBytesDigest": "8f4c860872460fbc2c764df6e544e79fbd58a5ceffbe3c1b80c987549907683d",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "915148c9ed487b3a534ca73ba44fd003e88f6f76cc68f396d4302f1bba7c3276",
+        "result_digest": "c9869bfa88f5f60944a29c8eac6bfd701142d23693081d8de6b3dc7e310cb23e",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "KWT2025I": {
+      "case": "KWT2025I",
+      "bindingDigest": "65ed9b819586059fbe9de83fd3d9cdfee34a6387ee9c36cd9fcff095c7c2014c",
+      "capsuleDigest": "e523e16acbcbee12b8a8afdfa3fe29df2269132c3ec73bfcff509ad7aeea7397",
+      "effectBytesDigest": "1b6cb321d28c09f408ab45ef3505de8d5a4266b1abee65e3fd510738dc85c3f1",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "32479fead7257a58e4f0f43f898d10ea4067e9f6328d7dfdbd209c9c2bfa542b",
+        "result_digest": "c4e8d8a40dee45c7b1951af229f9f9956af0ffa2c8795501eb9e869b1d9535fc",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "QAT2019I": {
+      "case": "QAT2019I",
+      "bindingDigest": "27e328ad6abc0f5fab26727c5f7e2185e48fa90e1f0ea2811fa9ad1de7e37290",
+      "capsuleDigest": "f61b462abfade53a73c43ca69d3b752181439b7fb0986b2dde9592ddb05346d5",
+      "effectBytesDigest": "939084a09388b4be0ee60d4237b8748c00830318c660072113b6e4cd0069d2d9",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "6d5ac9fe1dc6ad2819c2adad0971a35be449f3dcd84f39128c1eb2fa205a1470",
+        "result_digest": "a573607d508a1374b4e36aab702df01598fb840c63d7d0fb32a0bb8871cea054",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "QAT2020I": {
+      "case": "QAT2020I",
+      "bindingDigest": "d0d466e8dade65b414a06ea412f4c5b81866f8c44be9597e351a8d5dfd21f222",
+      "capsuleDigest": "835dd2d5f7a6a60121f6b96c93b9910839bed2605f3951cc2274081548f304b5",
+      "effectBytesDigest": "ec8a26ec39449069f8be8bcaff7ff641a29c42babd74aea39cbd70419ac27cdf",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "45fc877a093a371defaf5aaa177261338e7d215866c5e063f5931e0487de37b2",
+        "result_digest": "24917a5803f22310f0d7ed1540746a6c37f7b9d9db9b7ea6154fe8d87ab41403",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "QAT2021I": {
+      "case": "QAT2021I",
+      "bindingDigest": "ec6e192a297bd775d3d8f9255afbab3544015b6b8c2347382057e10c2077a396",
+      "capsuleDigest": "cc45f8d95806944dfb8f8db7ae7a988cdf04ed829c703b2a84cafcd7172c912c",
+      "effectBytesDigest": "fdec94a8df09d48ec019e0d02f74ac50613fe226e436d97e416366a6bb15a81f",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "90060680d881c69bab44e8cf98db9aac241767d56ae46eb5df569b33762a5970",
+        "result_digest": "0280a2c6b4a940e871ab9d4d2e936edde8c52f1339fdaa00c111d6f7a5d3f80e",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "SAU2021I": {
+      "case": "SAU2021I",
+      "bindingDigest": "109f956c791724d425e3fc09975c50deeb68d5df409937eb200972dd63f04472",
+      "capsuleDigest": "9bcb549af995e0fc2049b5df4afcc5cf1ace8063200e1d95ebe48d6f50170bb3",
+      "effectBytesDigest": "63fec3301d88a6cd9c9c364bf8b897b6230ac4039122647651fc7883673a6d5b",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "afc5e4734ab9f1c4ca37fda684ef39c26ccd615180a84a74979a888b6ac14807",
+        "result_digest": "72a28a8125c442ce063f221db2869a60273d8a00d21c6b66099a115ee475bc74",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "SAU2022I": {
+      "case": "SAU2022I",
+      "bindingDigest": "1c7ea1aa7d9dec99a0859c8cda12195fba079c13a8a1c654912fa33b06d42ef4",
+      "capsuleDigest": "bae601cc6926d7ba047722c8572d3006eec94b4b869bc7aa127b6cec12fd865a",
+      "effectBytesDigest": "8bf8638efbb6cb73dc02007e73c4ed9743f8d1468d712b3678b27d793dce06b0",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "3a0a9ad88f6c415e0ea6c5b4928edaa4eac3f57416535f333b4a8c8f3197f817",
+        "result_digest": "f48b138c2253cee5a04de09ea488344b55514f7656d80345523029de57fb9e39",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "SAU2023I": {
+      "case": "SAU2023I",
+      "bindingDigest": "5042e14f3938b87d77e48f099a40b7dc0623aeac60905b00bab08038af85b8d3",
+      "capsuleDigest": "bfa83ab529f845416819e99dee074a03202ec71a3986235f72fb2853b7709f06",
+      "effectBytesDigest": "b73f8d545e0affec90d95a92db216f0ecc0348ec7eb55d7c57a9dd19bdb26f77",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "f90776f51695c8aa6ad9f905fffcde38d4258d300f93cd8a38ceae55982df9a6",
+        "result_digest": "b7f897f871339dfb1678ad24f1b57d76455aaf20c9bbb9bc6e14305d0096f947",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    },
+    "SAU2024I": {
+      "case": "SAU2024I",
+      "bindingDigest": "93c66dbb6dd3926e6158ce38dec7dba138a5eaba660b81cd7db2b06a85049b35",
+      "capsuleDigest": "eb9a3b3f47e3a9fb9637f28f09808a9a58c6b7dee6023edae0dd93b10664d05a",
+      "effectBytesDigest": "1d840dc03e33a50e81dd384bcc3e933d2b2736e5035ba94d4d997c757bbe118f",
+      "local": {
+        "status": "COMMITTED",
+        "workerStarts": 1,
+        "effects": 1,
+        "duplicateRejected": "WitnessProtocolError",
+        "reopened": true,
+        "recovery": "COMMITTED_OBSERVATION"
+      },
+      "oracle": {
+        "checks": [
+          "guardian_receipt_signature",
+          "guardian_checkpoint_signature",
+          "witness_commit_signature",
+          "effect_digest",
+          "result_digest",
+          "lineage",
+          "authority_separation"
+        ],
+        "execution_authority": "NONE",
+        "status": "VERIFIED_SCOPED"
+      },
+      "rvr": {
+        "schema": "rvr.recomputation-result.v1",
+        "profile": "guardian-v3-effect-recompute.v1",
+        "status": "VERIFIED",
+        "effect_digest": "21dcda7195eb915560e9aac8109f248ca5360fd9df89b300d791d49236244c09",
+        "result_digest": "8c0923537d193606d70128c3afb687677e5c4efa158fec7b6a4848759948eba8",
+        "inputs_committed": true
+      },
+      "veca": {
+        "schema": "veca.scoped-evaluation.v1",
+        "profile": "guardian-v3-scoped-evidence.v1",
+        "status": "VERIFIED_SCOPED",
+        "execution_authority": "NONE",
+        "inputs": {
+          "receiptos": "receiptos.guardian-evidence.packet.v1",
+          "rvr": "guardian-v3-effect-recompute.v1",
+          "witness": "guardian.external-witness-receipt.v2"
+        }
+      },
+      "wrongEffect": {
+        "oracle": {
+          "reason": "EFFECT_OR_RESULT",
+          "status": "REFUTED"
+        },
+        "rvr": "REFUTED",
+        "veca": "UNKNOWN"
+      }
+    }
+  },
+  "controls": {
+    "packet-authority": {
+      "reason": "PACKET_AUTHORITY",
+      "status": "REFUTED"
+    },
+    "witness-authority": {
+      "reason": "WITNESS_AUTHORITY",
+      "status": "REFUTED"
+    },
+    "unrelated-key": {
+      "reason": "SIGNATURE",
+      "status": "REFUTED"
+    }
+  }
+}

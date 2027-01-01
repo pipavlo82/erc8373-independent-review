@@ -1,0 +1,8 @@
+[
+  {
+    "file": "wb/LSO-2022.json",
+    "source": "https://api.worldbank.org/v2/country/LSO/indicator/EG.ELC.RNEW.ZS?date=2022&format=json",
+    "sha256": "1cfaab1d199c78f6c19904ea869fdf9370492317162af53232f7027403736991",
+    "observed_utc": "2027-01-01T18:15:59Z"
+  }
+]
