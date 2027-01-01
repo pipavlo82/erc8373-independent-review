@@ -1,0 +1,22 @@
+{
+  "v3.0.0-draft": {
+    "test-vectors/verify-vectors-v3.py": {
+      "OK": true,
+      "exit": 0
+    },
+    "tools/verify-v3-signatures.py": {
+      "OK": true,
+      "exit": 0
+    }
+  },
+  "v3.1.0-draft": {
+    "test-vectors/verify-vectors-v3.1.py": {
+      "OK": true,
+      "exit": 0
+    },
+    "tools/verify-v3.1-signatures.py": {
+      "OK": true,
+      "exit": 0
+    }
+  }
+}

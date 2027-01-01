@@ -1,0 +1,581 @@
+{
+  "evm": "shanghai",
+  "forge": "1.7.1",
+  "independent": {
+    "behavioral": [
+      "test_1271_V09_post_consumption_ordering",
+      "test_1271_V11_shared_FAIL_first",
+      "test_1271_V11_shared_PASS_first",
+      "test_1271_V13_retained_PASS",
+      "test_1271_magic_nonmagic_revert_and_duplicate",
+      "test_1271_other_recorded_attempt_after_consumption",
+      "test_A_then_B_then_exact_retry",
+      "test_C_displayed_digest_then_E_no_digest",
+      "test_D_empty_window_and_K_other_subject",
+      "test_F_G_attestation_open",
+      "test_H_I_attestation_close",
+      "test_J_trust_is_external",
+      "test_L_unsigned_receipt_not_stored",
+      "test_M_disclosure_only_direct_registry_control",
+      "test_signed_exact_expiry_unused",
+      "test_signed_four_times_and_one_effect"
+    ],
+    "gates": [
+      "V31",
+      "V32",
+      "V33",
+      "V34",
+      "V35",
+      "V37",
+      "V44",
+      "V45",
+      "V46",
+      "V47",
+      "V48",
+      "V49",
+      "V50",
+      "V51"
+    ],
+    "passed": 81,
+    "policyViews": {
+      "V03": false,
+      "V04": false,
+      "V05": false,
+      "V06": false,
+      "V07": false,
+      "V11": false,
+      "V17": true,
+      "V18": false,
+      "V19": false,
+      "V20": false,
+      "V31": true,
+      "V33": true,
+      "V34": true,
+      "V35": true,
+      "V36": true,
+      "V37": true
+    },
+    "raw": {
+      "V01": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V02": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73"
+      },
+      "V03": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6"
+      },
+      "V04": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82"
+      },
+      "V05": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d"
+      },
+      "V06": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67"
+      },
+      "V07": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16"
+      },
+      "V08": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V09": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132"
+      },
+      "V10": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V11": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7"
+      },
+      "V12": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V13": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132"
+      },
+      "V14": {
+        "record": "InvalidIndependence",
+        "registryDigest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0",
+        "signatureSupplied": false,
+        "structural": "InvalidIndependence",
+        "typedDigest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0"
+      },
+      "V15": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74"
+      },
+      "V16": {
+        "record": "InvalidBinding",
+        "registryDigest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db",
+        "signatureSupplied": false,
+        "structural": "InvalidBinding",
+        "typedDigest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db"
+      },
+      "V17": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "registryViewBeforeRecording": true,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V18": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728"
+      },
+      "V19": {
+        "record": "STORED",
+        "registryDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": true,
+        "structural": null,
+        "typedDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae"
+      },
+      "V20": {
+        "record": "STORED",
+        "registryDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "registryViewBeforeRecording": false,
+        "signatureSupplied": true,
+        "structural": null,
+        "typedDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae"
+      },
+      "V21": {
+        "record": "InvalidEvaluator",
+        "registryDigest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8",
+        "signatureSupplied": false,
+        "structural": "InvalidEvaluator",
+        "typedDigest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8"
+      },
+      "V22": {
+        "record": "InvalidBinding",
+        "registryDigest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c",
+        "signatureSupplied": false,
+        "structural": "InvalidBinding",
+        "typedDigest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c"
+      },
+      "V23": {
+        "record": "InvalidBinding",
+        "registryDigest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5",
+        "signatureSupplied": false,
+        "structural": "InvalidBinding",
+        "typedDigest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5"
+      },
+      "V24": {
+        "record": "EvidenceRequired",
+        "registryDigest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb",
+        "signatureSupplied": false,
+        "structural": "EvidenceRequired",
+        "typedDigest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb"
+      },
+      "V25": {
+        "record": "InvalidFreshness",
+        "registryDigest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2",
+        "signatureSupplied": false,
+        "structural": "InvalidFreshness",
+        "typedDigest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2"
+      },
+      "V26": {
+        "record": "InvalidFreshness",
+        "registryDigest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed",
+        "signatureSupplied": false,
+        "structural": "InvalidFreshness",
+        "typedDigest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed"
+      },
+      "V27": {
+        "record": "InvalidFreshness",
+        "registryDigest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78",
+        "signatureSupplied": false,
+        "structural": "InvalidFreshness",
+        "typedDigest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78"
+      },
+      "V28": {
+        "record": "InvalidIndependence",
+        "registryDigest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70",
+        "signatureSupplied": false,
+        "structural": "InvalidIndependence",
+        "typedDigest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70"
+      },
+      "V29": {
+        "record": "STORED",
+        "registryDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signatureSupplied": true,
+        "structural": null,
+        "typedDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae"
+      },
+      "V30": {
+        "record": "STORED",
+        "registryDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signatureSupplied": true,
+        "structural": null,
+        "typedDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae"
+      },
+      "V31": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "registryViewBeforeRecording": true,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V32": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V33": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "registryViewBeforeRecording": true,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V34": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "registryViewBeforeRecording": true,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V35": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "registryViewBeforeRecording": true,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V36": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+        "registryViewBeforeRecording": true,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6"
+      },
+      "V37": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+        "registryViewBeforeRecording": true,
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3"
+      },
+      "V38": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea"
+      },
+      "V39": {
+        "record": "InvalidBinding",
+        "registryDigest": "0xe9d5df88c345d3ebe0680edf6042fb7f5b04129474a9f6bc77edd8e1307facce",
+        "signatureSupplied": true,
+        "structural": "InvalidBinding",
+        "typedDigest": "0xe9d5df88c345d3ebe0680edf6042fb7f5b04129474a9f6bc77edd8e1307facce"
+      },
+      "V40": {
+        "record": "InvalidBinding",
+        "registryDigest": "0x442e4895a6b6d4b958aac3eabbc4ea663e00ec3ae317bc78fc3602ee95c35825",
+        "signatureSupplied": true,
+        "structural": "InvalidBinding",
+        "typedDigest": "0x442e4895a6b6d4b958aac3eabbc4ea663e00ec3ae317bc78fc3602ee95c35825"
+      },
+      "V41": {
+        "record": "ABI_REJECT",
+        "registryDigest": "ABI_REJECT",
+        "signatureSupplied": true,
+        "structural": "InvalidBinding",
+        "typedDigest": "0xe7ad5aad5e9973599c17a2c69f542d71f8c7a6030be53b204f60eeda098a66a9"
+      },
+      "V42": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signatureSupplied": true,
+        "structural": null,
+        "typedDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae"
+      },
+      "V43": {
+        "record": "InvalidSignature",
+        "registryDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signatureSupplied": true,
+        "structural": null,
+        "typedDigest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae"
+      },
+      "V44": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V45": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V46": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V47": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V48": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V49": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V50": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      },
+      "V51": {
+        "record": "InvalidSignature",
+        "registryDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+        "signatureSupplied": false,
+        "structural": null,
+        "typedDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6"
+      }
+    },
+    "records": {
+      "ABI_REJECT": 1,
+      "EvidenceRequired": 1,
+      "InvalidBinding": 5,
+      "InvalidEvaluator": 1,
+      "InvalidFreshness": 3,
+      "InvalidIndependence": 2,
+      "InvalidSignature": 34,
+      "STORED": 4
+    },
+    "tests": [
+      "test_1271_V09_post_consumption_ordering",
+      "test_1271_V11_shared_FAIL_first",
+      "test_1271_V11_shared_PASS_first",
+      "test_1271_V13_retained_PASS",
+      "test_1271_magic_nonmagic_revert_and_duplicate",
+      "test_1271_other_recorded_attempt_after_consumption",
+      "test_A_then_B_then_exact_retry",
+      "test_C_displayed_digest_then_E_no_digest",
+      "test_D_empty_window_and_K_other_subject",
+      "test_F_G_attestation_open",
+      "test_H_I_attestation_close",
+      "test_J_trust_is_external",
+      "test_L_unsigned_receipt_not_stored",
+      "test_M_disclosure_only_direct_registry_control",
+      "test_gate_V31",
+      "test_gate_V32",
+      "test_gate_V33",
+      "test_gate_V34",
+      "test_gate_V35",
+      "test_gate_V37",
+      "test_gate_V44",
+      "test_gate_V45",
+      "test_gate_V46",
+      "test_gate_V47",
+      "test_gate_V48",
+      "test_gate_V49",
+      "test_gate_V50",
+      "test_gate_V51",
+      "test_raw_V01",
+      "test_raw_V02",
+      "test_raw_V03",
+      "test_raw_V04",
+      "test_raw_V05",
+      "test_raw_V06",
+      "test_raw_V07",
+      "test_raw_V08",
+      "test_raw_V09",
+      "test_raw_V10",
+      "test_raw_V11",
+      "test_raw_V12",
+      "test_raw_V13",
+      "test_raw_V14",
+      "test_raw_V15",
+      "test_raw_V16",
+      "test_raw_V17",
+      "test_raw_V18",
+      "test_raw_V19",
+      "test_raw_V20",
+      "test_raw_V21",
+      "test_raw_V22",
+      "test_raw_V23",
+      "test_raw_V24",
+      "test_raw_V25",
+      "test_raw_V26",
+      "test_raw_V27",
+      "test_raw_V28",
+      "test_raw_V29",
+      "test_raw_V30",
+      "test_raw_V31",
+      "test_raw_V32",
+      "test_raw_V33",
+      "test_raw_V34",
+      "test_raw_V35",
+      "test_raw_V36",
+      "test_raw_V37",
+      "test_raw_V38",
+      "test_raw_V39",
+      "test_raw_V40",
+      "test_raw_V41",
+      "test_raw_V42",
+      "test_raw_V43",
+      "test_raw_V44",
+      "test_raw_V45",
+      "test_raw_V46",
+      "test_raw_V47",
+      "test_raw_V48",
+      "test_raw_V49",
+      "test_raw_V50",
+      "test_raw_V51",
+      "test_signed_exact_expiry_unused",
+      "test_signed_four_times_and_one_effect"
+    ]
+  },
+  "sha256": {
+    "contracts/IVerifiableAbstention.sol": "97a9955d866f5176e2a70dc321442970bc8aebc9cc6ab9fadb9297bbb572a797",
+    "contracts/ReferenceVerdictRegistry.sol": "2e4f9aeda286a999e41d4e9a59eb55f1783cd6ef03dc84d3b8c833f8d9660fdd",
+    "tools/foundry.toml": "d429dd71bdc7fe17d0b11d6be15c6d248854be7762527e7168b24c7280a7318b"
+  },
+  "solc": "0.8.24+commit.e11b9ed9",
+  "v3.0.0-draft": {
+    "passed": 18,
+    "tests": [
+      "test_01_fresh_PASS_and_exact_retry",
+      "test_02_self_report_policy",
+      "test_03_all_five_non_PASS_codes",
+      "test_04_observedAt_inclusive_and_validUntil_exclusive",
+      "test_05_review_deadline_still_HOLD",
+      "test_06_V09_post_consumption_different_call_results",
+      "test_07_same_attempt_conflict_before_consumption_registry_only",
+      "test_08_later_HOLD_no_implicit_supersession_registry_only",
+      "test_09_consumed_scope_two_recorded_attempts",
+      "test_10_ERC1271_recognized_fixture",
+      "test_11_atomic_step_rollback_and_retry",
+      "test_12_criteriaHash_required_for_PASS_FAIL_ABSTAIN",
+      "test_13_INDEPENDENT_with_non_distinct_evaluator_rejected",
+      "test_14_SELF_REPORTED_with_distinct_addresses_valid_not_independent",
+      "test_15_criteriaHash_is_signed_v2",
+      "test_16_evidenceRule_and_finality_required_for_PASS_FAIL",
+      "test_17_evidenceRuleHash_and_finality_are_signed_v3",
+      "test_18_v3_constants"
+    ]
+  },
+  "v3.1.0-draft": {
+    "passed": 20,
+    "tests": [
+      "test_01_fresh_PASS_and_exact_retry",
+      "test_02_self_report_policy",
+      "test_03_all_five_non_PASS_codes",
+      "test_04_observedAt_inclusive_and_validUntil_exclusive",
+      "test_05_review_deadline_still_HOLD",
+      "test_06_V09_post_consumption_different_call_results",
+      "test_07_same_attempt_conflict_before_consumption_registry_only",
+      "test_08_later_HOLD_no_implicit_supersession_registry_only",
+      "test_09_consumed_scope_two_recorded_attempts",
+      "test_10_ERC1271_recognized_fixture",
+      "test_11_atomic_step_rollback_and_retry",
+      "test_12_criteriaHash_required_for_PASS_FAIL_ABSTAIN",
+      "test_13_INDEPENDENT_with_non_distinct_evaluator_rejected",
+      "test_14_SELF_REPORTED_with_distinct_addresses_valid_not_independent",
+      "test_15_criteriaHash_is_signed_v2",
+      "test_16_evidenceRule_and_finality_required_for_PASS_FAIL",
+      "test_17_evidenceRuleHash_and_finality_are_signed_v3",
+      "test_18_v3_constants",
+      "test_19_signature_by_another_key_is_InvalidSignature_X04",
+      "test_20_evaluator_high_s_signature_is_InvalidSignature_X05"
+    ]
+  }
+}

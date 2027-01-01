@@ -1,0 +1,100 @@
+{
+  "releases": [
+    {
+      "repository": "minikwave/erc-xxxx",
+      "version": "3.0.0",
+      "tag": "v3.0.0-draft",
+      "commit": "5a521d4a99f38bd46f20d13e0b138cff66229c12",
+      "tagObject": "6b68fed0614c3da716e2aea977b09fd7b9c11734",
+      "asset": 982181831,
+      "file": "ERC-XXXX-v3-package-2027-01-01.zip",
+      "sha256": "f51e80c3c703f9e996a8ea8effa0498be886abd61c2e148565083585fb1a792d",
+      "size": 113926,
+      "vectors": "test-vectors/verdict-vectors-v3.json",
+      "count": 38,
+      "manifest": 20,
+      "blobs": {
+        "CHANGELOG-v2-to-v3.md": "9d7b2d8a19b124ed3a26cbbf6eda98c4502a1017",
+        "MANIFEST.sha256": "e630d87732a548f1c9ecf868942dc5276dd8b508",
+        "README.md": "8e1487229b77c091481545706b3d872f6cb61c9c",
+        "contracts/IVerifiableAbstention.sol": "4cf03ad1813edc0100deed31ff5559fc7c976b4a",
+        "contracts/ReferenceVerdictRegistry.sol": "ff1be39f7c4415b19175a3bdd032103a21dfee93",
+        "draft-proposed-addendum-scope.md": "3747104342d32195ad84234679709faae76eaaa7",
+        "erc-xxxx-v3.md": "cd25369b23843f5c3cae7776ecb91e4452db8c25",
+        "notes/binding-shape.md": "085a351aefd0d232ed1a094cc63ae87442bcdceb",
+        "notes/negative-controls-design.md": "dad735591db300e562cb2d4fa3c9660269e92c24",
+        "test-vectors/verdict-vectors-v3.json": "b2fb6fa9509380bc75cc37e5329aa7aa84a0ee97",
+        "test-vectors/verify-vectors-v3.py": "9a8eade3ad361c258497360a1a29011a5b73a846",
+        "tools/Receipt-v3.t.sol": "0ecd333a1a8cf037eed0eaee286ebe11603d8d86",
+        "tools/build-vectors-v3.py": "a4d9adff0934040b2df5d2981ea17726bb46e187",
+        "tools/foundry.toml": "e1642d2867ecbb9a74432ebfa8496279e94f96b7",
+        "tools/solc-build-v3.py": "e0492272da74c31a78c02a826fa686f20420a3ed",
+        "tools/verify-v3-signatures.py": "d5efa5a579805d480adc25213b8ec1c5a8e4a0ba",
+        "verification/consistency-check-v3.log": "cafbcdcd6bc06be86bf4759959b777d548fa155d",
+        "verification/forge-v3.log": "5ef8810cb3bc1039b6bf288e611eb51cf5a9b199",
+        "verification/manifest-check.log": "b18fbd2897e8c0c9f32b79b5714652b1d386f9cf",
+        "verification/signature-crosscheck-v3.log": "271cf4452d6d2284c455c468da80e2b52b5158e1",
+        "verification/solc-build-v3.json": "1e5708fdb08b8140254a55059cbc082ba5f9d793",
+        "verification/verify-vectors-v3.log": "1e923c21d9d9a9f84b13b87850ff2bba358f49b9"
+      }
+    },
+    {
+      "repository": "minikwave/erc-xxxx",
+      "version": "3.1.0",
+      "tag": "v3.1.0-draft",
+      "commit": "a3f68e59095bac1c88c88bc7a330a0fe74114d29",
+      "tagObject": "8a40540634da7349bf92b043c967d401f14e3ec0",
+      "asset": 983124867,
+      "file": "ERC-XXXX-v3.1.0-package-2027-01-01.zip",
+      "sha256": "c29bddd6a4e7626af218969c0b033de2d2688654a1186beb4822f297d21bf056",
+      "size": 121664,
+      "vectors": "test-vectors/verdict-vectors-v3.1.json",
+      "count": 51,
+      "manifest": 22,
+      "blobs": {
+        "CHANGELOG-v3-to-v3.1.md": "c93a4897d768c8a697df07b4e552ba71b072146a",
+        "MANIFEST.sha256": "d2ea1490bf2d89d3b06667301d31de39e1d68440",
+        "README.md": "1f7b1cd7dc8ff8123fc99f2db301c8de6b65dcc4",
+        "contracts/IVerifiableAbstention.sol": "4cf03ad1813edc0100deed31ff5559fc7c976b4a",
+        "contracts/ReferenceVerdictRegistry.sol": "ff1be39f7c4415b19175a3bdd032103a21dfee93",
+        "draft-proposed-addendum-scope.md": "3747104342d32195ad84234679709faae76eaaa7",
+        "erc-xxxx-v3.1.0.md": "3a779adfe7cba90eb984029f55242abc070a49fc",
+        "notes/binding-shape.md": "f28f7ac4779e149b123bfb231ec2216d1764fe86",
+        "notes/negative-controls-design.md": "53ea919517062ce5b28b14e8523d834e6aa353f4",
+        "test-vectors/verdict-vectors-v3.1.json": "fb03467ba703bbc3c1fc1100909e06257cacc57d",
+        "test-vectors/verify-vectors-v3.1.py": "f4fa6a769f39795398fd7cfc59fb7268f4d434b8",
+        "tools/Receipt-v3.t.sol": "6f7944800a227a77909c7c1a7482a879a12fb916",
+        "tools/consistency-check-v3.1.py": "b68c9422c5deee567a65b23c11db68131caeb468",
+        "tools/foundry.toml": "e1642d2867ecbb9a74432ebfa8496279e94f96b7",
+        "tools/merge-extra-vectors-v3.1.py": "18247cd9f803e7820c6426baa59cc2a9e1159e54",
+        "tools/solc-build-v3.1.py": "dd2d81e9186ffb9911348c79212420ca6f030019",
+        "tools/verify-v3.1-signatures.py": "574e64599fabcaa042de05be9dd501e64ad69f8b",
+        "verification/consistency-check-v3.1.log": "a46f5a1680557c73d0e2c4d0e5efbc68318a28c5",
+        "verification/forge-v3.1.log": "adf868a93403417b9f2735aee7215f2345669eca",
+        "verification/manifest-check.log": "bb72e89c41ac73f036acf75fa32940d1659828ef",
+        "verification/sensitive-scan.log": "fb05d24d43e83a68f6007f3475c42504953e4f24",
+        "verification/signature-crosscheck-v3.1.log": "398adf1aed7bc36a69ae9c0e1964791f24be93d1",
+        "verification/solc-build-v3.1.json": "1e5708fdb08b8140254a55059cbc082ba5f9d793",
+        "verification/verify-vectors-v3.1.log": "42c1fb9ad85dd5ea3dea5be3f7c3d37a053076b9"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "repository": "pipavlo82/erc8373-independent-review",
+      "commit": "fe635086fb6b5b8a5fcef4e62277aab92ea5c63d",
+      "path": "verifiable-abstention-independence-20261225/results/witnesses.json",
+      "file": "witnesses.json",
+      "sha256": "914652069916ec08b31feeb6ebb8d4ec2ddbe67da9691563f1f761df356098be",
+      "size": 18747
+    },
+    {
+      "repository": "babyblueviper1/invinoveritas",
+      "commit": "83d4972f77b7a69670546e581aea7efaaf2e963b",
+      "path": "examples/verifiable-abstention-conformance-20270101/extra-vectors.json",
+      "file": "extra-vectors.json",
+      "sha256": "83c25b7246136dcbd50181ce5fff3ac3c799816bee9877cf2bfe7256a903ec2e",
+      "size": 38692
+    }
+  ]
+}

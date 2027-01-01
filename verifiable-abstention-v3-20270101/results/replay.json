@@ -1,0 +1,3703 @@
+{
+  "sources": {
+    "imported": {
+      "X01": "V39",
+      "X02": "V40",
+      "X03": "V41",
+      "X04": "V42",
+      "X05": "V43",
+      "X06": "V44",
+      "X07": "V45",
+      "X08": "V46",
+      "X09": "V47",
+      "X10": "V48",
+      "X11": "V49",
+      "X12": "V50",
+      "X13": "V51"
+    },
+    "migrated": {
+      "V19": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "effectiveVerdict",
+        "observed": "UNKNOWN",
+        "rule": "f_now_before_observed"
+      },
+      "V20": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "effectiveVerdict",
+        "observed": "STALE",
+        "rule": "f_expired"
+      },
+      "V21": {
+        "changedReceiptFields": [
+          "independence"
+        ],
+        "field": "structuralValid",
+        "observed": false,
+        "rule": "s2_evaluator"
+      },
+      "V22": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "structuralValid",
+        "observed": false,
+        "rule": "s2_target"
+      },
+      "V23": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "disposition",
+        "observed": "REJECT",
+        "rule": "s3_deliverable"
+      },
+      "V24": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "disposition",
+        "observed": "REJECT",
+        "rule": "s3_evidence"
+      },
+      "V25": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "disposition",
+        "observed": "REJECT",
+        "rule": "s3_window"
+      },
+      "V26": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "disposition",
+        "observed": "REJECT",
+        "rule": "s5_deadline"
+      },
+      "V27": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "disposition",
+        "observed": "REJECT",
+        "rule": "s5_validUntil"
+      },
+      "V28": {
+        "changedReceiptFields": [
+          "evaluator"
+        ],
+        "field": "disposition",
+        "observed": "REJECT",
+        "rule": "s7_unspecified"
+      }
+    },
+    "overlap": 38
+  },
+  "v3.0.0-draft": {
+    "archiveSHA256": "f51e80c3c703f9e996a8ea8effa0498be886abd61c2e148565083585fb1a792d",
+    "attestationReasons": [
+      "ATTESTATION_BINDING_MISMATCH",
+      "ATTESTATION_EXPIRED",
+      "ATTESTATION_MISSING",
+      "ATTESTER_IS_EVALUATOR",
+      "ATTESTER_NOT_TRUSTED"
+    ],
+    "attestations": {
+      "VALID": 5
+    },
+    "cases": {
+      "V01": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V02": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": false,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V03": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+          "disposition": "BLOCK",
+          "effectiveReasonCode": "MISMATCH",
+          "effectiveVerdict": "FAIL",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V04": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "EVIDENCE_MISSING",
+          "effectiveVerdict": "UNKNOWN",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798027200
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V05": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "EXPIRED",
+          "effectiveVerdict": "STALE",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798025400
+          },
+          "fresh": false,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V06": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "CONFLICT_OF_INTEREST",
+          "effectiveVerdict": "ABSTAIN",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798110000
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V07": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "AWAITING_REVIEW",
+          "effectiveVerdict": "HOLD",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798025400
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 2,
+        "primaryLeaves": 17,
+        "secondary": {
+          "afterDeadline": {
+            "disposition": "HOLD",
+            "effectiveVerdict": "HOLD"
+          }
+        },
+        "trace": {
+          "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V08": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "ALREADY_CONSUMED",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": null,
+            "idempotent": true,
+            "newEvent": false
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 20,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V09": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeCalls": [
+            {
+              "consumed": true,
+              "error": null,
+              "firstConsumption": false,
+              "input": {
+                "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+                "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+                "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+              },
+              "secondExecution": false
+            },
+            {
+              "consumed": true,
+              "error": "DigestMismatch",
+              "firstConsumption": false,
+              "input": {
+                "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+                "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+                "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+              },
+              "secondExecution": false
+            }
+          ],
+          "consumerRecognizedConflict": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "incomingDisposition": "REJECT",
+          "incomingVerdict": "FAIL",
+          "isIndependent": true,
+          "recordResult": {
+            "error": "AttemptConflict",
+            "existingDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "newEvent": false,
+            "storedDigestUnchanged": true
+          },
+          "retainedRecord": {
+            "actionable": false,
+            "consumed": true,
+            "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "effectiveVerdict": "PASS",
+            "verdict": "PASS"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 33,
+        "trace": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V10": {
+        "bindingControls": {
+          "chainId": "DomainChainMismatch",
+          "deliverableHash": "BindingMismatch",
+          "subjectId": "BindingMismatch",
+          "targetContract": "BindingMismatch"
+        },
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "BindingMismatch",
+            "signerRecovered": false,
+            "stored": false
+          },
+          "rejectionReason": "BindingMismatch",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V11": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+          "disposition": "BLOCK",
+          "effectiveReasonCode": "MISMATCH",
+          "effectiveVerdict": "FAIL",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 8,
+        "primaryLeaves": 14,
+        "secondary": {
+          "pairedReceipt": {
+            "actionAllowed": true,
+            "bindingValid": true,
+            "countsAsIndependentQualitySignal": false,
+            "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "disposition": "EXECUTE",
+            "effectiveVerdict": "PASS",
+            "isIndependent": true,
+            "structuralValid": true
+          }
+        },
+        "trace": {
+          "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V12": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "BindingMismatch",
+            "signerRecovered": false,
+            "stored": false
+          },
+          "rejectedField": "criteriaHash",
+          "rejectionReason": "BindingMismatch",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 15,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V13": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumerRecognizedConflict": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "incomingDisposition": "REJECT",
+          "incomingVerdict": "FAIL",
+          "isIndependent": true,
+          "recordResult": {
+            "error": "AttemptConflict",
+            "existingDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "newEvent": false,
+            "storedDigestUnchanged": true
+          },
+          "retainedConsumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "retainedRecord": {
+            "actionable": true,
+            "consumed": false,
+            "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "effectiveVerdict": "PASS",
+            "verdict": "PASS"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 28,
+        "trace": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V14": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": false,
+          "recordResult": {
+            "error": "InvalidIndependence",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidIndependence",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V15": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V16": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidBinding",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V17": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "NOT_YET_OBSERVED",
+          "effectiveVerdict": "UNKNOWN",
+          "escalation": null,
+          "fresh": false,
+          "isIndependent": true,
+          "observationTime": {
+            "decisionTimeEstablished": false,
+            "observedAtAfterFirstSeen": true,
+            "observedAtIsEvaluatorClaim": true,
+            "signingTimeUpperBound": 1798023200,
+            "signingTimeUpperBoundSource": "consumerFirstSeen"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 19,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V18": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "CONFLICT_OF_INTEREST",
+          "effectiveVerdict": "ABSTAIN",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798110000
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "observationTime": {
+            "decisionTimeEstablished": false,
+            "observedAtAfterFirstSeen": false,
+            "observedAtIsEvaluatorClaim": true,
+            "signingTimeUpperBound": 1798023600,
+            "signingTimeUpperBoundSource": "consumerFirstSeen"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 22,
+        "trace": {
+          "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V19": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "NOT_YET_OBSERVED",
+          "effectiveVerdict": "UNKNOWN",
+          "escalation": null,
+          "fresh": false,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V20": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "EXPIRED",
+          "effectiveVerdict": "STALE",
+          "escalation": null,
+          "fresh": false,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V21": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": false,
+          "recordResult": {
+            "error": "InvalidEvaluator",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidEvaluator",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V22": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidBinding",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V23": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidBinding",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V24": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "EvidenceRequired",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "EvidenceRequired",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V25": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": false,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidFreshness",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidFreshness",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V26": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidFreshness",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidFreshness",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V27": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": false,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidFreshness",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidFreshness",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V28": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidIndependence",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidIndependence",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V29": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V30": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V31": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": false,
+            "reason": "ATTESTATION_MISSING",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "ifReceiptSignatureIsRequired": "REJECT",
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": null,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V32": {
+        "computed": {
+          "actionAllowed": true,
+          "attestationCheck": {
+            "attester": "0x19E7E376E7C213B7E7e7e46cc70A5dD086DAff2A",
+            "present": true,
+            "reason": null,
+            "valid": true
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": true,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "ifReceiptSignatureIsRequired": "REJECT",
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V33": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_BINDING_MISMATCH",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0x22aef98a85775622c9947aad57827b7774f1ae2b3bdb583237d9905dc5afc0f8",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V34": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTER_NOT_TRUSTED",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0xc2de49473782457c37b108fc6a495b5a7eb09e5f2900fc54654409f5a3c14305",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V35": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_EXPIRED",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0x9e1f35519f2b5e3385f9b42805cb88d69898b9664d7e6e0082fe46c50ce173a2",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V36": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0xa9197cbc0b33a05a788eaa09f53488006152d0aa3622ac928bf44e8b0daca5b6",
+              "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "OBSERVATION_NOT_FINAL",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 14,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": true,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "EXECUTE",
+            "reasonCode": "OK"
+          }
+        },
+        "trace": {
+          "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V37": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTER_IS_EVALUATOR",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0xedac36e6c390619b6c8b7c4cb4bcb5640ef0f87bef9b00d6ff0575c46d3d6bf2",
+              "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0x107a5827c4bb2a005af792c4e6038420479125087cc481dab5273462029187b0",
+            "signature": "VALID"
+          },
+          "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V38": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "BindingMismatch",
+            "signerRecovered": false,
+            "stored": false
+          },
+          "rejectedField": "evidenceRuleHash",
+          "rejectionReason": "BindingMismatch",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 15,
+        "trace": {
+          "digest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      }
+    },
+    "commit": "5a521d4a99f38bd46f20d13e0b138cff66229c12",
+    "comparedScalarLeaves": 641,
+    "coreLeaves": 380,
+    "dispositions": {
+      "ALREADY_CONSUMED": 1,
+      "BLOCK": 2,
+      "EXECUTE": 6,
+      "HOLD": 14,
+      "REJECT": 15
+    },
+    "encodings": {
+      "attestationTypeHash": "0x3f3a1bfa11453c26769b498a9368cf3c140c10965bf1afcbe253f2e2ae52775b",
+      "criteriaExamples": 2,
+      "domainSeparator": "0xe1e2132722488db39ffae7aea47d6805767d3f8fe0d17f8c9985510fb2503959",
+      "evidenceExamples": 4,
+      "receiptTypeHash": "0x8311fa474beefb7d584cb37989aa727ed1831438421f6a613ee664371c5408ec"
+    },
+    "gitBlobs": 22,
+    "manifestMatches": 20,
+    "receipts": {
+      "CONTEXT_ONLY": 34,
+      "VALID": 4
+    },
+    "typedData": {
+      "comparisons": 43,
+      "ethers": "6.16.0",
+      "rows": {
+        "V01/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V02/receipt": {
+          "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+          "signature": "ABSENT"
+        },
+        "V03/receipt": {
+          "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+          "signature": "ABSENT"
+        },
+        "V04/receipt": {
+          "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+          "signature": "ABSENT"
+        },
+        "V05/receipt": {
+          "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+          "signature": "ABSENT"
+        },
+        "V06/receipt": {
+          "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+          "signature": "ABSENT"
+        },
+        "V07/receipt": {
+          "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+          "signature": "ABSENT"
+        },
+        "V08/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V09/receipt": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "signature": "ABSENT"
+        },
+        "V10/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V11/receipt": {
+          "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+          "signature": "ABSENT"
+        },
+        "V12/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V13/receipt": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "signature": "ABSENT"
+        },
+        "V14/receipt": {
+          "digest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0",
+          "signature": "ABSENT"
+        },
+        "V15/receipt": {
+          "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+          "signature": "ABSENT"
+        },
+        "V16/receipt": {
+          "digest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db",
+          "signature": "ABSENT"
+        },
+        "V17/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V18/receipt": {
+          "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+          "signature": "ABSENT"
+        },
+        "V19/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V20/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V21/receipt": {
+          "digest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8",
+          "signature": "ABSENT"
+        },
+        "V22/receipt": {
+          "digest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c",
+          "signature": "ABSENT"
+        },
+        "V23/receipt": {
+          "digest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5",
+          "signature": "ABSENT"
+        },
+        "V24/receipt": {
+          "digest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb",
+          "signature": "ABSENT"
+        },
+        "V25/receipt": {
+          "digest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2",
+          "signature": "ABSENT"
+        },
+        "V26/receipt": {
+          "digest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed",
+          "signature": "ABSENT"
+        },
+        "V27/receipt": {
+          "digest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78",
+          "signature": "ABSENT"
+        },
+        "V28/receipt": {
+          "digest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70",
+          "signature": "ABSENT"
+        },
+        "V29/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V30/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V31/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V32/attestation": {
+          "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+          "signature": "VALID"
+        },
+        "V32/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V33/attestation": {
+          "digest": "0x22aef98a85775622c9947aad57827b7774f1ae2b3bdb583237d9905dc5afc0f8",
+          "signature": "VALID"
+        },
+        "V33/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V34/attestation": {
+          "digest": "0xc2de49473782457c37b108fc6a495b5a7eb09e5f2900fc54654409f5a3c14305",
+          "signature": "VALID"
+        },
+        "V34/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V35/attestation": {
+          "digest": "0x9e1f35519f2b5e3385f9b42805cb88d69898b9664d7e6e0082fe46c50ce173a2",
+          "signature": "VALID"
+        },
+        "V35/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V36/receipt": {
+          "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+          "signature": "ABSENT"
+        },
+        "V37/attestation": {
+          "digest": "0x107a5827c4bb2a005af792c4e6038420479125087cc481dab5273462029187b0",
+          "signature": "VALID"
+        },
+        "V37/receipt": {
+          "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+          "signature": "ABSENT"
+        },
+        "V38/receipt": {
+          "digest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea",
+          "signature": "ABSENT"
+        }
+      }
+    },
+    "vectors": 38,
+    "vectorsSHA256": "d9d84bbdccd297add56b50892019893fa32639e56b63354090b16a65554f6413"
+  },
+  "v3.1.0-draft": {
+    "archiveSHA256": "c29bddd6a4e7626af218969c0b033de2d2688654a1186beb4822f297d21bf056",
+    "attestationReasons": [
+      "ATTESTATION_BINDING_MISMATCH",
+      "ATTESTATION_EXPIRED",
+      "ATTESTATION_MISSING",
+      "ATTESTATION_NOT_YET_VALID",
+      "ATTESTATION_SIGNATURE_INVALID",
+      "ATTESTER_IS_EVALUATOR",
+      "ATTESTER_NOT_TRUSTED"
+    ],
+    "attestations": {
+      "HIGH_S": 1,
+      "OTHER_SIGNER": 1,
+      "VALID": 11
+    },
+    "cases": {
+      "V01": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V02": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": false,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V03": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+          "disposition": "BLOCK",
+          "effectiveReasonCode": "MISMATCH",
+          "effectiveVerdict": "FAIL",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V04": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "EVIDENCE_MISSING",
+          "effectiveVerdict": "UNKNOWN",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798027200
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V05": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "EXPIRED",
+          "effectiveVerdict": "STALE",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798025400
+          },
+          "fresh": false,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V06": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "CONFLICT_OF_INTEREST",
+          "effectiveVerdict": "ABSTAIN",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798110000
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V07": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "AWAITING_REVIEW",
+          "effectiveVerdict": "HOLD",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798025400
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 2,
+        "primaryLeaves": 17,
+        "secondary": {
+          "afterDeadline": {
+            "disposition": "HOLD",
+            "effectiveVerdict": "HOLD"
+          }
+        },
+        "trace": {
+          "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V08": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "ALREADY_CONSUMED",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": null,
+            "idempotent": true,
+            "newEvent": false
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 20,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V09": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeCalls": [
+            {
+              "consumed": true,
+              "error": null,
+              "firstConsumption": false,
+              "input": {
+                "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+                "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+                "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+              },
+              "secondExecution": false
+            },
+            {
+              "consumed": true,
+              "error": "DigestMismatch",
+              "firstConsumption": false,
+              "input": {
+                "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+                "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+                "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+              },
+              "secondExecution": false
+            }
+          ],
+          "consumerRecognizedConflict": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "incomingDisposition": "REJECT",
+          "incomingVerdict": "FAIL",
+          "isIndependent": true,
+          "recordResult": {
+            "error": "AttemptConflict",
+            "existingDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "newEvent": false,
+            "storedDigestUnchanged": true
+          },
+          "retainedRecord": {
+            "actionable": false,
+            "consumed": true,
+            "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "effectiveVerdict": "PASS",
+            "verdict": "PASS"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 33,
+        "trace": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V10": {
+        "bindingControls": {
+          "chainId": "DomainChainMismatch",
+          "deliverableHash": "BindingMismatch",
+          "subjectId": "BindingMismatch",
+          "targetContract": "BindingMismatch"
+        },
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "BindingMismatch",
+            "signerRecovered": false,
+            "stored": false
+          },
+          "rejectionReason": "BindingMismatch",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V11": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+          "disposition": "BLOCK",
+          "effectiveReasonCode": "MISMATCH",
+          "effectiveVerdict": "FAIL",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 8,
+        "primaryLeaves": 14,
+        "secondary": {
+          "pairedReceipt": {
+            "actionAllowed": true,
+            "bindingValid": true,
+            "countsAsIndependentQualitySignal": false,
+            "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "disposition": "EXECUTE",
+            "effectiveVerdict": "PASS",
+            "isIndependent": true,
+            "structuralValid": true
+          }
+        },
+        "trace": {
+          "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V12": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "BindingMismatch",
+            "signerRecovered": false,
+            "stored": false
+          },
+          "rejectedField": "criteriaHash",
+          "rejectionReason": "BindingMismatch",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 15,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V13": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumerRecognizedConflict": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "incomingDisposition": "REJECT",
+          "incomingVerdict": "FAIL",
+          "isIndependent": true,
+          "recordResult": {
+            "error": "AttemptConflict",
+            "existingDigest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "newEvent": false,
+            "storedDigestUnchanged": true
+          },
+          "retainedConsumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "retainedRecord": {
+            "actionable": true,
+            "consumed": false,
+            "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+            "effectiveVerdict": "PASS",
+            "verdict": "PASS"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 28,
+        "trace": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V14": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": false,
+          "recordResult": {
+            "error": "InvalidIndependence",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidIndependence",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V15": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V16": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidBinding",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V17": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "NOT_YET_OBSERVED",
+          "effectiveVerdict": "UNKNOWN",
+          "escalation": null,
+          "fresh": false,
+          "isIndependent": true,
+          "observationTime": {
+            "decisionTimeEstablished": false,
+            "observedAtAfterFirstSeen": true,
+            "observedAtIsEvaluatorClaim": true,
+            "signingTimeUpperBound": 1798023200,
+            "signingTimeUpperBoundSource": "consumerFirstSeen"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 19,
+        "trace": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V18": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "CONFLICT_OF_INTEREST",
+          "effectiveVerdict": "ABSTAIN",
+          "escalation": {
+            "deadlinePending": true,
+            "escalationURI": "https://review.example.org/case/job-437",
+            "required": true,
+            "reviewDeadline": 1798110000
+          },
+          "fresh": true,
+          "isIndependent": true,
+          "observationTime": {
+            "decisionTimeEstablished": false,
+            "observedAtAfterFirstSeen": false,
+            "observedAtIsEvaluatorClaim": true,
+            "signingTimeUpperBound": 1798023600,
+            "signingTimeUpperBoundSource": "consumerFirstSeen"
+          },
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 22,
+        "trace": {
+          "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V19": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "NOT_YET_OBSERVED",
+          "effectiveVerdict": "UNKNOWN",
+          "escalation": null,
+          "fresh": false,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V20": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "EXPIRED",
+          "effectiveVerdict": "STALE",
+          "escalation": null,
+          "fresh": false,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V21": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": false,
+          "recordResult": {
+            "error": "InvalidEvaluator",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidEvaluator",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V22": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidBinding",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V23": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidBinding",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V24": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "EvidenceRequired",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "EvidenceRequired",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V25": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": false,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidFreshness",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidFreshness",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V26": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidFreshness",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidFreshness",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V27": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": false,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidFreshness",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidFreshness",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V28": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "InvalidIndependence",
+            "newEvent": false,
+            "stored": false
+          },
+          "structuralError": "InvalidIndependence",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 14,
+        "trace": {
+          "digest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V29": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V30": {
+        "computed": {
+          "actionAllowed": true,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 13,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": false,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "HOLD",
+            "reasonCode": "INDEPENDENCE_REQUIRED"
+          }
+        },
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V31": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": false,
+            "reason": "ATTESTATION_MISSING",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "ifReceiptSignatureIsRequired": "REJECT",
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": null,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V32": {
+        "computed": {
+          "actionAllowed": true,
+          "attestationCheck": {
+            "attester": "0x19E7E376E7C213B7E7e7e46cc70A5dD086DAff2A",
+            "present": true,
+            "reason": null,
+            "valid": true
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": true,
+            "error": null,
+            "firstConsumption": true,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": true,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "EXECUTE",
+          "effectiveReasonCode": "OK",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "ifReceiptSignatureIsRequired": "REJECT",
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V33": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_BINDING_MISMATCH",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0x22aef98a85775622c9947aad57827b7774f1ae2b3bdb583237d9905dc5afc0f8",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V34": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTER_NOT_TRUSTED",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0xc2de49473782457c37b108fc6a495b5a7eb09e5f2900fc54654409f5a3c14305",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V35": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_EXPIRED",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0x01917fd6d52e451234fec4fa6df946d8a78d3cd316617a5bf0b82b83eb135dbc",
+              "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0x9e1f35519f2b5e3385f9b42805cb88d69898b9664d7e6e0082fe46c50ce173a2",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V36": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0xa9197cbc0b33a05a788eaa09f53488006152d0aa3622ac928bf44e8b0daca5b6",
+              "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "OBSERVATION_NOT_FINAL",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 4,
+        "primaryLeaves": 14,
+        "secondary": {
+          "alternativePolicyOutcome": {
+            "actionAllowed": true,
+            "countsAsIndependentQualitySignal": false,
+            "disposition": "EXECUTE",
+            "reasonCode": "OK"
+          }
+        },
+        "trace": {
+          "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V37": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTER_IS_EVALUATOR",
+            "valid": false
+          },
+          "bindingValid": true,
+          "consumeResult": {
+            "consumed": false,
+            "error": "VerdictNotActionable",
+            "firstConsumption": false,
+            "input": {
+              "attemptId": "0xedac36e6c390619b6c8b7c4cb4bcb5640ef0f87bef9b00d6ff0575c46d3d6bf2",
+              "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+              "requestId": "0x6c43e90a64942ca97f2e8275dc87801edad8e55ce85503b63c3d799f71fa7da3"
+            },
+            "secondExecution": false
+          },
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "escalation": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "consumptionScope": "fixture model only, see evm.json for observed calls",
+        "extraLeaves": 0,
+        "primaryLeaves": 17,
+        "trace": {
+          "attestation": {
+            "digest": "0x107a5827c4bb2a005af792c4e6038420479125087cc481dab5273462029187b0",
+            "signature": "VALID"
+          },
+          "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V38": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": false,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "recordResult": {
+            "error": "BindingMismatch",
+            "signerRecovered": false,
+            "stored": false
+          },
+          "rejectedField": "evidenceRuleHash",
+          "rejectionReason": "BindingMismatch",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 15,
+        "trace": {
+          "digest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V39": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xe9d5df88c345d3ebe0680edf6042fb7f5b04129474a9f6bc77edd8e1307facce",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 11,
+        "trace": {
+          "digest": "0xe9d5df88c345d3ebe0680edf6042fb7f5b04129474a9f6bc77edd8e1307facce",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V40": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x442e4895a6b6d4b958aac3eabbc4ea663e00ec3ae317bc78fc3602ee95c35825",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 11,
+        "trace": {
+          "digest": "0x442e4895a6b6d4b958aac3eabbc4ea663e00ec3ae317bc78fc3602ee95c35825",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V41": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xe7ad5aad5e9973599c17a2c69f542d71f8c7a6030be53b204f60eeda098a66a9",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "structuralError": "InvalidBinding",
+          "structuralValid": false
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 11,
+        "trace": {
+          "digest": "0xe7ad5aad5e9973599c17a2c69f542d71f8c7a6030be53b204f60eeda098a66a9",
+          "receiptSignature": "VALID"
+        }
+      },
+      "V42": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "rejectionReason": "InvalidSignature",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 11,
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "OTHER_SIGNER"
+        }
+      },
+      "V43": {
+        "computed": {
+          "actionAllowed": false,
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "disposition": "REJECT",
+          "effectiveReasonCode": null,
+          "effectiveVerdict": null,
+          "fresh": true,
+          "isIndependent": true,
+          "rejectionReason": "InvalidSignature",
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 11,
+        "trace": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "receiptSignature": "HIGH_S"
+        }
+      },
+      "V44": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_SIGNATURE_INVALID",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+            "signature": "OTHER_SIGNER"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V45": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_SIGNATURE_INVALID",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+            "signature": "HIGH_S"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V46": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_BINDING_MISMATCH",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0xca477231f28af8e7d8fd714267cb6275122dcd0d476d2a10f54a0a62c391be2c",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V47": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_BINDING_MISMATCH",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0x5311a94a60a4f97b99bb073500cb3884e8895191c7a0cdd73ce00428d5545904",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V48": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_BINDING_MISMATCH",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0xdef2bfb5fb6fa05aeeb37d01cf65ab63e1efe5444be535d0a32874f5109b065f",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V49": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_BINDING_MISMATCH",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0x7b88fbe21039db014e3d362d23029753ccb67214336bc6cfa2675ad0bb27f439",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V50": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_BINDING_MISMATCH",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0xd9742e2b4e39288c7bef80dfd5ab692652c7ac2cdbf57439f9b67145805ac241",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      },
+      "V51": {
+        "computed": {
+          "actionAllowed": false,
+          "attestationCheck": {
+            "present": true,
+            "reason": "ATTESTATION_NOT_YET_VALID",
+            "valid": false
+          },
+          "bindingValid": true,
+          "countsAsIndependentQualitySignal": false,
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "disposition": "HOLD",
+          "effectiveReasonCode": "INDEPENDENCE_REQUIRED",
+          "effectiveVerdict": "PASS",
+          "fresh": true,
+          "isIndependent": true,
+          "structuralValid": true
+        },
+        "extraLeaves": 0,
+        "primaryLeaves": 13,
+        "trace": {
+          "attestation": {
+            "digest": "0x3cc7cb00ef866ab0bb8088a26d892e802e45c8224b073f7d4664584d6da4dacc",
+            "signature": "VALID"
+          },
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "receiptSignature": "CONTEXT_ONLY"
+        }
+      }
+    },
+    "commit": "a3f68e59095bac1c88c88bc7a330a0fe74114d29",
+    "comparedScalarLeaves": 800,
+    "coreLeaves": 510,
+    "dispositions": {
+      "ALREADY_CONSUMED": 1,
+      "BLOCK": 2,
+      "EXECUTE": 6,
+      "HOLD": 22,
+      "REJECT": 20
+    },
+    "encodings": {
+      "attestationTypeHash": "0x3f3a1bfa11453c26769b498a9368cf3c140c10965bf1afcbe253f2e2ae52775b",
+      "criteriaExamples": 2,
+      "domainSeparator": "0xe1e2132722488db39ffae7aea47d6805767d3f8fe0d17f8c9985510fb2503959",
+      "evidenceExamples": 4,
+      "receiptTypeHash": "0x8311fa474beefb7d584cb37989aa727ed1831438421f6a613ee664371c5408ec"
+    },
+    "gitBlobs": 24,
+    "manifestMatches": 22,
+    "receipts": {
+      "CONTEXT_ONLY": 42,
+      "HIGH_S": 1,
+      "OTHER_SIGNER": 1,
+      "VALID": 7
+    },
+    "typedData": {
+      "comparisons": 64,
+      "ethers": "6.16.0",
+      "rows": {
+        "V01/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V02/receipt": {
+          "digest": "0xc3c307059ee1153ec56853b8dabf10a8d1ed982a5db1cbf2bdca456435dd9a73",
+          "signature": "ABSENT"
+        },
+        "V03/receipt": {
+          "digest": "0xb312d92e1ea8d47a8c68a44c23b0043ce22ab495e24fbee0d6a64862d12fd7a6",
+          "signature": "ABSENT"
+        },
+        "V04/receipt": {
+          "digest": "0x25cccd4b46b40282d1100b240815a3be06ae5e30c393d778679e4df9c0b72c82",
+          "signature": "ABSENT"
+        },
+        "V05/receipt": {
+          "digest": "0x38541357d4e5f4235f27dc8e1c3d802d892352852e8d4065fb1012cc6818c96d",
+          "signature": "ABSENT"
+        },
+        "V06/receipt": {
+          "digest": "0x699f1ea73944c46f2bed3ef7b88a9733dd586ee4e38c542405d7378cc5ebec67",
+          "signature": "ABSENT"
+        },
+        "V07/receipt": {
+          "digest": "0x04943ec7427790f574ea63515eaee249c7d15c18d0ba0b3b727b2a7fc69aef16",
+          "signature": "ABSENT"
+        },
+        "V08/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V09/receipt": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "signature": "ABSENT"
+        },
+        "V10/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V11/receipt": {
+          "digest": "0xaff52f1b759483b454f8400b4a7943ad3d5574ba958c561421e47945396d94f7",
+          "signature": "ABSENT"
+        },
+        "V12/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V13/receipt": {
+          "digest": "0x233c541c9360d43f9c04659f75e11f5dbaad83d06016eb3195802461e99ae132",
+          "signature": "ABSENT"
+        },
+        "V14/receipt": {
+          "digest": "0xde02d54ceddfe9f3eba38ec716e350eb0ff17ce45efa2d46f0b089c3ef4a2bf0",
+          "signature": "ABSENT"
+        },
+        "V15/receipt": {
+          "digest": "0x4abf1704851b0661541a406b95c8f0687d6115d7e91bde7f45296f3fe8db2c74",
+          "signature": "ABSENT"
+        },
+        "V16/receipt": {
+          "digest": "0xa2824ce4443991295aeba161d88331a1f5bc7d5d40b6f30b521f5327d13473db",
+          "signature": "ABSENT"
+        },
+        "V17/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V18/receipt": {
+          "digest": "0x03b4d2d44674378e8456b5d87e618c9f761a11d519372ad41dfbdc4863cd0728",
+          "signature": "ABSENT"
+        },
+        "V19/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V20/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V21/receipt": {
+          "digest": "0x0765de5378a2b361853a8bdeb1744a1519446519ba15438e89e0f26c266fdae8",
+          "signature": "ABSENT"
+        },
+        "V22/receipt": {
+          "digest": "0xd38f204b90aeb1d5c13822b94d8821e50ecda39a5456db2e0fcefdb72a0dd55c",
+          "signature": "ABSENT"
+        },
+        "V23/receipt": {
+          "digest": "0xe678a25da22870050d7a71a8b6b4c2fe16aa292ac819ddff39179e4b320f87c5",
+          "signature": "ABSENT"
+        },
+        "V24/receipt": {
+          "digest": "0x4258ca6ed8b8107dee90eae50b54bce88dcbc5cef8b65e60430b7038e7232ebb",
+          "signature": "ABSENT"
+        },
+        "V25/receipt": {
+          "digest": "0xa3ab4055d116f1f35eed5e8679a1f1229ad0abace58849356d77786ac6fed1b2",
+          "signature": "ABSENT"
+        },
+        "V26/receipt": {
+          "digest": "0xdd25b1939330fc8a095b92ec491b262184088580493e236ad757f403d69eb6ed",
+          "signature": "ABSENT"
+        },
+        "V27/receipt": {
+          "digest": "0x2f98923e4c77d0775e59c9d6a1d93a4a6d0e833471a9d2ead544f470079e2c78",
+          "signature": "ABSENT"
+        },
+        "V28/receipt": {
+          "digest": "0xac0604b2035035b71aba138807cb1e175cb7738189cb8aa81929353902c7be70",
+          "signature": "ABSENT"
+        },
+        "V29/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V30/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "VALID"
+        },
+        "V31/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V32/attestation": {
+          "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+          "signature": "VALID"
+        },
+        "V32/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V33/attestation": {
+          "digest": "0x22aef98a85775622c9947aad57827b7774f1ae2b3bdb583237d9905dc5afc0f8",
+          "signature": "VALID"
+        },
+        "V33/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V34/attestation": {
+          "digest": "0xc2de49473782457c37b108fc6a495b5a7eb09e5f2900fc54654409f5a3c14305",
+          "signature": "VALID"
+        },
+        "V34/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V35/attestation": {
+          "digest": "0x9e1f35519f2b5e3385f9b42805cb88d69898b9664d7e6e0082fe46c50ce173a2",
+          "signature": "VALID"
+        },
+        "V35/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V36/receipt": {
+          "digest": "0xe6543890492410003fe002434c376364d373bf4b6bd7c9c70d4113379ed9d9e6",
+          "signature": "ABSENT"
+        },
+        "V37/attestation": {
+          "digest": "0x107a5827c4bb2a005af792c4e6038420479125087cc481dab5273462029187b0",
+          "signature": "VALID"
+        },
+        "V37/receipt": {
+          "digest": "0xb268c4f38b3bead5061973df3f4db9ce1856aa7cdf1da6a5078538bf076fe6e3",
+          "signature": "ABSENT"
+        },
+        "V38/receipt": {
+          "digest": "0x74143ec73c1cb0e060c0267c2161f5a44d56699c51c6dfa285ea1f68f98eb3ea",
+          "signature": "ABSENT"
+        },
+        "V39/receipt": {
+          "digest": "0xe9d5df88c345d3ebe0680edf6042fb7f5b04129474a9f6bc77edd8e1307facce",
+          "signature": "VALID"
+        },
+        "V40/receipt": {
+          "digest": "0x442e4895a6b6d4b958aac3eabbc4ea663e00ec3ae317bc78fc3602ee95c35825",
+          "signature": "VALID"
+        },
+        "V41/receipt": {
+          "digest": "0xe7ad5aad5e9973599c17a2c69f542d71f8c7a6030be53b204f60eeda098a66a9",
+          "signature": "VALID"
+        },
+        "V42/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "OTHER_SIGNER"
+        },
+        "V43/receipt": {
+          "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+          "signature": "HIGH_S"
+        },
+        "V44/attestation": {
+          "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+          "signature": "OTHER_SIGNER"
+        },
+        "V44/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V45/attestation": {
+          "digest": "0xc452f4c070e4f8b485eb29da60f26ed5bda1beceb6211bbf459122755fc00cf7",
+          "signature": "HIGH_S"
+        },
+        "V45/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V46/attestation": {
+          "digest": "0xca477231f28af8e7d8fd714267cb6275122dcd0d476d2a10f54a0a62c391be2c",
+          "signature": "VALID"
+        },
+        "V46/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V47/attestation": {
+          "digest": "0x5311a94a60a4f97b99bb073500cb3884e8895191c7a0cdd73ce00428d5545904",
+          "signature": "VALID"
+        },
+        "V47/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V48/attestation": {
+          "digest": "0xdef2bfb5fb6fa05aeeb37d01cf65ab63e1efe5444be535d0a32874f5109b065f",
+          "signature": "VALID"
+        },
+        "V48/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V49/attestation": {
+          "digest": "0x7b88fbe21039db014e3d362d23029753ccb67214336bc6cfa2675ad0bb27f439",
+          "signature": "VALID"
+        },
+        "V49/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V50/attestation": {
+          "digest": "0xd9742e2b4e39288c7bef80dfd5ab692652c7ac2cdbf57439f9b67145805ac241",
+          "signature": "VALID"
+        },
+        "V50/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        },
+        "V51/attestation": {
+          "digest": "0x3cc7cb00ef866ab0bb8088a26d892e802e45c8224b073f7d4664584d6da4dacc",
+          "signature": "VALID"
+        },
+        "V51/receipt": {
+          "digest": "0xaa768b33ba3cbf663699f9369a40f480c44c103125efadee813f0726e4e576a6",
+          "signature": "ABSENT"
+        }
+      }
+    },
+    "vectors": 51,
+    "vectorsSHA256": "52bf31dd2063103794f93d2ebc2bc3d84be9531c1908352ecd9cd651576340c6"
+  }
+}

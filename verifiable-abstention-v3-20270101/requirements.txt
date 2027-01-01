@@ -1,0 +1,7 @@
+eth-account==0.13.7
+eth-abi==6.0.0b1
+eth-keys==0.7.0
+eth-utils==6.0.0
+eth-hash==0.8.0
+pycryptodome==3.23.0
+coincurve==21.0.0

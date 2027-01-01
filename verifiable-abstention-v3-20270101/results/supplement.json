@@ -1,0 +1,376 @@
+{
+  "base": "V29",
+  "cases": {
+    "A": {
+      "attestationCheck": {
+        "present": false,
+        "reason": "ATTESTATION_MISSING",
+        "valid": false
+      },
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "HOLD",
+      "effectiveReason": "INDEPENDENCE_REQUIRED",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "B": {
+      "attestationCheck": {
+        "attester": "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d",
+        "present": true,
+        "reason": null,
+        "valid": true
+      },
+      "counts": true,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "EXECUTE",
+      "effectiveReason": "OK",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "C_wrong_display_digest": {
+      "attestationCheck": {
+        "present": true,
+        "reason": "ATTESTATION_DIGEST_MISMATCH",
+        "valid": false
+      },
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "HOLD",
+      "effectiveReason": "INDEPENDENCE_REQUIRED",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "D_empty_window": {
+      "attestationCheck": {
+        "present": true,
+        "reason": "ATTESTATION_INVALID_WINDOW",
+        "valid": false
+      },
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "HOLD",
+      "effectiveReason": "INDEPENDENCE_REQUIRED",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "E_optional_digest_absent": {
+      "attestationCheck": {
+        "attester": "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d",
+        "present": true,
+        "reason": null,
+        "valid": true
+      },
+      "counts": true,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "EXECUTE",
+      "effectiveReason": "OK",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "F_before": {
+      "attestationCheck": {
+        "present": true,
+        "reason": "ATTESTATION_NOT_YET_VALID",
+        "valid": false
+      },
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "HOLD",
+      "effectiveReason": "INDEPENDENCE_REQUIRED",
+      "now": 1798023569,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "G_open": {
+      "attestationCheck": {
+        "attester": "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d",
+        "present": true,
+        "reason": null,
+        "valid": true
+      },
+      "counts": true,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "EXECUTE",
+      "effectiveReason": "OK",
+      "now": 1798023570,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "H_last": {
+      "attestationCheck": {
+        "attester": "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d",
+        "present": true,
+        "reason": null,
+        "valid": true
+      },
+      "counts": true,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "EXECUTE",
+      "effectiveReason": "OK",
+      "now": 1798023629,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "I_close": {
+      "attestationCheck": {
+        "present": true,
+        "reason": "ATTESTATION_EXPIRED",
+        "valid": false
+      },
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "HOLD",
+      "effectiveReason": "INDEPENDENCE_REQUIRED",
+      "now": 1798023630,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "J_untrusted": {
+      "attestationCheck": {
+        "present": true,
+        "reason": "ATTESTER_NOT_TRUSTED",
+        "valid": false
+      },
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "HOLD",
+      "effectiveReason": "INDEPENDENCE_REQUIRED",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": []
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "K_other_subject": {
+      "attestationCheck": {
+        "present": true,
+        "reason": "ATTESTATION_BINDING_MISMATCH",
+        "valid": false
+      },
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "HOLD",
+      "effectiveReason": "INDEPENDENCE_REQUIRED",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    },
+    "L_no_receipt_signature": {
+      "attestationCheck": null,
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "REJECT",
+      "effectiveReason": null,
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "attestation-required",
+        "requireFinalObservation": false,
+        "trustedAttesters": [
+          "0x08E7B5D293248B4DeBE2Eb935d9880E791C7888d"
+        ]
+      },
+      "receiptSignature": "ABSENT",
+      "rejection": "InvalidSignature"
+    },
+    "M_disclosure_only": {
+      "attestationCheck": null,
+      "counts": false,
+      "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+      "disposition": "EXECUTE",
+      "effectiveReason": "OK",
+      "now": 1798023600,
+      "policy": {
+        "independenceRequirement": "signed-disclosure-only",
+        "requireFinalObservation": false
+      },
+      "receiptSignature": "VALID",
+      "rejection": null
+    }
+  },
+  "newReasons": [
+    "ATTESTATION_DIGEST_MISMATCH",
+    "ATTESTATION_INVALID_WINDOW"
+  ],
+  "receiptSignatureSHA256": "bbde85fbeffecd9d631c2df8af68f549fa215a28ab029b88641f8da26d7227df",
+  "typedData": {
+    "comparisons": 24,
+    "ethers": "6.16.0",
+    "rows": {
+      "A/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "B/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "B/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "C_wrong_display_digest/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "C_wrong_display_digest/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "D_empty_window/attestation": {
+        "digest": "0xd7cb164bd18318f4699a5d9c6985b0ade68214c8d2d09da68e810da012c35f6e",
+        "signature": "VALID"
+      },
+      "D_empty_window/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "E_optional_digest_absent/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "E_optional_digest_absent/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "F_before/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "F_before/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "G_open/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "G_open/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "H_last/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "H_last/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "I_close/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "I_close/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "J_untrusted/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "J_untrusted/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "K_other_subject/attestation": {
+        "digest": "0xdca2c3070215291dd2b472e71f098573c966f456b861fda7e87338770f7a7fde",
+        "signature": "VALID"
+      },
+      "K_other_subject/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      },
+      "L_no_receipt_signature/attestation": {
+        "digest": "0x8fefe8709a134412ee35e686d1d1e92b9cb2f6883b18dfd51a388fe7d954be3e",
+        "signature": "VALID"
+      },
+      "L_no_receipt_signature/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "ABSENT"
+      },
+      "M_disclosure_only/receipt": {
+        "digest": "0x3f9cc73e1bbedf040d1f0e4353eafd4838967733cfe877c4ca4e02d79405a9ae",
+        "signature": "VALID"
+      }
+    }
+  }
+}
