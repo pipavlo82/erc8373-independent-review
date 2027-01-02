@@ -1,0 +1,16 @@
+{
+  "forge": [
+    "forge Version: 1.7.1",
+    "Commit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8",
+    "Build Timestamp: 2026-05-08T07:54:39.315067700Z (1778226879)",
+    "Build Profile: dist"
+  ],
+  "forge_sha256": "6df26c16a6e53519abdd09fcdacf9af1ecdb50e216ee1816fa8012b5a553ef48",
+  "forge_std": "77041d2ce690e692d6e03cc812b57d1ddaa4d505",
+  "solc": [
+    "solc, the solidity compiler commandline interface",
+    "Version: 0.8.30+commit.73712a01.Windows.msvc"
+  ],
+  "solc_sha256": "ccbd3ed44d5fbd26fe039702d403421f1212d2e8752e3cbe3bfd074986911586",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}

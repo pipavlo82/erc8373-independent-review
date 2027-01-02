@@ -1,0 +1,45 @@
+$ forge test --offline --use 0.8.30 --color never --fuzz-seed 0x8373 -vv
+Compiling 24 files with Solc 0.8.30
+Solc 0.8.30 finished in 1.73s
+Compiler run successful!
+
+Ran 25 tests for test/PQCutoffEnforcer.t.sol:PQCutoffEnforcerTest
+[PASS] test_artifact_after_revocation_is_rejected_with_no_fallback() (gas: 130888)
+[PASS] test_binding_anchored_by_another_address_is_refused() (gas: 66965)
+[PASS] test_callers_cannot_move_an_artifact_across_the_cutoff() (gas: 84900)
+[PASS] test_consumer_is_detectable_and_its_cutoff_is_readable() (gas: 15096)
+[PASS] test_exactly_at_the_cutoff_is_accepted_with_a_valid_companion() (gas: 87413)
+[PASS] test_exactly_at_the_cutoff_is_not_admitted_classical_only() (gas: 75267)
+[PASS] test_failing_companion_verifier_is_unverifiable_not_rejected() (gas: 107441)
+[PASS] test_invalid_companion_is_rejected() (gas: 89551)
+[PASS] test_omitted_companion_after_the_cutoff_fails_closed() (gas: 75061)
+[PASS] test_one_second_before_the_cutoff_is_accepted_without_a_companion() (gas: 75012)
+[PASS] test_only_unanchored_bindings_reports_binding_anchor_unavailable() (gas: 2600510)
+[PASS] test_registry_outage_is_unverifiable_not_a_revert() (gas: 16017)
+[PASS] test_revocation_is_not_retroactive() (gas: 96662)
+[PASS] test_rotation_does_not_reach_backwards() (gas: 216124)
+[PASS] test_settle_emits_on_refusal_too() (gas: 88068)
+[PASS] test_stranger_cannot_close_the_chain() (gas: 10518)
+[PASS] test_stranger_cannot_declare_the_chain_empty() (gas: 2478950)
+[PASS] test_stranger_cannot_squat_an_unanchored_binding() (gas: 134545)
+[PASS] test_successor_cannot_claim_an_earlier_anchor_than_its_predecessor() (gas: 74902)
+[PASS] test_successor_must_name_the_chain_tip() (gas: 246080)
+[PASS] test_terminal_cannot_be_bypassed_through_an_ancestor() (gas: 256642)
+[PASS] test_unanchored_artifact_is_unverifiable_not_rejected() (gas: 17031)
+[PASS] test_unanchored_binding_is_admitted_but_never_governs() (gas: 139211)
+[PASS] test_unloaded_chain_is_unverifiable_not_refuted() (gas: 2506116)
+[PASS] test_zero_values_fail_closed() (gas: 4025)
+Suite result: ok. 25 passed; 0 failed; 0 skipped; finished in 3.42ms (15.73ms CPU time)
+
+Ran 8 tests for test/CutoffVectors.t.sol:CutoffVectorsTest
+[PASS] test_enforcer_reproduces_every_v1_decision() (gas: 371128599)
+[PASS] test_enforcer_reproduces_every_v1_evidence() (gas: 371136595)
+[PASS] test_enforcer_reproduces_every_v1_reason() (gas: 371139202)
+[PASS] test_enforcer_reproduces_every_v1_rule() (gas: 371122634)
+[PASS] test_pre_baseline_and_ended_authority_are_not_the_same_answer() (gas: 17046827)
+[PASS] test_refuted_and_unverifiable_both_refuse_but_stay_distinct() (gas: 15991278)
+[PASS] test_v0_and_v1_agree_on_the_back_catalogue() (gas: 4893432)
+[PASS] test_v1_vector_file_is_the_published_one() (gas: 2901874)
+Suite result: ok. 8 passed; 0 failed; 0 skipped; finished in 955.00ms (3.42s CPU time)
+
+Ran 2 test suites in 957.12ms (958.42ms CPU time): 33 tests passed, 0 failed, 0 skipped (33 total tests)

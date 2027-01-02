@@ -1,0 +1,695 @@
+{
+  "oracle_sha256": "36fd25c91b857e5f4af50a8e46961ba4f29bc72033ddd4ed358573bb8cba66a7",
+  "changed": [
+    0,
+    1,
+    4,
+    5,
+    19,
+    20
+  ],
+  "literal_absent": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "profile_differences": [
+    11,
+    12,
+    15,
+    16,
+    23
+  ],
+  "annotation_removal_v2_equal": 30,
+  "rows": [
+    {
+      "index": 0,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 1,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 2,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 3,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 4,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 5,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 6,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 7,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 8,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 9,
+      "old": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      }
+    },
+    {
+      "index": 10,
+      "old": {
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "evidence": "refuted"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "evidence": "refuted"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "evidence": "refuted"
+      },
+      "literal": {
+        "rule": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 11,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 12,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 13,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 14,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 15,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 16,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 17,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 18,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 19,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 20,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 21,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 22,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": {
+        "rule": "chain_malformed",
+        "evidence": "unverifiable",
+        "decision": "REJECT"
+      }
+    },
+    {
+      "index": 23,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "literal": null
+    },
+    {
+      "index": 24,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": null
+    },
+    {
+      "index": 25,
+      "old": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "evidence": "unverifiable"
+      },
+      "literal": null
+    },
+    {
+      "index": 26,
+      "old": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "evidence": "verified"
+      },
+      "literal": null
+    },
+    {
+      "index": 27,
+      "old": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v1": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "live_v2": {
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified"
+      },
+      "literal": null
+    },
+    {
+      "index": 28,
+      "old": {
+        "decision": "REJECT",
+        "rule": "binding_anchor_unavailable",
+        "evidence": "unverifiable"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "binding_anchor_unavailable",
+        "evidence": "unverifiable"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "binding_anchor_unavailable",
+        "evidence": "unverifiable"
+      },
+      "literal": null
+    },
+    {
+      "index": 29,
+      "old": {
+        "decision": "REJECT",
+        "rule": "no_bindings_in_chain",
+        "evidence": "refuted"
+      },
+      "live_v1": {
+        "decision": "REJECT",
+        "rule": "no_bindings_in_chain",
+        "evidence": "refuted"
+      },
+      "live_v2": {
+        "decision": "REJECT",
+        "rule": "no_bindings_in_chain",
+        "evidence": "refuted"
+      },
+      "literal": {
+        "rule": "no_bindings_in_chain",
+        "evidence": "refuted",
+        "decision": "REJECT"
+      }
+    }
+  ]
+}

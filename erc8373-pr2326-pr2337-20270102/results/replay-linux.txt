@@ -1,0 +1,25 @@
+Checked ZIP, 393 files, pinned inputs and displayed evidence.
+v1.cutoff 53 all declared expected fields matched
+v1.holder-cutoff-ignored 3 all declared expected fields matched
+v2.holder-cutoff 25 all declared expected fields matched
+v2.revocation-asof 30 all declared expected fields matched
+v2.revocation-order 6 all declared expected fields matched
+v1 [('ADMIT', 1000), ('ADMIT', 1000)]
+v2 [('REJECT', 500), ('ADMIT', 1000)]
+changes [0, 1, 4, 5, 19, 20] absent literal [23, 24, 25, 26, 27, 28] v1 vs v2 differ [11, 12, 15, 16, 23]
+{'forge': ['forge Version: 1.7.1', 'Commit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8', 'Build Timestamp: 2026-05-08T07:50:55.527285345Z (1778226655)', 'Build Profile: dist'], 'forge_sha256': '4f77da0810de94325734855d0ad58d70640aa8a5b2a837608ddf8c26da34355c', 'forge_std': '77041d2ce690e692d6e03cc812b57d1ddaa4d505', 'solc': ['solc, the solidity compiler commandline interface', 'Version: 0.8.30+commit.73712a01.Linux.g++'], 'solc_sha256': 'f3e987dc6ecebd4bd350c48edcbc320b46cf9e3109bd3fc3d88f1acaf4c428f7', 'python': '3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]'}
+p2326 0 ['Ran 6 test suites in 1.73s (4.91s CPU time): 61 tests passed, 0 failed, 0 skipped (61 total tests)']
+joint 0 ['Ran 6 test suites in 1.34s (4.34s CPU time): 61 tests passed, 0 failed, 0 skipped (61 total tests)']
+master 0 ['Ran 2 test suites in 815.97ms (813.64ms CPU time): 33 tests passed, 0 failed, 0 skipped (33 total tests)']
+m2337 0 ['Ran 2 test suites in 811.80ms (807.01ms CPU time): 33 tests passed, 0 failed, 0 skipped (33 total tests)']
+p2337 0 ['Ran 2 test suites in 674.11ms (673.22ms CPU time): 33 tests passed, 0 failed, 0 skipped (33 total tests)']
+sol_v1_master 0 ['Ran 1 test suite in 306.96ms (301.72ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)']
+sol_v1_master []
+sol_v1_joint 0 ['Ran 1 test suite in 407.97ms (401.86ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)']
+sol_v1_joint []
+sol_v1_before 1 ['Ran 1 test suite in 293.41ms (289.97ms CPU time): 0 tests passed, 1 failed, 0 skipped (1 total tests)']
+sol_v1_before [0, 1, 4, 5, 19, 20]
+boundary 0 ['Ran 1 test suite in 19.94ms (17.67ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)']
+{'PQCutoffEnforcer': {'constructor_before': ['uint64', 'address', 'address', 'address'], 'constructor_after': ['uint64', 'address', 'address', 'address', 'address', 'uint256'], 'removed': ['markTerminal(bytes32)'], 'added': ['agentId()', 'effectiveCutoffAt(uint64)', 'identityRegistry()', 'profile()', 'recheckTerminal(uint256)', 'recordTerminal(bytes32,string,bytes)', 'registerBindingWithHolderDate(bytes32,bytes32,bytes,bool,uint64,bool,uint64)', 'terminalAt(uint256)', 'terminalCount()', 'terminalMessage(string,bytes32)'], 'same_method_ids': 15, 'changed_ids': [], 'functions_identical': False}, 'IPQKeyBindingConsumer': {'constructor_before': [], 'constructor_after': [], 'removed': [], 'added': [], 'same_method_ids': 4, 'changed_ids': [], 'functions_identical': True}}
+The old-file control must fail on exactly 0, 1, 4, 5, 19, 20.
+Reproduced annotation_comparison, python_results, solidity_annotations, abi_delta.

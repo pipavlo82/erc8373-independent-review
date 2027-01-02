@@ -1,0 +1,27 @@
+{
+  "sol_v1_master": {
+    "returncode": 0,
+    "mismatch_indices": [],
+    "file_sha256": "0e5336fd9f385aa493570fcee8e4ea8b80155e25746c6504bf6a06a7b36cfcbc",
+    "harness_sha256": "89846e788afe7c865e256a0c1ecc1cda9f4e6f4f9dcb743b7372554bc05c1a86"
+  },
+  "sol_v1_joint": {
+    "returncode": 0,
+    "mismatch_indices": [],
+    "file_sha256": "0e5336fd9f385aa493570fcee8e4ea8b80155e25746c6504bf6a06a7b36cfcbc",
+    "harness_sha256": "8b7e3aa204ea839511a363da5009ccb905984255a27528efccf50751cb45737e"
+  },
+  "sol_v1_before": {
+    "returncode": 1,
+    "mismatch_indices": [
+      0,
+      1,
+      4,
+      5,
+      19,
+      20
+    ],
+    "file_sha256": "60277db1632fd62478ffeaacfca19e2afd2c9540b9c6fef9ea715dbf90c33d79",
+    "harness_sha256": "8b7e3aa204ea839511a363da5009ccb905984255a27528efccf50751cb45737e"
+  }
+}

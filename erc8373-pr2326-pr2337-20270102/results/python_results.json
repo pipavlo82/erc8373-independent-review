@@ -1,0 +1,2787 @@
+{
+  "v1.cutoff": [
+    {
+      "index": 0,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 1,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 2,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 3,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 4,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 5,
+      "matched": [
+        "decision",
+        "evidence",
+        "refuted_because",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "refuted_because": "companion_under_wrong_key",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 6,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "companion_not_checked",
+        "decision": "REJECT",
+        "rule": "post_cutoff_companion_unchecked",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 7,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 8,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 9,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 10,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 11,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 12,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_unavailable",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "chain_dependency_unresolved",
+        "decision": "REJECT",
+        "rule": "chain_unavailable",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 13,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 14,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 15,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 16,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_bindings_in_chain",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_bindings_in_chain",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 17,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_before_anchor",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 18,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 19,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 20,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 21,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "binding_anchor_unavailable",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "binding_anchor_unavailable",
+        "decision": "REJECT",
+        "rule": "binding_anchor_unavailable",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 22,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "binding_anchor_unavailable",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "binding_anchor_unavailable",
+        "decision": "REJECT",
+        "rule": "binding_anchor_unavailable",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 23,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 24,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "kya-l4-genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 25,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 26,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 1780423299,
+        "H": null,
+        "C_eff": 1780423299
+      }
+    },
+    {
+      "index": 27,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v1",
+        "C": 1780423299,
+        "H": null,
+        "C_eff": 1780423299
+      }
+    },
+    {
+      "index": 28,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v1",
+        "C": 1780423299,
+        "H": null,
+        "C_eff": 1780423299
+      }
+    },
+    {
+      "index": 29,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 30,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 31,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "successor",
+        "resolved_pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 32,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "anchor_unavailable",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "anchor_status_unknown",
+        "decision": "REJECT",
+        "rule": "anchor_unavailable",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 33,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "anchor_unavailable",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "anchor_status_unknown",
+        "decision": "REJECT",
+        "rule": "anchor_unavailable",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 34,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "anchor_unavailable",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "anchor_status_unknown",
+        "decision": "REJECT",
+        "rule": "anchor_unavailable",
+        "profile": "pq_key_binding.v1",
+        "C": 1790000000,
+        "H": null,
+        "C_eff": 1790000000
+      }
+    },
+    {
+      "index": 35,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 36,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 37,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 38,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 39,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_not_forward",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 40,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 41,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 42,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 43,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 44,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 45,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 46,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 47,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 48,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 49,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 50,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 51,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 52,
+      "matched": [
+        "decision",
+        "evidence",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v1",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    }
+  ],
+  "v1.holder-cutoff-ignored": [
+    {
+      "index": 0,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 1,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 2,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v1",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    }
+  ],
+  "v2.holder-cutoff": [
+    {
+      "index": 0,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 1,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 2,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 3,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 2000,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 4,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 2000,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 5,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "9a1f5b7c3e2d4a6b8c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 6,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 7,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "9a1f5b7c3e2d4a6b8c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 700,
+        "C_eff": 700
+      }
+    },
+    {
+      "index": 8,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "9a1f5b7c3e2d4a6b8c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 9,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "9a1f5b7c3e2d4a6b8c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 700,
+        "C_eff": 700
+      }
+    },
+    {
+      "index": 10,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 11,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "9a1f5b7c3e2d4a6b8c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 12,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 13,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 14,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "successor",
+        "resolved_pq_pubkey": "9a1f5b7c3e2d4a6b8c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 15,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "successor",
+        "resolved_pq_pubkey": "9a1f5b7c3e2d4a6b8c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 16,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "decision": "REJECT",
+        "rule": "malformed_holder_cutoff",
+        "resolved": null,
+        "resolution_reason": null,
+        "evidence": "unverifiable",
+        "unverifiable_reason": "malformed_holder_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": null
+      }
+    },
+    {
+      "index": 17,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "decision": "REJECT",
+        "rule": "malformed_holder_cutoff",
+        "resolved": null,
+        "resolution_reason": null,
+        "evidence": "unverifiable",
+        "unverifiable_reason": "malformed_holder_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": null
+      }
+    },
+    {
+      "index": 18,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "decision": "REJECT",
+        "rule": "malformed_holder_cutoff",
+        "resolved": null,
+        "resolution_reason": null,
+        "evidence": "unverifiable",
+        "unverifiable_reason": "malformed_holder_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": null
+      }
+    },
+    {
+      "index": 19,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "decision": "REJECT",
+        "rule": "malformed_holder_cutoff",
+        "resolved": null,
+        "resolution_reason": null,
+        "evidence": "unverifiable",
+        "unverifiable_reason": "malformed_holder_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": null
+      }
+    },
+    {
+      "index": 20,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "decision": "REJECT",
+        "rule": "malformed_holder_cutoff",
+        "resolved": null,
+        "resolution_reason": null,
+        "evidence": "unverifiable",
+        "unverifiable_reason": "malformed_holder_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": null
+      }
+    },
+    {
+      "index": 21,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    },
+    {
+      "index": 22,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "decision": "REJECT",
+        "rule": "malformed_holder_cutoff",
+        "resolved": null,
+        "resolution_reason": null,
+        "evidence": "unverifiable",
+        "unverifiable_reason": "malformed_holder_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": null
+      }
+    },
+    {
+      "index": 23,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": 500,
+        "C_eff": 500
+      }
+    },
+    {
+      "index": 24,
+      "matched": [
+        "C",
+        "C_eff",
+        "H",
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 1000,
+        "H": null,
+        "C_eff": 1000
+      }
+    }
+  ],
+  "v2.revocation-asof": [
+    {
+      "index": 0,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 1,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 2,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 3,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 4,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 5,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 6,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 7,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 8,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 9,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "rotation",
+        "resolved_pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 10,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 11,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 12,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 13,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_before_anchor",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 14,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_before_anchor",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 15,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 16,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 17,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_not_forward",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 18,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_not_forward",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 19,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 20,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 21,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 22,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 23,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 24,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_before_anchor",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 25,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "activation_before_anchor",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 26,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 27,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "genesis",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 28,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "binding_anchor_unavailable",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "binding_anchor_unavailable",
+        "decision": "REJECT",
+        "rule": "binding_anchor_unavailable",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 29,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_bindings_in_chain",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_bindings_in_chain",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    }
+  ],
+  "v2.revocation-order": [
+    {
+      "index": 0,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 1,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 2,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule",
+        "unverifiable_reason"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "chain_malformed",
+        "evidence": "unverifiable",
+        "unverifiable_reason": "revocation_before_activation",
+        "decision": "REJECT",
+        "rule": "chain_malformed",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 3,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "pre_baseline",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "pre_baseline_legacy_admit",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 4,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": null,
+        "resolved_pq_pubkey": null,
+        "resolution_reason": "no_in_force_binding",
+        "evidence": "refuted",
+        "decision": "REJECT",
+        "rule": "no_in_force_binding",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    },
+    {
+      "index": 5,
+      "matched": [
+        "decision",
+        "evidence",
+        "profile",
+        "resolution_reason",
+        "resolved",
+        "rule"
+      ],
+      "result": {
+        "resolved": "baseline",
+        "resolved_pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+        "resolution_reason": "resolved_at_anchor_time",
+        "evidence": "verified",
+        "decision": "ADMIT",
+        "rule": "anchored_before_cutoff",
+        "profile": "pq_key_binding.v2",
+        "C": 100,
+        "H": null,
+        "C_eff": 100
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "PQCutoffEnforcer": {
+    "constructor_before": [
+      "uint64",
+      "address",
+      "address",
+      "address"
+    ],
+    "constructor_after": [
+      "uint64",
+      "address",
+      "address",
+      "address",
+      "address",
+      "uint256"
+    ],
+    "removed": [
+      "markTerminal(bytes32)"
+    ],
+    "added": [
+      "agentId()",
+      "effectiveCutoffAt(uint64)",
+      "identityRegistry()",
+      "profile()",
+      "recheckTerminal(uint256)",
+      "recordTerminal(bytes32,string,bytes)",
+      "registerBindingWithHolderDate(bytes32,bytes32,bytes,bool,uint64,bool,uint64)",
+      "terminalAt(uint256)",
+      "terminalCount()",
+      "terminalMessage(string,bytes32)"
+    ],
+    "same_method_ids": 15,
+    "changed_ids": [],
+    "functions_identical": false
+  },
+  "IPQKeyBindingConsumer": {
+    "constructor_before": [],
+    "constructor_after": [],
+    "removed": [],
+    "added": [],
+    "same_method_ids": 4,
+    "changed_ids": [],
+    "functions_identical": true
+  }
+}
